@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-TEC-4TI15O-01',
     archivo='FUN-TEC-4TI15O-01-informes-tecnicos-presentacion-pruebas.html',
-    dia=19,
+    dia=21,
+    dias=23,
     titulo_doc='Informes técnicos, dictámenes y presentación de pruebas',
     h1='Informes técnicos<br>y presentación de pruebas',
-    kicker='Día 19 · Conocimientos específicos',
+    kicker='Día 21 · Conocimientos específicos',
     sub='El producto final de su trabajo. Qué es un <strong>informe técnico</strong> y en qué se diferencia de un informe administrativo, la <strong>estructura</strong> que lo hace utilizable, la <strong>estadística descriptiva</strong> y la presentación de datos, la <strong>trazabilidad de la fuente</strong>, la <strong>ética del dato</strong>, la <strong>anonimización</strong>, los <strong>informes periódicos y ad hoc</strong>, los errores que más cuestan, y el bloque que cierra el curso: cómo se <strong>presentan las pruebas practicadas y sus anexos</strong> ante la autoridad que solicitó el apoyo, que es una función expresa de su manual.',
     badges=['⏱ 110-130 min', '📄 Informe técnico', '📊 Datos'],
     fmeta='Informes técnicos, dictámenes y presentación de pruebas practicadas',

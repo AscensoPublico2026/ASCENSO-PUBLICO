@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-DIS-4TI15O-02',
     archivo='FUN-DIS-4TI15O-02-procedimiento-instruccion-juzgamiento.html',
-    dia=12,
+    dia=14,
+    dias=23,
     titulo_doc='Código General Disciplinario II: procedimiento, instrucción y juzgamiento',
     h1='Código General Disciplinario II<br>Procedimiento',
-    kicker='Día 12 · Conocimientos específicos',
+    kicker='Día 14 · Conocimientos específicos',
     sub='El itinerario completo del expediente y <strong>dónde encaja tu trabajo en él</strong>: queja y calificación inicial, indagación preliminar, apertura, <strong>instrucción y actividad probatoria</strong> —tu etapa—, cierre y evaluación, pliego de cargos, descargos, <strong>período probatorio del juzgamiento</strong>, fallo, congruencia, recursos y ejecutoria, con la doble instancia que introdujo la <strong>Ley 2094 de 2021</strong>. Saber en qué etapa está el expediente te dice qué puede pedírsete y qué no.',
     badges=['⏱ 100-120 min', '⚖️ Procedimiento', '🔍 Prueba'],
     fmeta='Procedimiento disciplinario: instrucción y juzgamiento (Ley 1952 de 2019 y Ley 2094 de 2021)',

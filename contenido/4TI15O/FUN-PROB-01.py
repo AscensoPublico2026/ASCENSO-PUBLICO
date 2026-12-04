@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-PROB-4TI15O-01',
     archivo='FUN-PROB-4TI15O-01-regimen-probatorio-disciplinario.html',
-    dia=13,
+    dia=15,
+    dias=23,
     titulo_doc='Régimen probatorio disciplinario',
     h1='Régimen probatorio<br>disciplinario',
-    kicker='Día 13 · Conocimientos específicos',
+    kicker='Día 15 · Conocimientos específicos',
     sub='Tu materia, literalmente: el <strong>Título VI de la Ley 1952 de 2019</strong> (arts. 147 a 158). La <strong>necesidad y la carga de la prueba</strong>, la <strong>imparcialidad en su búsqueda</strong>, los <strong>medios de prueba</strong> y la sana crítica, la <strong>libertad probatoria</strong> y sus límites, la <strong>pertinencia, conducencia y utilidad</strong>, la práctica por <strong>comisionado</strong>, la <strong>prueba trasladada</strong>, el <strong>aseguramiento de la prueba</strong> en ejercicio de funciones de policía judicial, el <strong>apoyo técnico</strong> —el artículo que nombra tu trabajo—, la <strong>contradicción</strong>, la <strong>cadena de custodia</strong> y la <strong>inexistencia</strong> de la prueba mal recaudada.',
     badges=['⏱ 110-130 min', '⚖️ Arts. 147-158', '🔍 Prueba'],
     fmeta='Régimen probatorio disciplinario (Ley 1952 de 2019, Título VI, arts. 147 a 158)',

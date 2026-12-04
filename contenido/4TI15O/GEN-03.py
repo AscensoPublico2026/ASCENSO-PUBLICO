@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='GEN-03-PGN-4TI15O',
     archivo='GEN-03-PGN-4TI15O-marco-institucional.html',
-    dia=4,
+    dia=5,
+    dias=23,
     titulo_doc='Marco Institucional del Estado',
     h1='Marco Institucional del Estado',
-    kicker='Día 4 · Conocimientos comunes',
+    kicker='Día 5 · Conocimientos comunes',
     sub='Cómo está armado el Estado colombiano por dentro: las <strong>tres ramas</strong> y los <strong>órganos autónomos</strong> (art. 113), los <strong>órganos de control</strong> y el <strong>Ministerio Público</strong> (arts. 117 y 118), la organización <strong>nacional y territorial</strong>, la diferencia entre <strong>sector central y descentralizado</strong> y entre <strong>descentralización, desconcentración y delegación</strong> (Ley 489 de 1998), y el lugar exacto de la <strong>Procuraduría General de la Nación</strong> y de la <strong>Dirección Nacional de Investigaciones Especiales</strong> dentro de ese mapa. Saber quién hace qué es lo que permite, en una prueba y en el trabajo, remitir cada asunto a la autoridad que corresponde.',
     badges=['⏱ 95-115 min', '🏛️ Régimen PGN', '📘 Conocimientos comunes'],
     fmeta='Marco Institucional del Estado (Constitución y Ley 489 de 1998)',

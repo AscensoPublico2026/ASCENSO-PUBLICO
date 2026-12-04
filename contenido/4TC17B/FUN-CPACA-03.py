@@ -9,10 +9,11 @@ from _brenda import IDENTIDAD, CARGO, PLURAL, meta
 META = meta(
     codigo='FUN-CPACA-4TC17B-03',
     archivo='FUN-CPACA-4TC17B-03-motivacion-revocatoria-terminos-conceptos.html',
-    dia=13,
+    dia=15,
+    dias=23,
     titulo_doc='CPACA III: motivación, revocatoria, términos, publicidad y el concepto frente al acto',
     h1='CPACA III<br>Motivación, revocatoria, términos y el concepto frente al acto',
-    kicker='Día 13 · Conocimiento específico',
+    kicker='Día 15 · Conocimiento específico',
     sub='Cierra el bloque de CPACA con lo más práctico de todo: cómo se <strong>motiva</strong> un acto para que resista, la <strong>revocatoria directa</strong> y sus causales, cómo se <strong>cuentan los términos</strong> y qué pasa si se incumplen, las <strong>peticiones verbales, anónimas y presentadas por terceros</strong>, la <strong>remisión por falta de competencia</strong>, la <strong>corrección, aclaración y adición</strong> de los actos, la <strong>publicidad</strong> y el acceso al expediente, los <strong>medios de control judicial</strong> y dónde termina exactamente tu rol, y la diferencia entre un <strong>concepto</strong> y un <strong>acto administrativo</strong>. Es el día de las buenas prácticas de redacción jurídico-administrativa.',
     badges=['⏱ 100-120 min', '⚖️ CPACA', '📖 Específico'],
     fmeta='CPACA III: motivación, revocatoria, términos, publicidad y conceptos (Ley 1437 de 2011 y Ley 1755 de 2015)',

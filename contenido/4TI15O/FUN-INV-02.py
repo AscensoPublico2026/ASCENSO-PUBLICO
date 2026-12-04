@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol, modulos, armar
 META = dict(
     codigo='FUN-INV-4TI15O-02',
     archivo='FUN-INV-4TI15O-02-proceso-penal-entrevista-declaracion.html',
-    dia=17,
+    dia=19,
+    dias=23,
     titulo_doc='Investigación criminal II: proceso penal, entrevista y declaración',
     h1='Investigación criminal II<br>Proceso, entrevista y declaración',
-    kicker='Día 17 · Conocimientos específicos',
+    kicker='Día 19 · Conocimientos específicos',
     sub='El <strong>sistema penal acusatorio</strong> y sus etapas, los <strong>roles</strong> de cada interviniente, la <strong>objetividad de la Fiscalía</strong>, el <strong>principio de oportunidad</strong> y las salidas alternas, el <strong>papel del Ministerio Público</strong> en el proceso penal, la diferencia entre la <strong>prueba penal y la disciplinaria</strong>, los <strong>actos urgentes</strong> y —el bloque más práctico— la <strong>entrevista y la declaración</strong>: qué son, en qué se diferencian, quién puede recibirlas y qué hace un técnico cuando alguien quiere hablar durante una diligencia.',
     badges=['⏱ 110-130 min', '⚖️ Proceso penal', '🗣️ Entrevista'],
     fmeta='Investigación criminal II: proceso penal, actos urgentes, entrevista y declaración',

@@ -6,6 +6,7 @@ META = dict(
     codigo='INTRO-00-PGN-4TC17B',
     archivo='INTRO-00-PGN-4TC17B-presentacion-curso.html',
     dia=1,
+    dias=23,
     titulo_doc='Presentación del Curso y del Concurso',
     h1='Bienvenida y presentación del curso<br>Técnico en Criminalística 4TC-17',
     kicker='Día 1 · Presentación',

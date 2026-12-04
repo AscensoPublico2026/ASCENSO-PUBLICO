@@ -10,10 +10,11 @@ from _fugas import DIAN as _FUGAS
 META = meta(
     codigo='FUN-GTH-4TC17B-04',
     archivo='FUN-GTH-4TC17B-04-evaluacion-desempeno-gestion-rendimiento.html',
-    dia=17,
+    dia=19,
+    dias=23,
     titulo_doc='Talento humano IV: evaluación del desempeño y gestión del rendimiento',
     h1='Talento humano IV<br>Evaluación del desempeño y gestión del rendimiento',
-    kicker='Día 17 · Conocimiento específico',
+    kicker='Día 19 · Conocimiento específico',
     sub='La evaluación es el instrumento que convierte el mérito en algo verificable, y por eso tiene reglas estrictas. Hoy verás el <strong>ciclo completo</strong> —concertación de compromisos, seguimiento, evidencias, calificación—, la <strong>evaluación del período de prueba</strong>, las <strong>evaluaciones parciales eventuales</strong>, la <strong>escala de calificación y sus efectos</strong>, el <strong>debido proceso</strong> de la calificación (notificación, recursos, firmeza), el <strong>impedimento del evaluador</strong> y la diferencia con el <strong>acuerdo de gestión</strong> de los gerentes públicos. Y, con módulo propio y verificado, <strong>cómo califica la PGN a sus servidores de carrera</strong>, que no es como lo hace el régimen general.',
     badges=['⏱ 100-120 min', '📊 Evaluación del desempeño', '📖 Específico'],
     fmeta='Talento humano IV: evaluación del desempeño y gestión del rendimiento (Ley 909 de 2004 y Decreto Ley 262 de 2000, arts. 218-226)',

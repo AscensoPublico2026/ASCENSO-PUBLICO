@@ -14,6 +14,7 @@ META = dict(
     codigo='GEN-01-PGN-4TC17B',
     archivo='GEN-01-PGN-4TC17B-estado-funcion-publica.html',
     dia=2,
+    dias=23,
     titulo_doc='El Estado y la Función Pública',
     h1='El Estado y la Función Pública',
     kicker='Día 2 · Conocimientos comunes',

@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='4TI15O-COM-04',
     archivo='4TI15O-COM-04-alcance-cargo-tecnico-investigador.html',
-    dia=9,
+    dia=11,
+    dias=23,
     titulo_doc='Alcance del cargo Técnico Investigador e integración de competencias',
     h1='Alcance del cargo<br>Técnico Investigador',
-    kicker='Día 9 · Cierre del bloque comportamental',
+    kicker='Día 11 · Cierre del bloque comportamental',
     sub='Dónde empieza y dónde termina tu rol: el <strong>nivel Técnico</strong> dentro de la estructura de la PGN, la frontera entre <strong>apoyar técnicamente</strong> y <strong>decidir de fondo</strong>, los <strong>límites de tus funciones de Policía Judicial por delegación</strong>, qué se compulsa y a quién, y la integración de las <strong>cinco competencias comportamentales</strong> (Responsabilidad con la Organización B, Organización del Trabajo B, Gestión de la Información B, Cumplimiento de Parámetros de Trabajo C y Objetividad B). Es la guía que explica por qué tantas opciones de respuesta «suenan bien» y están mal: porque te hacen decidir lo que no te corresponde.',
     badges=['⏱ 95-115 min', '🧭 Alcance del rol', '🧠 Comportamental'],
     fmeta='Alcance del cargo Técnico Investigador 4TI-15 e integración de las cinco competencias',

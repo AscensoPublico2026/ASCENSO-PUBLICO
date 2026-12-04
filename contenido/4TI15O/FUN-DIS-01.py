@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-DIS-4TI15O-01',
     archivo='FUN-DIS-4TI15O-01-codigo-general-disciplinario-fundamentos.html',
-    dia=11,
+    dia=13,
+    dias=23,
     titulo_doc='Código General Disciplinario I: fundamentos',
     h1='Código General Disciplinario I<br>Fundamentos',
-    kicker='Día 11 · Conocimientos específicos',
+    kicker='Día 13 · Conocimientos específicos',
     sub='El marco sustantivo que enmarca todo lo que recolectas: la <strong>Ley 1952 de 2019</strong> y su modificación por la <strong>Ley 2094 de 2021</strong>, los <strong>principios rectores</strong>, los <strong>sujetos disciplinables</strong>, la <strong>falta disciplinaria</strong> y sus elementos, la <strong>ilicitud sustancial</strong>, el <strong>dolo y la culpa</strong>, las causales de exclusión de responsabilidad y las sanciones. Saber qué es una falta y qué la hace sustancialmente ilícita es lo que te permite entender <em>qué</em> debe acreditar la prueba que tú practicas —sin calificarla tú, que es el límite de tu rol.',
     badges=['⏱ 100-120 min', '⚖️ CGD', '🧩 Fundamentos'],
     fmeta='Código General Disciplinario (Ley 1952 de 2019, modificada por la Ley 2094 de 2021): fundamentos',

@@ -9,10 +9,11 @@ from _regimen import TODAS as _REGIMEN
 META = meta(
     codigo='FUN-GTH-4TC17B-03',
     archivo='FUN-GTH-4TC17B-03-compensacion-nomina-seguridad-social.html',
-    dia=16,
+    dia=18,
+    dias=23,
     titulo_doc='Talento humano III: compensación, nómina y seguridad social',
     h1='Talento humano III<br>Compensación, nómina y seguridad social',
-    kicker='Día 16 · Conocimiento específico',
+    kicker='Día 18 · Conocimiento específico',
     sub='El día más <strong>operativo</strong> del bloque y el que más consecuencias tiene si se hace mal, porque aquí los errores se traducen en dinero. Verás la <strong>estructura salarial</strong> del empleo público y por qué la asignación básica es reglada, qué es un <strong>factor salarial</strong> y para qué sirve, las <strong>prestaciones sociales</strong> y su base de liquidación, el <strong>ciclo de la nómina</strong> y el trámite de las <strong>novedades</strong>, la <strong>seguridad social</strong> (afiliaciones, aportes, PILA, incapacidades), las <strong>deducciones</strong> y el principio de <strong>inembargabilidad</strong> del salario con sus excepciones, y la <strong>liquidación definitiva</strong> al retiro. Y, con módulo propio, qué parte de todo esto hace la División de Gestión Humana y qué parte no.',
     badges=['⏱ 100-120 min', '💵 Nómina y prestaciones', '📖 Específico'],
     fmeta='Talento humano III: compensación, nómina y seguridad social (Ley 100 de 1993, Decreto 1083 de 2015 y Decreto Ley 262 de 2000)',

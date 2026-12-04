@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='4TC17B-COM-02',
     archivo='4TC17B-COM-02-gestion-informacion-cumplimiento-parametros.html',
-    dia=7,
+    dia=9,
+    dias=23,
     titulo_doc='Gestión de la Información y Cumplimiento de Parámetros de Trabajo',
     h1='Gestión de la Información<br>y Cumplimiento de Parámetros de Trabajo',
-    kicker='Día 7 · Competencias comportamentales',
+    kicker='Día 9 · Competencias comportamentales',
     sub='Las dos competencias <strong>por perfil</strong> que el formato de convocatoria exige al <strong>Técnico en Criminalística 4TC-17</strong> de la División de Gestión Humana: <strong>Gestión de la Información</strong> en <strong>Nivel B</strong> (registrar con exactitud, custodiar con reserva y usar la información institucional con veracidad) y <strong>Cumplimiento de Parámetros de Trabajo</strong> en <strong>Nivel C</strong>, un peldaño más exigente (aplicar con criterio las normas, formatos y protocolos que rigen la práctica de verificaciones técnicas, incluso cuando el caso no es perfectamente estándar). Son las dos competencias que más se cruzan en el trabajo de quien recolecta y documenta soportes documentales.',
     badges=['⏱ 95-115 min', '🧭 Niveles B y C', '🧠 Comportamental'],
     fmeta='Gestión de la Información (Nivel B) y Cumplimiento de Parámetros de Trabajo (Nivel C)',

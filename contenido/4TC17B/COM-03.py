@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='4TC17B-COM-03',
     archivo='4TC17B-COM-03-objetividad.html',
-    dia=8,
+    dia=10,
+    dias=23,
     titulo_doc='Objetividad',
     h1='Objetividad',
-    kicker='Día 8 · Competencias comportamentales',
+    kicker='Día 10 · Competencias comportamentales',
     sub='La tercera competencia <strong>por perfil</strong> del <strong>Técnico en Criminalística 4TC-17</strong>, exigida en <strong>Nivel B</strong>: analizar, documentar y presentar los resultados de las verificaciones técnicas <strong>con base en hechos verificables</strong>, sin dejarse arrastrar por relaciones personales, presiones jerárquicas o de terceros, prisa, rumores ni por la propia hipótesis. Para un cargo que produce soportes documentales, la objetividad no es una virtud decorativa: es lo que hace que el informe técnico pueda sostener una decisión.',
     badges=['⏱ 95-115 min', '🧭 Nivel B', '🧠 Comportamental'],
     fmeta='Objetividad (competencia por perfil, Nivel B)',

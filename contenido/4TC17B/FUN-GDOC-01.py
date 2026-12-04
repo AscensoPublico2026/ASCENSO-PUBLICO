@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-GDOC-4TC17B-01',
     archivo='FUN-GDOC-4TC17B-01-gestion-documental-correspondencia-ofimatica.html',
-    dia=20,
+    dia=22,
+    dias=23,
     titulo_doc='Gestión documental, correspondencia y documentos de oficina',
     h1='Gestión documental<br>y documentos de oficina',
-    kicker='Día 20 · Conocimientos comunes',
+    kicker='Día 22 · Conocimientos comunes',
     sub='El último día de contenido reúne cuatro de los <strong>conocimientos comunes</strong> que el formato de convocatoria exige: <strong>gestión documental</strong>, <strong>archivo y correspondencia</strong>, <strong>elaboración de documentos de oficina</strong> y <strong>herramientas ofimáticas</strong>. Qué significa <strong>proyectar</strong> una comunicación, la anatomía de un oficio, el <strong>Acuerdo 060 de 2001</strong>, los términos para responder una petición y su traslado por competencia, la <strong>reserva</strong> y los datos personales en las respuestas, la firma y por qué usted no firma, actas y constancias, el procesador y la hoja de cálculo como instrumentos de calidad, la <strong>radicación</strong>, la <strong>Tabla de Retención Documental</strong>, el <strong>expediente y su foliación</strong>, y qué se hace con un documento ya firmado que salió con un error.',
     badges=['⏱ 110-130 min', '📁 Gestión documental', '🖥️ Ofimática'],
     fmeta='Gestión documental, archivo, correspondencia, documentos de oficina y herramientas ofimáticas',

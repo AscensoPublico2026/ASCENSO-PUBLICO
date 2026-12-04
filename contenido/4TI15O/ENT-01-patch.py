@@ -16,7 +16,7 @@ s = open('bases/pgn/Profesional/ENT-01.html', encoding='utf-8').read()
 
 # --- identidad ---
 s = (s.replace('{{GUIA}}', GUIA).replace('{{CARGO}}', 'Técnico Investigador')
-      .replace('{{COD}}', '4TI-15').replace('{{CONV}}', '257-2026').replace('{{DIA}}', '1'))
+      .replace('{{COD}}', '4TI-15').replace('{{CONV}}', '257-2026').replace('{{DIA}}', '1').replace('{{NDIAS}}', '23'))
 
 R = []
 

@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-MIPG-4TC17B-01',
     archivo='FUN-MIPG-4TC17B-01-sistemas-gestion-mipg.html',
-    dia=4,
+    dia=6,
+    dias=23,
     titulo_doc='Sistemas de Gestión y MIPG',
     h1='Sistemas de Gestión y MIPG',
-    kicker='Día 4 · Conocimientos comunes',
+    kicker='Día 6 · Conocimientos comunes',
     sub='<strong>Sistemas de gestión</strong> es un conocimiento común exigido por el formato de convocatoria del <strong>Técnico en Criminalística 4TC-17</strong>. Aquí verás qué es un sistema de gestión y para qué sirve, el <strong>ciclo PHVA</strong>, el <strong>Modelo Integrado de Planeación y Gestión (MIPG)</strong> del Decreto 1499 de 2017 con sus <strong>siete dimensiones</strong> y sus políticas, la gestión por <strong>procesos, procedimientos, formatos e indicadores</strong>, el <strong>control interno y el MECI</strong> con las líneas de defensa (Ley 87 de 1993), y la <strong>mejora continua</strong>: hallazgos, acciones correctivas y planes de mejoramiento. Todo conectado con lo que hace un técnico que practica pruebas y rinde informes: seguir el procedimiento, dejar trazabilidad y mejorar con la evidencia.',
     badges=['⏱ 95-115 min', '🏛️ Régimen PGN', '📘 Conocimientos comunes'],
     fmeta='Sistemas de Gestión y MIPG (Decreto 1499 de 2017 y Ley 87 de 1993)',

@@ -9,10 +9,11 @@ from _regimen import TODAS as _REGIMEN
 META = meta(
     codigo='FUN-CONST-4TC17B-01',
     archivo='FUN-CONST-4TC17B-01-constitucion-aplicada-funcion-publica.html',
-    dia=10,
+    dia=12,
+    dias=23,
     titulo_doc='Constitución Política aplicada a la función pública y al empleo',
     h1='Constitución Política<br>aplicada a la función pública y al empleo',
-    kicker='Día 10 · Conocimiento específico',
+    kicker='Día 12 · Conocimiento específico',
     sub='La <strong>Constitución Política</strong> es el primero de los conocimientos específicos que exige el formato de la Convocatoria 285-2026, y no se pregunta en abstracto: se pregunta aplicada a tu cargo. Hoy verás los <strong>derechos fundamentales</strong> que tocan tu trabajo —petición, debido proceso, habeas data, igualdad, intimidad—, los <strong>mecanismos de protección</strong> y cuándo procede cada uno, el régimen constitucional de la <strong>función pública</strong> (arts. 122 a 131): la carrera como regla general, la responsabilidad de los servidores, las inhabilidades e incompatibilidades, y el fundamento del <strong>régimen especial de la PGN</strong> en los artículos 275 a 284.',
     badges=['⏱ 100-120 min', '📜 Constitución', '📖 Específico'],
     fmeta='Constitución Política aplicada a la función pública y al empleo (Constitución Política y Decreto Ley 262 de 2000)',

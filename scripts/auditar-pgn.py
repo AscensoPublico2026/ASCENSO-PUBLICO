@@ -209,7 +209,10 @@ def auditar_html(path, duenos, dias, es_sim=False):
     if dias:
         for d in sorted(set(dias)):
             D = f'Día {d}'
-            okb = re.search(r'📅 ' + D + r' de 21', s); okf = re.search(r'Finalizar ' + D + r'\s*<', s)
+            # El total de días lo fija el plan, no este auditor: los cursos con 14
+            # guías funcionales van a 23 días. La coherencia del total la revisa
+            # scripts/auditar-plan-dias.py.
+            okb = re.search(r'📅 ' + D + r' de \d+', s); okf = re.search(r'Finalizar ' + D + r'\s*<', s)
             okk = re.search(r'kicker[^>]*>\s*(?:🎯\s*)?' + D + r'\b', s)
             if es_sim:
                 # un simulacro no tiene botón «Finalizar Día N» ni el kicker de una guía:
@@ -218,7 +221,7 @@ def auditar_html(path, duenos, dias, es_sim=False):
             else:
                 falt = [n for n, v in (('insignia', okb), ('botón Finalizar', okf), ('kicker', okk)) if not v]
             if falt: add('ALTO', 'día', f"{D}: falta/incoherente en {', '.join(falt)}")
-        otros = set(int(x) for x in re.findall(r'Finalizar Día (\d+)', s)) | set(int(x) for x in re.findall(r'📅 Día (\d+) de 21', s))
+        otros = set(int(x) for x in re.findall(r'Finalizar Día (\d+)', s)) | set(int(x) for x in re.findall(r'📅 Día (\d+) de \d+', s))
         if otros - set(dias): add('CRITICO', 'día', f"muestra días ajenos {sorted(otros - set(dias))} (plan: {sorted(set(dias))})")
     # preguntas
     Q, fmt = preguntas(s); R['formato'] = fmt; R['npreg'] = len(Q)
