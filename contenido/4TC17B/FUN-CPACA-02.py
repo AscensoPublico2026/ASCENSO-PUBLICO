@@ -7,6 +7,7 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol, modulos, armar
 from _brenda import IDENTIDAD, CARGO, PLURAL, meta
 from _lib import aplicar_todas as _ap
 from _regimen import TODAS as _REGIMEN
+from _fugas import DIAN as _FUGAS
 
 META = meta(
     codigo='FUN-CPACA-4TC17B-02',
@@ -24,6 +25,7 @@ META = meta(
 S = secciones_mapeadas('guias/FUN-ADM-09-cpaca-principios-procedimiento.html')
 cabeza, mods = modulos(S[2])
 S[2] = armar(cabeza, mods, set(range(8, 16)))
+S = _ap(S, _FUGAS, estricto=False)   # restos de la base de la DIAN
 
 CIERRE = '''
       <div class="modulo-head"><div class="modulo-n">★</div><h3>El acto de personal, leído con el CPACA en la mano</h3></div>
