@@ -207,7 +207,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (1,
   'Usted es Técnico Investigador de la DNIE y practicó ayer una prueba técnica en una investigación disciplinaria que aún está en instrucción: no se ha formulado pliego de cargos ni se ha ordenado archivo. Un abogado se presenta en la Dirección, se identifica, dice que representa «los intereses de la familia» del quejoso y pide que le permitan consultar el expediente y el acta de la diligencia. No exhibe poder ni aparece reconocido como apoderado de ningún sujeto procesal. Insiste en que la petición es urgente porque hay términos corriendo y le pide que al menos le cuente verbalmente qué se encontró.',
-  '¿Cuál es la actuación correcta?',
+  'El abogado no exhibe poder ni aparece reconocido como apoderado, el expediente sigue en instrucción y le pide que al menos le cuente verbalmente qué se encontró. ¿Cuál es la actuación correcta?',
   ['Permitirle consultar únicamente el acta de la diligencia técnica, que es un documento elaborado por usted, y no el resto del expediente, que sí está sometido a reserva legal.',
    'No darle acceso ni describirle el contenido, orientarlo sobre el canal formal para elevar su solicitud ante el servidor competente, y dejar constancia de la solicitud recibida.',
    'Atender la solicitud verbalmente sin entregar documentos, porque contarle lo esencial no constituye entrega de información reservada y evita una queja por mala atención.',
@@ -217,7 +217,7 @@ P = [
 
  (3,
   'Usted elaboró y radicó un informe técnico que soporta una investigación en curso. Dos días después, al revisar su libreta de campo, advierte que en el informe escribió que la diligencia inició a las 9:40 a. m. cuando en realidad inició a las 10:40 a. m.: digitó mal la hora. El dato no cambia ningún resultado técnico, pero sí aparece en el acta y en el oficio remisorio. Su jefe inmediato está en comisión y regresa en cuatro días. Un compañero le dice que lo deje así, «porque una hora no le importa a nadie y si lo corrige va a parecer que el informe está mal hecho».',
-  '¿Qué debe hacer?',
+  'El dato no cambia ningún resultado pero aparece en el acta y en el oficio remisorio, su jefe regresa en cuatro días y le aconsejan dejarlo así para que el informe no parezca mal hecho. ¿Qué debe hacer con ese error de hora?',
   ['Dejar el dato como está, porque el error no altera el resultado técnico de la prueba practicada y una corrección formal podría restar credibilidad al informe ya radicado.',
    'Esperar a que su jefe regrese de la comisión y, si para entonces nadie ha advertido la inconsistencia, no hacer nada, porque la corrección ya habría perdido toda utilidad práctica.',
    'Corregir el archivo digital del informe y volverlo a cargar al sistema con la hora correcta, sin dejar rastro de la versión anterior, para que el expediente quede consistente.',
@@ -227,7 +227,7 @@ P = [
 
  (0,
   'La DNIE presta apoyo técnico a un despacho que investiga un posible detrimento. Usted practica la prueba técnica delegada y, al documentar los resultados, encuentra un hallazgo claro y verificable. El servidor del despacho solicitante lo llama y le pide que en el informe «concluya que el servidor investigado incurrió en la falta, para no perder tiempo», porque con eso puede avanzar más rápido. Le explica que es solo una formulación y que al final la conclusión será la misma. El informe debe entregarse mañana.',
-  '¿Cuál conducta corresponde a su rol y a las dos competencias evaluadas?',
+  'El informe debe entregarse mañana y el servidor del despacho le pide que concluya que el investigado incurrió en la falta, asegurando que al final la conclusión será la misma. ¿Cuál conducta corresponde a su rol y a las dos competencias evaluadas?',
   ['Describir en el informe la metodología, los hallazgos y sus resultados, sin calificar la falta ni atribuir responsabilidad, y poner esos resultados en conocimiento del servidor competente.',
    'Incluir la conclusión pedida, pues quien solicitó el apoyo conoce el proceso y asume la responsabilidad de la calificación jurídica que se consigne en el informe técnico.',
    'Incluir la conclusión en un párrafo separado, advirtiendo que se trata de una apreciación del técnico y no de una decisión, de modo que el despacho pueda usarla o descartarla.',
@@ -237,7 +237,7 @@ P = [
 
  (2,
   'Su grupo de trabajo usa desde hace años una plantilla propia para las actas de diligencia: es cómoda, todos la conocen y ha funcionado. Hace un mes la Dirección adoptó un formato institucional nuevo, con numeración y campos obligatorios distintos, y lo comunicó por memorando. Hoy debe levantar un acta y la compañera que lo acompaña le dice que use la plantilla antigua «porque el formato nuevo es engorroso y en el grupo seguimos con la de siempre». Usted verifica que el memorando está vigente y que el formato nuevo está publicado.',
-  '¿Qué debe hacer?',
+  'El memorando que adoptó el formato institucional está vigente y publicado, y su compañera le pide usar la plantilla antigua porque en el grupo siguen con la de siempre. ¿Qué debe hacer al levantar el acta de hoy?',
   ['Usar la plantilla antigua, porque es la práctica consolidada del grupo y mantener la uniformidad interna del equipo evita inconsistencias entre las actas de una misma investigación.',
    'Usar la plantilla antigua y transcribir después la información al formato nuevo, para no retrasar la diligencia y cumplir igualmente con el formato institucional al final del trámite.',
    'Usar el formato institucional vigente y, si considera que dificulta el trabajo, plantear la observación con una propuesta concreta por el canal institucional, dejando constancia.',
@@ -247,7 +247,7 @@ P = [
 
  (1,
   'Debe cargar al sistema de información institucional el acta y los anexos de una diligencia practicada esta mañana. El sistema está caído por una falla técnica reportada a la mesa de ayuda y nadie sabe cuándo se restablecerá. El protocolo de la dependencia exige el cargue dentro de la jornada. Un compañero le propone dos salidas: dejarlo para mañana sin más, o cargarlo mañana con la fecha de hoy «para que el sistema no muestre un incumplimiento». Usted tiene el acta firmada, los anexos digitalizados y el reporte del incidente.',
-  '¿Cuál es la actuación de nivel C esperada?',
+  'El protocolo exige el cargue dentro de la jornada, el sistema está caído con incidente reportado y le proponen dejarlo para mañana o cargarlo con la fecha de hoy. ¿Cuál es la actuación de nivel C esperada?',
   ['Cargar mañana la información con la fecha de hoy, ya que la diligencia efectivamente se practicó hoy y la demora es atribuible a una falla del sistema, no a su gestión.',
    'Dejar constancia escrita de la falla y de la información lista, informarla por el canal de reporte, y cargarla en cuanto el sistema se restablezca con su fecha real de cargue.',
    'Esperar a que el sistema se restablezca y cargarla entonces sin ninguna constancia adicional, porque la falla fue reportada a la mesa de ayuda y ese reporte ya documenta el hecho.',
@@ -257,7 +257,7 @@ P = [
 
  (3,
   'Un servidor de otra dependencia lo llama: necesita con urgencia el apoyo técnico de la DNIE para una diligencia de mañana y le pide que «lo vaya alistando» mientras formaliza la solicitud. No existe aún solicitud escrita, ni se ha establecido la metodología, ni hay delegación del servidor competente para ejercer funciones de policía judicial en ese caso. El servidor insiste en que la urgencia es real, que lo conoce de otros apoyos y que la formalización llegará «en el transcurso del día».',
-  '¿Cuál es la actuación correcta?',
+  'No hay solicitud escrita, ni metodología establecida, ni delegación para ejercer policía judicial, y el servidor insiste en que la formalización llegará en el transcurso del día. ¿Cuál es la actuación correcta?',
   ['Iniciar el alistamiento completo y practicar la diligencia mañana, y pedir que la solicitud escrita y la delegación se incorporen al expediente cuando estén listas.',
    'Negarse a cualquier gestión y no responder más llamadas sobre el caso, porque sin solicitud escrita previa la DNIE no tiene ninguna actuación posible frente a esa dependencia.',
    'Practicar la diligencia bajo la responsabilidad del servidor que la solicita, dejando constancia en el acta de que la solicitud escrita estaba pendiente al momento de actuar.',
@@ -267,7 +267,7 @@ P = [
 
  (0,
   'Practicando una prueba técnica delegada en una investigación disciplinaria, usted advierte un hecho que, además de lo disciplinario, podría ser constitutivo de delito, y otro que apunta a un posible detrimento patrimonial. El objeto de su delegación no cubre ninguno de los dos: se limita a una prueba técnica específica. Un compañero le sugiere ampliar por su cuenta el alcance del trabajo «ya que está allí» y otro, dejarlo por fuera del informe «porque no se lo pidieron».',
-  '¿Qué corresponde hacer?',
+  'El objeto de su delegación no cubre ninguno de los dos hallazgos, y le sugieren ampliar el alcance por su cuenta ya que está allí, o dejarlos fuera del informe porque no se lo pidieron. ¿Qué corresponde hacer?',
   ['Documentar los hechos tal como los observó, dentro del informe y sin calificarlos jurídicamente, y ponerlos en conocimiento del servidor competente para que decida y compulse si procede.',
    'Ampliar el alcance de la prueba técnica para precisar los dos hallazgos, de modo que el informe llegue al despacho con el soporte completo y no se pierdan elementos materiales valiosos.',
    'Omitirlos del informe técnico y comentarlos verbalmente al despacho solicitante, para no exceder el objeto de la delegación ni dejar en el expediente material ajeno a lo pedido.',
@@ -277,7 +277,7 @@ P = [
 
  (2,
   'Su usuario del sistema de información tiene permisos para cargar actas e informes. Un compañero del grupo, que hoy debe cargar un informe con término que vence, se quedó sin acceso porque su contraseña expiró y la mesa de ayuda demora en restablecerla. Le pide prestada su clave «solo para esa carga», y le recuerda que ya lo han hecho antes sin consecuencias. Usted sabe que el registro quedará asociado a su usuario y que el informe que se cargará no es de su autoría.',
-  '¿Cuál es la actuación correcta?',
+  'El registro quedará asociado a su usuario, el informe que se cargará no es de su autoría y el compañero le recuerda que ya lo han hecho antes sin consecuencias. ¿Cuál es la actuación correcta?',
   ['Prestarle la clave para esa única carga y cambiarla inmediatamente después, de modo que el término se cumpla y el acceso extraordinario quede cerrado el mismo día.',
    'Cargar usted mismo el informe de su compañero con su propio usuario, ya que así la clave no se comparte y el término se cumple sin afectar la seguridad de su cuenta.',
    'No compartir la clave ni cargar documentos ajenos como propios, apoyar la gestión del restablecimiento ante la mesa de ayuda e informar al superior el riesgo de incumplimiento del término.',
@@ -287,7 +287,7 @@ P = [
 
  (1,
   'Debe archivar el informe técnico y los anexos de un apoyo ya concluido. Al consultar la Tabla de Retención Documental de la dependencia, encuentra que la serie que describe con más precisión este tipo de documento no aparece de forma literal: hay dos series parecidas y ninguna coincide exactamente con el caso, que mezcla soporte técnico y actuación de policía judicial. El término para dejar el archivo organizado vence el viernes y la persona encargada de archivo está incapacitada.',
-  '¿Cuál es la conducta de nivel C?',
+  'Ninguna de las dos series de la Tabla de Retención coincide exactamente con el caso, el plazo vence el viernes y la persona encargada de archivo está incapacitada. ¿Cuál es la conducta de nivel C?',
   ['Archivar en la serie que más se parezca y anotar en la carpeta una nota explicando la duda, de modo que quien revise después pueda reclasificar el documento si lo considera necesario.',
    'Consultar por el canal institucional al responsable de gestión documental o a quien lo supla, dejar constancia escrita de la consulta y archivar conforme a la orientación recibida.',
    'Crear una carpeta nueva con el nombre del caso y custodiarla aparte hasta que la encargada de archivo regrese, para no clasificar erróneamente un documento con valor probatorio.',
@@ -297,7 +297,7 @@ P = [
 
  (3,
   'Un conocido suyo le escribe por mensajería instantánea: se enteró de que usted trabaja en la DNIE y que su hermano está vinculado a una investigación disciplinaria. Le pide, «entre nosotros», que le confirme solo si ya se practicó una prueba técnica en ese caso y, si es posible, qué arrojó. Aclara que no quiere documentos ni copias, solo saber «cómo va la cosa» para tranquilizar a la familia, y le promete que no le dirá a nadie que la información salió de usted.',
-  '¿Cuál es la actuación correcta?',
+  'Su conocido le pide confirmar «entre nosotros» si ya se practicó la prueba y qué arrojó, aclara que no quiere documentos y le promete que no dirá de dónde salió. ¿Cuál es la actuación correcta?',
   ['Confirmarle únicamente si la prueba ya se practicó, sin mencionar resultados, porque el hecho de que exista una diligencia no constituye por sí mismo información reservada.',
    'Responderle que no puede dar información por ese canal, pero ofrecerle una conversación personal donde pueda orientarlo con más detalle sobre la situación procesal de su hermano.',
    'Verificar primero si su hermano es sujeto procesal y, en caso afirmativo, darle la información solicitada, ya que los sujetos procesales tienen derecho de acceso a la actuación.',
@@ -307,7 +307,7 @@ P = [
 
  (2,
   'Al revisar el expediente de un apoyo técnico que recibió para continuar, usted advierte que faltan dos folios referidos a la recepción de un elemento: el registro de entrega no coincide con el inventario y nadie en el grupo recuerda quién lo recibió. El plazo para rendir su informe vence en dos días. Un compañero le dice que reconstruya el dato «de memoria, que seguro fue así» y otro, que no mencione nada «porque fue antes de que usted llegara al caso».',
-  '¿Qué debe hacer?',
+  'El registro de entrega no coincide con el inventario, nadie recuerda quién recibió el elemento, su plazo vence en dos días y le aconsejan reconstruir el dato de memoria o no mencionarlo. ¿Qué debe hacer?',
   ['Reconstruir el registro faltante con la información que los compañeros recuerden y advertirlo verbalmente al jefe, para que el expediente quede completo antes de rendir su informe.',
    'Rendir el informe sin aludir a la inconsistencia, porque ocurrió antes de que usted asumiera el caso y señalarla podría afectar injustamente a quienes intervinieron antes.',
    'Dejar constancia escrita y detallada de la inconsistencia, informarla por el canal institucional al competente y rendir el informe señalando expresamente el alcance que ese vacío impone.',
@@ -317,7 +317,7 @@ P = [
 
  (0,
   'Dos parámetros parecen chocar. El protocolo interno de la DNIE exige que todo informe técnico se remita por el sistema de gestión documental con los anexos digitalizados. El despacho que solicitó el apoyo le pide, por correo, que le envíe el informe directamente en físico «porque el sistema le abre los anexos muy pesados y los necesita para una audiencia de mañana». Ambas instrucciones son razonables y provienen de servidores que tienen competencia sobre su trabajo.',
-  '¿Cuál es la actuación de nivel C?',
+  'Las dos instrucciones son razonables y provienen de servidores con competencia sobre su trabajo, y el despacho necesita los anexos para una audiencia de mañana. ¿Cuál es la actuación de nivel C ante ese choque de parámetros?',
   ['Remitir el informe por el sistema conforme al protocolo y, además, informar al despacho esa remisión y gestionar por el canal interno la entrega física adicional que requiere para la audiencia.',
    'Atender la instrucción del despacho solicitante y entregar el informe en físico, porque es quien tiene la necesidad concreta y conoce el uso procesal que dará al documento mañana.',
    'Cumplir el protocolo interno y no entregar nada en físico, informando al despacho que debe descargar los anexos del sistema, que es el único canal institucional previsto para la remisión.',
@@ -327,7 +327,7 @@ P = [
 
  (1,
   'Usted detecta que la información de un caso en el que participó circuló fuera del círculo que debía conocerla: en una conversación ajena al trabajo, un tercero menciona con precisión un dato que solo aparece en el acta de la diligencia técnica que usted levantó, y que a esa fecha nadie más debía conocer. No sabe quién la divulgó ni por qué canal, y teme que señalar el hecho genere un ambiente de sospecha en el grupo, sobre todo porque uno de los compañeros con acceso al expediente es amigo suyo desde antes de entrar a la entidad. Nadie más parece haberlo advertido y el caso sigue en instrucción.',
-  '¿Cuál es la actuación correcta?',
+  'Nadie más parece haberlo advertido, el caso sigue en instrucción y uno de los compañeros con acceso al expediente es amigo suyo desde antes de entrar a la entidad. ¿Cuál es la actuación correcta?',
   ['Averiguar discretamente dentro del grupo quién pudo haberla divulgado y, solo si confirma al responsable, informarlo al jefe inmediato con el nombre y los elementos que haya reunido.',
    'Informar el hecho por el canal institucional, con los datos concretos que conoce y sin atribuir responsabilidad a nadie, para que quien es competente adelante la verificación.',
    'Reforzar sus propias medidas de seguridad y no informar el hecho, ya que no tiene certeza de lo ocurrido y una denuncia sin pruebas podría afectar injustamente a un compañero.',
@@ -337,7 +337,7 @@ P = [
 
  (3,
   'Una diligencia técnica que usted practica por delegación se extiende más allá del horario oficial porque el elemento a examinar solo estuvo disponible al final de la tarde, cuando la dependencia que lo custodiaba pudo facilitarlo. El protocolo de la dependencia no regula expresamente qué hacer cuando la diligencia se prolonga fuera de la jornada: no lo prohíbe ni lo autoriza. Usted tiene el acta lista, firmada por los intervinientes, y el registro de la hora real de cierre, que es posterior al horario. Un compañero le dice que anote la hora de cierre dentro de la jornada «para no abrir un problema administrativo».',
-  '¿Cuál es la actuación de nivel C?',
+  'El protocolo no prohíbe ni autoriza prolongar la diligencia fuera de la jornada, usted tiene el acta firmada con la hora real de cierre y le aconsejan anotarla dentro del horario. ¿Cuál es la actuación de nivel C?',
   ['Anotar la hora de cierre dentro del horario oficial, porque la diligencia se inició en jornada y el protocolo no exige consignar una prolongación que no está regulada.',
    'Consignar la hora real y no informar nada más, dado que el protocolo no regula el caso y, por lo tanto, no existe un deber específico de reportar la prolongación ocurrida.',
    'No cerrar el acta ese día y reanudar la diligencia al día siguiente dentro del horario, para que todo el procedimiento quede enmarcado en la jornada oficial de trabajo.',
@@ -347,10 +347,10 @@ P = [
 
  (2,
   'Usted propone una mejora real: un campo adicional en el formato de acta que evitaría las confusiones de fechas que han aparecido en varios apoyos. La presenta por escrito al jefe inmediato, que responde que la estudiará con la Dirección y que por ahora se siga usando el formato vigente. Pasan tres semanas sin respuesta. Entre tanto, usted debe levantar dos actas más y sabe que el campo adicional las haría más claras. Un compañero le dice que lo incluya «total, es una mejora y nadie se va a oponer».',
-  '¿Qué debe hacer?',
+  'El jefe respondió que lo estudiaría con la Dirección y que por ahora se siga con el formato vigente, pasaron tres semanas sin respuesta y debe levantar dos actas más. ¿Qué debe hacer con su propuesta de mejora?',
   ['Incluir el campo adicional en las dos actas, ya que la mejora fue propuesta formalmente, no fue rechazada y añadir información nunca puede perjudicar la claridad de un documento.',
    'Incluirlo solo en una de las dos actas, a modo de prueba piloto, y presentar el resultado comparado al jefe para acelerar la decisión pendiente de la Dirección sobre su propuesta.',
-   'Usar el formato vigente sin modificaciones y reiterar por escrito la propuesta, pidiendo respuesta y dejando constancia de las confusiones de fechas que la justifican.',
+   'Usar únicamente el formato vigente, sin modificaciones, y reiterar por escrito la propuesta, pidiendo respuesta y dejando constancia de las confusiones de fechas que la justifican.',
    'Usar el formato vigente y abandonar la propuesta, dado que el silencio de tres semanas indica que la Dirección no considera necesaria la modificación planteada por usted.'],
   'La iniciativa se canaliza como propuesta, nunca como cambio no aprobado: mientras no se adopte, el formato vigente se aplica tal cual. Lo que sí corresponde es insistir por escrito y documentar el problema que la mejora resolvería.',
   'Aplicar unilateralmente la mejora —aunque sea «solo en una acta» como piloto— es modificar un parámetro que usted no adopta. Y abandonar la propuesta por el silencio desaprovecha una iniciativa legítima que debe reiterarse por el canal.'),

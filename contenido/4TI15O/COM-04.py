@@ -262,7 +262,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (2,
   'Usted practica por delegación una prueba técnica en una investigación disciplinaria. Durante la diligencia, una persona presente reconoce de viva voz haber manipulado el equipo y le dice que está dispuesta a «firmar lo que sea». Un compañero que lo acompaña le sugiere recibirle de inmediato una declaración y dejarla firmada, «para que no se arrepienta». El objeto de su delegación se limita a la práctica de una prueba técnica sobre el equipo, y el despacho solicitante no está presente en el lugar.',
-  '¿Cuál es la actuación que corresponde a su rol?',
+  'Su delegación se limita a la prueba técnica sobre el equipo, el despacho no está presente y su compañero le sugiere recibirle la declaración de inmediato para que no se arrepienta. ¿Cuál es la actuación que corresponde a su rol?',
   ['Recibir la declaración y anexarla al informe, ya que se trata de una manifestación espontánea cuya pérdida podría afectar irremediablemente la investigación disciplinaria en curso.',
    'Recibir la declaración por escrito pero sin firma, para dejar registro del contenido sin que constituya formalmente una prueba testimonial practicada fuera del objeto de la delegación.',
    'Documentar en el acta que la persona hizo esa manifestación, continuar con la prueba técnica delegada y poner el hecho en conocimiento del servidor competente para que decida.',
@@ -272,7 +272,7 @@ P = [
 
  (0,
   'Mientras examina documentación contable en una diligencia técnica, usted advierte registros que podrían corresponder a un posible peculado y, además, a un detrimento patrimonial. Su delegación se refiere exclusivamente a verificar la autenticidad de tres soportes. Un compañero le dice que lo correcto es remitir copia de los hallazgos directamente a la Fiscalía y a la Contraloría, «porque son las autoridades competentes y así se gana tiempo».',
-  '¿Qué corresponde hacer?',
+  'Su delegación se refiere solo a verificar la autenticidad de tres soportes, y su compañero propone remitir copia directamente a la Fiscalía y a la Contraloría para ganar tiempo. ¿Qué corresponde hacer con esos hallazgos?',
   ['Describir los hallazgos en el informe como hechos observados, sin calificarlos jurídicamente, y ponerlos en conocimiento del servidor competente, a quien corresponde decidir la compulsa de copias.',
    'Remitir copia de los hallazgos a la Fiscalía y a la Contraloría e informar de ello al despacho solicitante, ya que la competencia penal y fiscal corresponde a esas entidades y no a la PGN.',
    'Limitar el informe a la verificación de autenticidad que le fue delegada y abstenerse de mencionar los otros hallazgos, por tratarse de materias ajenas al objeto de su actuación técnica.',
@@ -282,7 +282,7 @@ P = [
 
  (3,
   'Un servidor de una procuraduría regional le pide por teléfono que, aprovechando que usted estará en la ciudad por otro apoyo, «haga de una vez» una inspección en una oficina relacionada con un caso suyo. Le dice que es urgente, que él asume la responsabilidad y que la solicitud formal y la delegación llegarán después. Usted no tiene delegación para ese asunto ni ha acordado metodología alguna con esa dependencia. Usted sabe que ese servidor ha tramitado antes solicitudes correctas y que la Dirección sí presta ese tipo de apoyo cuando se pide por el conducto previsto.',
-  '¿Cuál es la actuación correcta?',
+  'Usted no tiene delegación para ese asunto ni metodología acordada, aunque ese servidor ha tramitado antes solicitudes correctas y la Dirección sí presta ese apoyo por el conducto previsto. ¿Cuál es la actuación correcta?',
   ['Practicar la inspección dejando constancia en el acta de que la solicitud formal estaba pendiente, ya que el servidor que la pide asume expresamente la responsabilidad de la actuación.',
    'Practicar una inspección preliminar sin levantar acta, para no formalizar una actuación sin delegación, y repetirla formalmente cuando llegue la solicitud escrita correspondiente.',
    'Negarse y no dar curso a la petición, informando al servidor que debe tramitar la solicitud y que la DNIE no puede atender requerimientos formulados por vía telefónica.',
@@ -292,7 +292,7 @@ P = [
 
  (1,
   'Usted proyectó un auto por solicitud del despacho competente. El jefe del despacho está de permiso y su informe técnico, con el auto proyectado, debe salir hoy porque hay un término. La secretaría del despacho le dice que firme usted el auto «como quien lo elaboró», que así ha pasado otras veces y que después se formaliza. El contenido del auto es exactamente el que el despacho pidió y usted no tiene dudas sobre su corrección técnica.',
-  '¿Qué debe hacer?',
+  'El jefe del despacho está de permiso, el término vence hoy, la secretaría asegura que así ha pasado otras veces y usted no tiene dudas sobre la corrección técnica del auto. ¿Qué debe hacer ante la petición de que lo firme?',
   ['Firmar el auto indicando expresamente que lo hace en calidad de quien lo elaboró, de modo que quede claro que la decisión de fondo sigue correspondiendo al despacho competente.',
    'No firmar el auto, remitir el proyecto por el canal institucional e informar por escrito el riesgo del término, para que el despacho disponga quién tiene competencia para suscribirlo.',
    'Firmar el auto para proteger el término y solicitar al despacho que, al regreso del jefe, se expida un acto de ratificación que convalide formalmente la suscripción que usted hizo.',
@@ -302,7 +302,7 @@ P = [
 
  (2,
   'Durante una diligencia técnica autorizada, una persona intenta retirar del lugar un elemento que usted identificó como relevante para el objeto de la prueba. Usted está acompañado por un compañero y no hay servidores del despacho presentes. La persona se niega a entregarlo y hay tensión en el lugar. Un compañero le dice que la retenga hasta que llegue alguien del despacho, «porque usted tiene funciones de policía judicial».',
-  '¿Cuál es la actuación correcta?',
+  'No hay servidores del despacho presentes, la persona se niega a entregar el elemento y su compañero le dice que la retenga porque usted tiene funciones de policía judicial. ¿Cuál es la actuación correcta?',
   ['Retener a la persona hasta que llegue un servidor del despacho, ya que la delegación de funciones de policía judicial le permite asegurar el lugar y las personas durante la diligencia.',
    'Recuperar el elemento por sus propios medios y consignar en el acta la resistencia de la persona, para asegurar el material probatorio que el despacho necesita para decidir el caso.',
    'No retener a la persona, documentar con precisión en el acta lo ocurrido y el elemento involucrado, y comunicar de inmediato la situación al competente y a la autoridad que corresponda.',
@@ -312,7 +312,7 @@ P = [
 
  (0,
   'Un ciudadano llega a la Dirección preguntando por el estado de una investigación en la que usted practicó una prueba técnica. Pide que usted le explique «qué encontró y qué va a pasar ahora». Es amable, parece informado del caso y menciona detalles que coinciden con lo que usted vio. Usted no sabe si tiene calidad de sujeto procesal y no hay nadie más en el punto de atención en ese momento. Su jefe está en otra diligencia y la Dirección no tiene en ese momento a nadie más que domine la técnica que el caso exige.',
-  '¿Cómo debe actuar?',
+  'El ciudadano menciona detalles que coinciden con lo que usted vio, usted no sabe si es sujeto procesal, no hay nadie más en el punto de atención y su jefe está en otra diligencia. ¿Cómo debe actuar?',
   ['Explicarle cuál es su rol y cuál es el canal para solicitar información sobre la actuación, sin describir hallazgos ni anticipar consecuencias, y dejar constancia de la solicitud.',
    'Explicarle lo que encontró sin anticipar consecuencias, ya que los hallazgos técnicos son hechos objetivos y lo reservado es la decisión de fondo que adopte el servidor competente.',
    'Verificar en el sistema si el ciudadano es sujeto procesal y, si lo es, explicarle los hallazgos de la prueba técnica, que es información de su propio proceso y a la que tiene derecho.',
@@ -322,7 +322,7 @@ P = [
 
  (3,
   'Su jefe le asigna apoyar un caso que exige una técnica que usted no domina: la ha visto aplicar, pero nunca la ha practicado y sabe que un error de ejecución puede inutilizar el material. El término es corto, en el grupo nadie más está disponible y su jefe da por sentado que usted puede hacerlo. Admitirlo le incomoda porque llegó hace poco a la Dirección. La diligencia está programada para pasado mañana, el material es único y, si se inutiliza, no existe forma de reponerlo ni de repetir la prueba.',
-  '¿Cuál es la conducta esperada?',
+  'La diligencia es pasado mañana, el material es único y si se inutiliza no hay forma de reponerlo, nadie más está disponible y admitirlo le incomoda porque llegó hace poco. ¿Cuál es la conducta esperada?',
   ['Practicar la prueba siguiendo el procedimiento documentado, y consignar en el informe que era la primera vez que aplicaba esa técnica para que el despacho valore ese factor.',
    'Practicar la prueba y pedir después a un compañero con experiencia que revise el resultado, de modo que un eventual error de ejecución pueda detectarse antes de rendir el informe.',
    'Aceptar la asignación sin observaciones, ya que cuestionar la propia capacidad ante una instrucción del jefe puede leerse como falta de disposición hacia las necesidades del grupo.',
@@ -332,7 +332,7 @@ P = [
 
  (1,
   'Un compañero del grupo, con más años en la entidad, le comenta que en la DNIE «siempre» se ha practicado cierta prueba técnica omitiendo un paso del protocolo, «porque ese paso no aporta nada y solo alarga la diligencia». Usted revisa el protocolo vigente y confirma que el paso está previsto y no tiene excepciones. Mañana debe practicar esa prueba y el compañero lo acompañará. El protocolo fue adoptado por la Dirección hace dos años y está publicado en el repositorio interno, sin ninguna nota de suspensión ni de excepción.',
-  '¿Qué debe hacer?',
+  'El protocolo fue adoptado hace dos años, está publicado sin nota de excepción, el paso omitido sí está previsto y mañana el compañero lo acompañará a practicar esa prueba. ¿Qué debe hacer?',
   ['Seguir la práctica del grupo para no generar un conflicto con un compañero de más experiencia, y plantear después la inquietud al jefe en una conversación informal sobre el protocolo.',
    'Aplicar el protocolo completo, explicarlo al compañero con naturalidad, y si considera que el paso es innecesario, proponer su revisión por escrito al superior con el sustento del caso.',
    'Aplicar el protocolo completo y reportar por escrito a su superior que el compañero omite ese paso, para que la Dirección adopte las medidas que estime pertinentes frente a esa práctica.',
@@ -342,7 +342,7 @@ P = [
 
  (2,
   'Le delegan practicar una prueba técnica sobre tres elementos. Al llegar, la dependencia que los custodia solo tiene dos: el tercero no aparece en el inventario y nadie sabe dónde está. Usted puede practicar la prueba sobre los dos disponibles. El término vence en dos días y el despacho solicitante insiste en recibir el informe a tiempo. La dependencia que custodia los elementos no entrega certificación en el acto y su jefe inmediato se encuentra fuera de la ciudad hasta mañana por la tarde.',
-  '¿Cuál es la actuación correcta?',
+  'La dependencia solo tiene dos de los tres elementos y no entrega certificación en el acto, su jefe está fuera de la ciudad hasta mañana y el término vence en dos días. ¿Cuál es la actuación correcta?',
   ['Practicar la prueba sobre los dos elementos disponibles y rendir el informe sin aludir al tercero, para que el despacho reciba a tiempo el resultado de lo que sí pudo examinarse.',
    'No practicar ninguna prueba hasta que aparezca el tercer elemento, porque un informe parcial podría llevar al despacho a conclusiones incompletas sobre el conjunto del material.',
    'Practicar la prueba sobre los dos disponibles, dejar constancia escrita de la ausencia del tercero y de su alcance en el resultado, e informarla de inmediato al competente.',
@@ -352,7 +352,7 @@ P = [
 
  (0,
   'Usted detecta que el informe técnico de un compañero, ya remitido, contiene una afirmación que excede lo que la técnica aplicada permite concluir: afirma una causa cuando el procedimiento solo permitía describir un estado. El compañero es amigo suyo, el caso sigue en instrucción y el despacho aún no ha decidido. Nadie más lo ha advertido y señalarlo podría generar tensión en el grupo. El informe del compañero ya fue remitido por el canal oficial y usted conoce el material porque participó como apoyo en la misma diligencia.',
-  '¿Qué corresponde hacer?',
+  'El informe del compañero ya fue remitido por el canal oficial, el caso sigue en instrucción, usted conoce el material porque participó en la misma diligencia y señalarlo podría generar tensión. ¿Qué corresponde hacer?',
   ['Poner la observación técnica en conocimiento del superior por escrito, de manera objetiva y referida a la afirmación concreta, para que quien es competente valore su incidencia en el caso.',
    'Comentarlo primero con el compañero para que sea él quien lo corrija, y solo informarlo al superior si no lo hace en un plazo razonable antes de que el despacho adopte su decisión.',
    'No intervenir, porque el informe es responsabilidad de quien lo suscribió y una observación suya sobre el trabajo ajeno excedería el alcance de su propio rol dentro del grupo.',
@@ -362,7 +362,7 @@ P = [
 
  (3,
   'El despacho solicitante le pide que, además de la prueba técnica delegada, «de una vez» recomiende en el informe qué medidas debería adoptar para proteger el material en el futuro. Usted tiene criterio técnico para hacerlo y la recomendación sería útil. Pero su delegación se refiere a practicar una prueba y el formato del informe técnico no contempla un apartado de recomendaciones. La solicitud le llegó por correo del despacho y el informe debe rendirse pasado mañana, dentro del término que la propia dependencia fijó.',
-  '¿Cómo debe proceder?',
+  'Su delegación se refiere solo a practicar la prueba, el formato del informe no contempla recomendaciones, y el despacho se lo pide por correo dentro del término que él mismo fijó. ¿Cómo debe proceder?',
   ['Incluir las recomendaciones en el informe, porque provienen de su criterio técnico y fueron expresamente solicitadas por la dependencia que pidió el apoyo a la Dirección.',
    'No incluirlas y no mencionar el tema, porque el objeto de la delegación es practicar la prueba y cualquier añadido alteraría el formato institucional del informe técnico.',
    'Incluirlas en el informe en un apartado creado para ello, advirtiendo que son recomendaciones técnicas y no conclusiones derivadas de la prueba practicada por delegación.',
@@ -372,7 +372,7 @@ P = [
 
  (1,
   'Lleva ocho meses en el cargo y le ofrecen participar en un grupo de trabajo que estudiará la actualización de los protocolos técnicos de la Dirección. Implica dedicar tiempo fuera de sus apoyos asignados y usted tiene cuatro casos en curso, dos con término próximo. Su jefe le dice que la decisión es suya y que valorará su criterio para organizarse. Es su primera invitación de este tipo desde que ingresó y el grupo de trabajo se reunirá dos veces por semana durante el próximo mes.',
-  '¿Cuál es la conducta que integra mejor las cinco competencias?',
+  'Tiene cuatro casos en curso, dos con término próximo, es su primera invitación de este tipo, el grupo se reunirá dos veces por semana durante un mes y su jefe le dice que la decisión es suya. ¿Cuál es la conducta que integra mejor las cinco competencias?',
   ['Declinar la invitación para no poner en riesgo los términos de sus cuatro casos, y ofrecer participar más adelante, cuando su carga de trabajo se haya reducido de manera estable.',
    'Aceptar e informar por escrito a su jefe cómo reorganizará los apoyos y qué términos podrían verse afectados, pidiendo los ajustes necesarios y dejando constancia del plan.',
    'Aceptar sin condiciones, porque la participación en la mejora de los protocolos es una muestra de responsabilidad con la organización que pesa más que la carga de trabajo propia.',
@@ -382,7 +382,7 @@ P = [
 
  (2,
   'En una diligencia conjunta con otra entidad, un servidor de esa entidad le pide que le entregue copia del acta que usted acaba de levantar, «para su propio expediente». No existe designación previa de comisión conjunta para ese asunto, el caso es de la PGN y usted no tiene instrucción alguna sobre entrega de documentos a terceros. El servidor insiste en que es lo habitual en este tipo de diligencias. La diligencia aún no ha terminado, el acta no ha sido remitida al expediente y usted es el único servidor de la PGN presente en el lugar.',
-  '¿Qué corresponde hacer?',
+  'No existe designación previa de comisión conjunta, el caso es de la PGN, el acta no se ha remitido al expediente y usted es el único servidor de la PGN presente. ¿Qué corresponde hacer ante esa petición de copia?',
   ['Entregar copia del acta, ya que fue levantada en una diligencia en la que ese servidor estuvo presente y conoce de primera mano todo su contenido y las circunstancias del caso.',
    'Entregar copia del acta suprimiendo los datos personales que contiene, de modo que se atienda la solicitud sin comprometer la protección de la información de las personas involucradas.',
    'No entregar copia, explicar que la solicitud debe tramitarse ante el servidor competente de la PGN y dejar constancia escrita de la petición recibida durante la diligencia.',
@@ -392,8 +392,8 @@ P = [
 
  (0,
   'Después de nueve días de curso usted se da cuenta de que, en los simulacros, falla sobre todo en las preguntas donde la opción correcta consiste en «no actuar y poner en conocimiento», porque instintivamente elige la opción que resuelve el problema de inmediato. Le quedan doce días de preparación y el bloque funcional, más extenso, está por comenzar. Usted lleva un registro de los simulacros resueltos y puede ver que el patrón se repite en las tres últimas sesiones de práctica.',
-  '¿Cuál es la mejor manera de corregirlo?',
-  ['Identificar en cada caso, antes de mirar las opciones, qué parte del problema corresponde a su rol y qué parte al competente, y usar esa frontera como primer filtro de descarte.',
+  'Le quedan doce días, el bloque funcional está por comenzar y su registro muestra que el patrón se repite en las tres últimas sesiones de práctica. ¿Cuál es la mejor manera de corregir ese patrón de error?',
+  ['Identificar siempre en cada caso, antes de mirar las opciones, qué parte del problema corresponde a su rol y qué parte al competente, y usar esa frontera como primer filtro de descarte.',
    'Memorizar que, ante la duda, la opción correcta es siempre la que consiste en consultar al superior, ya que el nivel Técnico implica apoyo y nunca decisión autónoma sobre un caso.',
    'Dedicar los doce días restantes a repetir simulacros comportamentales hasta que el patrón se automatice, y abordar el bloque funcional solo con los resúmenes de cada guía.',
    'Concentrarse en el bloque funcional, que pesa más en la prueba, y confiar en que el criterio comportamental se afinará por sí solo con la práctica de los casos funcionales.'],
@@ -402,7 +402,7 @@ P = [
 
  (3,
   'Un familiar le pregunta en qué trabaja exactamente y, al explicarle, le dice: «entonces tú investigas y determinas quién es el culpable». Usted advierte que esa idea es la que tiene mucha gente, incluida alguna persona que lo ha tratado en el punto de atención, y se da cuenta de que explicar mal su rol genera expectativas que después no puede cumplir. La persona del punto de atención se había molestado justamente porque esperaba de usted una respuesta sobre el resultado del caso.',
-  '¿Cuál es la forma correcta de explicar el alcance de su cargo?',
+  'La persona del punto de atención se había molestado justamente porque esperaba de usted una respuesta sobre el resultado del caso, y explicar mal el rol genera expectativas que no puede cumplir. ¿Cuál es la forma correcta de explicar el alcance de su cargo?',
   ['Que su cargo investiga los hechos y determina técnicamente la responsabilidad, que luego el despacho formaliza en una decisión escrita conforme al procedimiento disciplinario aplicable.',
    'Que su cargo practica pruebas técnicas y, cuando los hallazgos son claros, concluye en el informe quién incurrió en la falta para que el despacho confirme esa conclusión y la firme.',
    'Que es un cargo de apoyo sin margen de decisión propio, cuya función consiste en ejecutar las instrucciones que el despacho competente imparta en cada caso que le sea asignado.',

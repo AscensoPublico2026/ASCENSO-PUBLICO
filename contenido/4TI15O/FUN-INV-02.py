@@ -188,7 +188,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (1,
   'Usted practica una prueba técnica delegada en una dependencia. Mientras trabaja, un servidor que presenció los hechos se le acerca y empieza a contarle con detalle lo que, según él, ocurrió realmente. Nadie del despacho está presente. Su delegación se refiere al examen de dos equipos y no incluye recibir entrevistas ni declaraciones. El servidor habla con ganas y dice que después no va a querer repetirlo. Es su primera diligencia en esa dependencia y el acta sigue abierta sobre la mesa.',
-  '¿Cuál es la actuación correcta?',
+  'Su delegación cubre el examen de dos equipos y no incluye recibir versiones, nadie del despacho está presente, el acta sigue abierta y el servidor dice que después no va a querer repetirlo. ¿Cuál es la actuación correcta?',
   ['Escucharlo con atención y no dejar ninguna constancia, porque recibir versiones excede el objeto de su delegación y registrarlas podría dar a la conversación un valor que no tiene.',
    'No formularle preguntas, consignar en el acta lo que manifestó tal como lo dijo, informarle ante quién puede rendir su versión y poner el hecho en conocimiento del competente.',
    'Recibirle una manifestación escrita y firmada en ese momento, para que la información no se pierda, y anexarla al informe técnico como soporte del contexto de los hechos.',
@@ -198,8 +198,8 @@ P = [
 
  (0,
   'Durante una diligencia, un servidor afirma que el equipo nunca salió de la oficina. Usted tiene a la vista un registro de salida firmado por él tres semanas antes. Él insiste, se altera y le pide que no deje constancia de lo que dijo. Hay dos testigos presentes y el acta sigue abierta. La diligencia fue delegada esta mañana y el registro de salida está a la vista de los presentes. Usted conoce al servidor de apoyos anteriores y nunca había tenido un incidente con él.',
-  '¿Cómo debe proceder?',
-  ['Consignar textualmente lo que afirma, consignar la existencia y el contenido del registro de salida como hecho documental, y no confrontarlo ni pedirle que explique la diferencia.',
+  'El registro de salida firmado por él está a la vista de los presentes, hay dos testigos, el acta sigue abierta y él se altera y le pide que no deje constancia. ¿Cómo debe proceder?',
+  ['Consignar siempre textualmente lo que afirma, consignar la existencia y el contenido del registro de salida como hecho documental, y no confrontarlo ni pedirle que explique la diferencia.',
    'Confrontarlo con el registro de salida y consignar su explicación, de modo que la contradicción quede resuelta en el acta antes de que la diligencia se cierre formalmente.',
    'Consignar únicamente el registro de salida, que es el documento objetivo, y omitir la manifestación por ser contraria a lo que la prueba documental ya acredita en el expediente.',
    'Atender su petición y no consignar la manifestación, dejando únicamente constancia del registro de salida y de que el servidor estuvo presente durante toda la diligencia.'],
@@ -208,7 +208,7 @@ P = [
 
  (3,
   'Un compañero sostiene que el Ministerio Público «no tiene nada que hacer» en el proceso penal y que la PGN solo actúa en lo disciplinario. Otro afirma que el agente del Ministerio Público puede acusar junto con la Fiscalía. El jefe pide la precisión para un documento interno, porque varios del grupo van a presentar la prueba. Varios del grupo presentan la prueba la próxima semana y el documento sale firmado por el jefe de la Dirección.',
-  '¿Cuál es la precisión correcta?',
+  'Varios del grupo presentan la prueba la próxima semana, el documento sale firmado por el jefe y en la mesa se dice que el Ministerio Público no actúa en lo penal o que puede acusar con la Fiscalía. ¿Cuál es la precisión correcta?',
   ['El Ministerio Público no interviene en el proceso penal: su función se limita al control disciplinario y a la vigilancia de la conducta oficial de los servidores públicos.',
    'El agente del Ministerio Público ejerce la acción penal junto con la Fiscalía cuando los hechos involucran a servidores públicos en ejercicio de sus funciones.',
    'El Ministerio Público interviene únicamente en la etapa de juicio oral, como garante del debido proceso, y no en las etapas anteriores del proceso penal acusatorio.',
@@ -218,7 +218,7 @@ P = [
 
  (2,
   'Usted analiza un volumen de registros de acceso a un sistema y, al cruzarlos con los horarios de la dependencia, encuentra una diferencia de once ingresos que no corresponden a ninguna jornada laboral registrada. El despacho le pide que el informe explique por qué ocurrieron esos ingresos. Usted puede describir la discrepancia y su magnitud con precisión, pero no establecer su causa. El informe debe rendirse pasado mañana y el cruce quedó documentado en una hoja de cálculo con sus fórmulas.',
-  '¿Cómo debe redactar el informe?',
+  'El cruce quedó documentado en una hoja de cálculo con sus fórmulas, usted puede describir la discrepancia y su magnitud pero no su causa, y el despacho le pide explicar por qué ocurrieron. ¿Cómo debe redactar el informe?',
   ['Explicando la causa más probable de los ingresos conforme a su experiencia técnica, y advirtiendo que se trata de una hipótesis sujeta a verificación posterior del despacho.',
    'Omitiendo la discrepancia del informe, dado que no es posible explicarla y consignarla sin explicación podría inducir a conclusiones erróneas sobre la conducta investigada.',
    'Describiendo la discrepancia, su magnitud y el método del cruce, con las limitaciones de ese método, sin explicar la causa, que es una valoración del competente.',
@@ -228,7 +228,7 @@ P = [
 
  (1,
   'Durante una diligencia usted advierte que un registro está siendo sobrescrito en ese momento desde un equipo de la oficina y que, si no actúa, la información anterior se perderá. Su delegación autoriza asegurar y examinar los equipos de ese área. El despacho no responde llamadas y no hay nadie más de la PGN en el lugar. Usted está solo con un compañero, la delegación escrita está en su poder y el proceso continúa en la pantalla.',
-  '¿Cuál es la actuación correcta?',
+  'Su delegación autoriza asegurar y examinar los equipos de esa área, el proceso continúa en la pantalla, el despacho no responde llamadas y usted está solo con un compañero. ¿Cuál es la actuación correcta?',
   ['Esperar la respuesta del despacho antes de cualquier actuación material, porque una medida adoptada sin instrucción expresa podría exponer lo actuado a exclusión posterior.',
    'Asegurar de inmediato los equipos comprendidos en la delegación, documentando la hora, el estado en que los halló y el riesgo advertido, e informarlo por escrito en cuanto sea posible.',
    'Ordenar al servidor que está usando el equipo que detenga la operación y permanezca en el lugar hasta que el despacho responda, dejando constancia de la instrucción impartida.',
@@ -238,18 +238,18 @@ P = [
 
  (3,
   'Un compañero sostiene que la prueba practicada en el proceso penal sirve tal cual en el disciplinario, «porque es la misma prueba y ya fue recaudada por una autoridad». El jefe pide la precisión porque el despacho quiere incorporar unos elementos de una investigación penal en curso. La investigación penal lleva cuatro meses y el despacho disciplinario tiene un término corriendo. El despacho quiere incorporar los elementos esta misma semana, antes de evaluar el expediente.',
-  '¿Cuál es la precisión correcta?',
+  'El despacho quiere incorporar los elementos esta semana antes de evaluar el expediente, la investigación penal lleva cuatro meses y su compañero sostiene que la prueba sirve tal cual. ¿Cuál es la precisión correcta?',
   ['Sirve tal cual: una prueba recaudada por autoridad competente conserva su valor en cualquier actuación, sin que se requiera trámite adicional para incorporarla al expediente.',
    'No sirve en ningún caso: cada actuación debe recaudar su propia prueba, porque los estándares de una y otra jurisdicción son incompatibles entre sí y no admiten traslado.',
    'Sirve solo cuando el proceso penal haya terminado con sentencia ejecutoriada, momento en el cual la prueba adquiere la firmeza necesaria para ser trasladada a otra actuación.',
-   'Puede trasladarse lo descubierto por la Fiscalía y no debatido en juicio, sometiéndolo a contradicción en el proceso disciplinario; si la penal sigue en curso, se pide al fiscal del caso.'],
+   'Puede trasladarse lo descubierto por la Fiscalía y no debatido en juicio, sometiéndolo siempre a contradicción en el proceso disciplinario; si la penal sigue en curso, se pide al fiscal del caso.'],
   'El traslado es posible y tiene una condición que define todo: la contradicción dentro del proceso disciplinario. Y si la investigación penal está en curso, los elementos se piden al fiscal del caso, que decide qué puede entregar sin afectarla.',
   'Ni entra sin trámite, ni está vedado el traslado, ni hay que esperar la sentencia: la condición es la contradicción.'),
 
  (0,
   'Al redactar el acta de una diligencia, usted debe consignar lo que un servidor manifestó. Él dijo textualmente: «eso no lo sabía, a mí nunca me explicaron ese procedimiento». Un compañero le sugiere escribir «el servidor manifestó que desconocía el procedimiento», que es más breve y dice lo mismo. El acta se cierra hoy y los dos testigos presentes escucharon la frase completa. Usted debe cerrar el acta antes de salir de la dependencia, que ya está en horario de cierre.',
-  '¿Cuál es la precisión correcta sobre la técnica de documentación?',
-  ['Debe consignarse textualmente: el resumen traduce y pierde la diferencia entre no saber, no recordar y no haber sido informado, que puede ser decisiva al valorar la culpabilidad.',
+  'Los dos testigos escucharon la frase completa, el acta se cierra hoy antes de salir de la dependencia y su compañero sugiere resumir lo dicho en una paráfrasis más breve. ¿Cuál es la precisión correcta sobre la técnica de documentación?',
+  ['Debe consignarse siempre textualmente: el resumen traduce y pierde la diferencia entre no saber, no recordar y no haber sido informado, que puede ser decisiva al valorar la culpabilidad.',
    'El resumen es preferible porque hace el acta más legible, siempre que refleje fielmente el sentido de lo manifestado y no altere la sustancia de lo que la persona expresó.',
    'Debe consignarse el resumen y, además, anexar una grabación de la manifestación, de modo que el texto sea breve y el contenido completo quede siempre disponible para el lector.',
    'Es indiferente, porque la valoración de lo manifestado corresponde al servidor competente y la forma de consignarlo no incide en el resultado de esa valoración jurídica.'],
@@ -258,7 +258,7 @@ P = [
 
  (2,
   'El despacho le pide practicar una prueba técnica y, además, «indagar discretamente» con los compañeros del investigado qué saben del asunto, porque así se gana tiempo antes de ordenar testimonios. La delegación escrita se refiere al examen de un archivo digital. El servidor del despacho insiste en que es solo para orientar la investigación. La solicitud llegó por teléfono esta mañana y la diligencia está programada para pasado mañana.',
-  '¿Cuál es la actuación correcta?',
+  'La delegación escrita se refiere al examen de un archivo digital, la solicitud llegó por teléfono esta mañana y el servidor insiste en que indagar discretamente es solo para orientar la investigación. ¿Cuál es la actuación correcta?',
   ['Hacer las averiguaciones de manera informal y sin dejar constancia, dado que no constituyen entrevistas formales y solo buscan orientar el trabajo del despacho solicitante.',
    'Hacer las averiguaciones y consignar en el informe lo que recoja, señalando que se obtuvo de manera informal y a solicitud verbal del despacho durante el apoyo técnico.',
    'No hacerlas: practicar lo delegado, dejar constancia escrita de la solicitud recibida e informar que recoger versiones requiere delegación y las garantías del procedimiento.',
@@ -268,7 +268,7 @@ P = [
 
  (1,
   'En la verificación documental de un expediente usted encuentra que un acta está fechada el 14 de mayo y narra un hecho ocurrido el 19 de mayo. Nada más en el documento explica la diferencia. El despacho espera el informe esta semana y le pregunta si el acta «es falsa». El expediente está en instrucción y usted conserva fotografías de las dos páginas del acta. El acta hace parte del material que usted debía verificar por delegación escrita del competente.',
-  '¿Cómo debe responder en el informe?',
+  'El acta está fechada el 14 de mayo y narra un hecho del 19, nada en el documento explica la diferencia, usted conserva fotografías de las dos páginas y el despacho pregunta si es falsa. ¿Cómo debe responder en el informe?',
   ['Señalando que el acta es falsa, ya que una fecha anterior al hecho que narra es objetivamente imposible y constituye por sí misma una irregularidad documental verificable.',
    'Consignando el hallazgo de consistencia interna —la fecha del acta y la del hecho narrado— sin calificarlo, y poniéndolo en conocimiento del competente para lo de su cargo.',
    'Consignando el hallazgo y añadiendo que la causa más probable es un error de digitación, de modo que el competente disponga de una explicación técnica razonable del hecho.',
@@ -278,7 +278,7 @@ P = [
 
  (3,
   'Un compañero afirma que el principio de oportunidad permite a la Fiscalía archivar cualquier caso y que, por eso, no vale la pena documentar bien un hallazgo penal. El jefe pide la precisión porque la idea está circulando en el grupo y afecta la calidad de los informes. La idea viene circulando desde la semana pasada y ya se nota en la calidad de dos informes del grupo. Dos informes del grupo salieron la semana pasada con hallazgos descritos de manera muy escueta.',
-  '¿Cuál es la precisión correcta?',
+  'Dos informes del grupo ya salieron con hallazgos descritos de manera muy escueta, la idea circula desde la semana pasada y afecta la calidad del trabajo. ¿Cuál es la precisión correcta sobre el principio de oportunidad?',
   ['Tiene razón: el principio de oportunidad otorga a la Fiscalía una facultad discrecional de archivo que hace irrelevante la calidad del soporte documental del hallazgo.',
    'El principio de oportunidad no existe en el ordenamiento colombiano: toda noticia criminal debe ser investigada hasta su terminación mediante sentencia o preclusión.',
    'El principio de oportunidad solo aplica a delitos querellables, de modo que en los delitos contra la administración pública la Fiscalía siempre debe adelantar la investigación.',
@@ -288,7 +288,7 @@ P = [
 
  (0,
   'Al observar el estado de un elemento antes de recolectarlo, usted advierte un rastro de apertura en el precinto. El despacho le pregunta si el precinto fue manipulado. Usted puede describir con precisión el rastro, su ubicación y sus características, y fotografiarlo. Hay tres personas presentes y el elemento todavía no se ha recolectado ni embalado. Es la primera vez que usted encuentra un precinto en ese estado y el despacho pregunta por teléfono.',
-  '¿Cómo debe consignarlo?',
+  'Usted puede describir el rastro, su ubicación y características y fotografiarlo, hay tres personas presentes, el elemento no se ha recolectado y el despacho pregunta por teléfono si fue manipulado. ¿Cómo debe consignarlo?',
   ['«El precinto presenta un rastro de apertura en el extremo superior, con las siguientes características y dimensiones…», acompañado de fotografía y medición, sin afirmar que fue manipulado.',
    '«El precinto fue manipulado», porque un rastro de apertura es un signo inequívoco y afirmarlo en esos términos permite al despacho actuar con la celeridad que el caso exige.',
    '«El precinto presenta signos de posible manipulación», fórmula que describe el hallazgo y, a la vez, advierte al despacho de cuál es su significado más probable.',
@@ -298,7 +298,7 @@ P = [
 
  (2,
   'La diligencia se desvió del programa metodológico: de cinco equipos previstos, dos están fuera de la sede en reparación y uno fue dado de baja hace un mes. Usted puede examinar hoy los dos restantes. El despacho no responde y el término vence pasado mañana. Usted ya levantó el acta de lo encontrado en la sede y conserva los soportes que la dependencia le entregó. El programa metodológico lo acordó usted mismo con el despacho hace dos semanas, por escrito.',
-  '¿Cuál es la actuación correcta?',
+  'El programa metodológico lo acordó usted con el despacho por escrito hace dos semanas, dos equipos están en reparación, uno fue dado de baja, el despacho no responde y el término vence pasado mañana. ¿Cuál es la actuación correcta?',
   ['Suspender la diligencia y reprogramarla para cuando los cinco equipos estén disponibles, de modo que el informe pueda rendirse sobre el objeto completo de la delegación.',
    'Examinar los dos disponibles y rendir el informe sin aludir a los otros tres, para que el resultado se refiera únicamente a lo que efectivamente pudo examinarse.',
    'Examinar los dos disponibles, consignar con precisión qué ocurrió con los otros tres y con qué soporte, y precisar en el informe qué puede y qué no puede sostenerse.',
@@ -308,7 +308,7 @@ P = [
 
  (1,
   'El despacho le solicita el informe para mañana y, al revisarlo, usted advierte que en un apartado escribió que el servidor «ocultó» un documento. Lo que usted documentó es que el documento no estaba en la carpeta donde debía estar y que no hay constancia de su salida. El informe no ha sido remitido. El informe está impreso y listo para firma, y el despacho lo espera a primera hora. El apartado está en la página cuatro del informe y usted conserva el acta de la verificación.',
-  '¿Qué debe corregir?',
+  'Lo que usted documentó es que el documento no estaba donde debía y que no hay constancia de su salida, pero escribió que el servidor lo «ocultó», y el informe está listo para firma. ¿Qué debe corregir?',
   ['Nada: «ocultó» describe el resultado de la verificación documental y es la forma más clara de comunicar al despacho lo que el examen efectivamente estableció.',
    'Sustituir «ocultó» por la descripción de lo verificado —el documento no obra en la carpeta y no hay constancia de salida— sin atribuir una conducta ni una intención.',
    'Mantener «ocultó» y añadir una nota aclarando que la atribución de la conducta corresponde al servidor competente y no al técnico que elaboró el informe.',
@@ -318,7 +318,7 @@ P = [
 
  (3,
   'Un testigo que usted debe atender en una diligencia pide que su identidad no quede en el acta porque teme represalias. Usted no tiene instrucción sobre el punto y el procedimiento exige identificar a los intervinientes. La diligencia está en curso y el testigo insiste en que, de lo contrario, no dirá nada. Nadie más de la PGN está presente y el acta todavía no se ha cerrado ni leído a los intervinientes. El testigo habla en voz baja para que los demás presentes no lo escuchen pedirlo.',
-  '¿Cuál es la actuación correcta?',
+  'El procedimiento exige identificar a los intervinientes, el testigo lo pide en voz baja para que nadie lo escuche, nadie más de la PGN está presente y el acta no se ha cerrado. ¿Cuál es la actuación correcta?',
   ['Acceder a la petición y consignar lo manifestado sin identificar a la persona, porque proteger al testigo prevalece sobre la formalidad de la identificación en el acta.',
    'Negarse y consignar la identidad de todos modos, dejando constancia de la petición, porque el procedimiento no admite excepciones y la protección no es asunto del técnico.',
    'Consignar la identidad en un documento separado que se remita aparte al despacho, de modo que el acta quede sin el dato y la identificación exista en otro soporte.',
@@ -328,7 +328,7 @@ P = [
 
  (2,
   'Faltan cuatro días para la prueba. En los simulacros de este bloque usted reconoce bien las etapas del proceso penal, pero falla los casos de diligencia: elige la opción que «resuelve» la situación —recibir la declaración, confrontar al testigo, explicar la discrepancia, ampliar el examen—. Su registro muestra ese patrón en siete de los últimos diez casos. Lleva un registro de los simulacros resueltos y puede ver exactamente qué opción eligió cada vez que falló.',
-  '¿Cuál es la mejor manera de corregirlo?',
+  'Su registro muestra ese patrón en siete de los últimos diez casos: elige la opción que resuelve la situación —recibir la declaración, confrontar al testigo, ampliar el examen—. ¿Cuál es la mejor manera de corregirlo?',
   ['Memorizar las etapas del proceso penal y los roles de cada interviniente, porque dominar el marco hará evidente qué corresponde hacer en cada situación concreta de diligencia.',
    'Resolver más simulacros de este bloque hasta que la intuición mejore, dejando el repaso de las técnicas de documentación para los días previos a la presentación de la prueba.',
    'Aplicar el denominador común de los ocho patrones: hacer lo que el título autoriza, documentar lo demás y poner en conocimiento de quien decide. Lo que «resuelve» el problema suele invadir competencia ajena.',

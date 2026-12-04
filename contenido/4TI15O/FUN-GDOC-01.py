@@ -106,7 +106,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (2,
   'El jefe de la Dirección está en comisión y debe salir hoy un oficio dirigido a otra entidad solicitando información para un apoyo técnico. Usted proyectó el oficio y está impecable. La secretaría le dice que lo firme usted «como quien lo elaboró», que así ha pasado otras veces y que después se formaliza. El término para la solicitud vence hoy y la entidad destinataria cierra en dos horas. Usted lleva poco tiempo en la Dirección y es la primera vez que le piden algo así.',
-  '¿Cuál es la actuación correcta?',
+  'El término vence hoy, la entidad destinataria cierra en dos horas, el jefe está en comisión, usted lleva poco tiempo en la Dirección y la secretaría asegura que así ha pasado otras veces. ¿Cuál es la actuación correcta?',
   ['Firmar el oficio indicando expresamente que lo hace en calidad de quien lo elaboró, de modo que quede claro que la decisión de fondo no es suya sino de la Dirección.',
    'Firmar el oficio para proteger el término y solicitar que, al regreso del jefe, se expida un acto que convalide formalmente la suscripción que usted realizó por necesidad.',
    'No firmar: remitir el proyecto por el canal institucional e informar por escrito el riesgo del término, para que se disponga quién tiene competencia para suscribirlo.',
@@ -116,7 +116,7 @@ P = [
 
  (0,
   'Llega a la Dirección una petición de información sobre un apoyo técnico que la DNIE prestó. El solicitante no es sujeto procesal y el expediente está en instrucción: no se ha formulado pliego de cargos ni se ha ordenado archivo. El jefe le pide proyectar la respuesta y el término legal corre. La petición llegó por correo certificado hace ocho días y el jefe quiere la respuesta mañana para revisarla. Nadie más en la Dirección ha atendido una petición así y el jefe confía en el proyecto que usted presente.',
-  '¿Cómo debe proyectarse la respuesta?',
+  'El solicitante no es sujeto procesal, el expediente está en instrucción, la petición llegó hace ocho días y el jefe quiere la respuesta mañana para revisarla. ¿Cómo debe proyectarse la respuesta?',
   ['Informando que la actuación es reservada en esa etapa conforme al art. 115 del CGD, indicando el canal y los requisitos para que un interesado legitimado la solicite, y respondiendo dentro del término.',
    'Guardando silencio hasta que el expediente deje de ser reservado, dado que cualquier respuesta sobre una actuación reservada vulneraría la reserva legal que la protege.',
    'Entregando la información solicitada, porque la Ley 1712 de 2014 consagra el acceso a la información pública como regla general y la reserva debe interpretarse restrictivamente.',
@@ -126,7 +126,7 @@ P = [
 
  (3,
   'Una petición dirigida a la DNIE corresponde, por su contenido, a una procuraduría regional. El jefe le pide proyectar lo que corresponda. El término general para responder ya corre y el peticionario escribió desde otra ciudad. La petición llegó al correo institucional de la Dirección y el jefe quiere el proyecto hoy mismo para firmarlo. El peticionario anunció que insistirá si no recibe respuesta y el jefe quiere evitar una queja.',
-  '¿Qué debe proyectarse?',
+  'La petición llegó al correo institucional, el término general ya corre, el peticionario escribió desde otra ciudad y anunció que insistirá si no recibe respuesta. ¿Qué debe proyectarse?',
   ['Una respuesta de fondo elaborada con la información que la Dirección tenga disponible, aunque el asunto no sea de su competencia, para no dejar al peticionario sin respuesta.',
    'Un archivo de la petición por falta de competencia, con constancia en el expediente, dado que la Dirección no puede pronunciarse sobre asuntos ajenos a sus funciones.',
    'Una devolución de la petición al interesado explicándole que debe dirigirla a la dependencia competente, con la indicación de cuál es y de cómo puede ubicarla.',
@@ -136,7 +136,7 @@ P = [
 
  (1,
   'Usted proyecta la respuesta a una petición y advierte que, para explicar el trámite, el borrador incluye el nombre, la cédula, la dirección y el teléfono de un tercero que aparece en el expediente. Nada de eso es necesario para responder lo que se preguntó. El término vence mañana. El tercero no tiene relación alguna con lo que el peticionario preguntó y el jefe revisa el borrador mañana. El peticionario preguntó únicamente por el estado del trámite, nada sobre personas.',
-  '¿Qué corresponde hacer?',
+  'El tercero no tiene relación con lo que se preguntó, el peticionario preguntó únicamente por el estado del trámite y el jefe revisa el borrador mañana. ¿Qué corresponde hacer con esos datos personales?',
   ['Mantener los datos, porque obran en el expediente y suprimirlos podría dejar la respuesta incompleta frente a lo que el peticionario efectivamente consultó.',
    'Suprimir los datos del tercero que no son necesarios para responder lo preguntado, aplicando el principio de minimización, y dejar la respuesta ceñida a su finalidad.',
    'Mantener los datos pero advertir al peticionario que no puede divulgarlos, dejando constancia de esa advertencia en el cuerpo de la respuesta que se remite.',
@@ -146,7 +146,7 @@ P = [
 
  (2,
   'Un oficio que usted proyectó y que el jefe firmó salió con un error: el número de radicado del expediente al que se refiere está equivocado, de modo que la entidad destinataria no podrá ubicarlo. El oficio ya fue radicado y enviado hace dos días. Nadie ha reclamado todavía. La entidad destinataria no ha acusado recibo y usted conserva el borrador original con el radicado correcto. El jefe que lo firmó está en comisión y regresa la próxima semana a la Dirección.',
-  '¿Cuál es la actuación correcta?',
+  'El oficio salió hace dos días con el radicado equivocado, la entidad no ha acusado recibo, usted conserva el borrador con el dato correcto y el jefe que lo firmó regresa la próxima semana. ¿Cuál es la actuación correcta?',
   ['Reimprimir el oficio con el radicado correcto, hacerlo firmar de nuevo y enviarlo con el mismo número de radicación, de modo que sustituya al anterior sin dejar rastro del error.',
    'No hacer nada hasta que la entidad destinataria reclame, momento en el cual se enviará la aclaración correspondiente con el número correcto del expediente.',
    'Informar por escrito el error al jefe y proyectar la comunicación aclaratoria que corresponda, dejando constancia del error y de la corrección en el expediente.',
@@ -156,8 +156,8 @@ P = [
 
  (0,
   'Debe levantar el acta de una reunión en la que se acordó la metodología de un apoyo técnico. Durante la reunión hubo una discusión en la que dos participantes discreparon abiertamente y uno de ellos pide que «eso no quede en el acta, que al final se acordó lo mismo». La reunión fue esta mañana, asistieron seis personas y el acta debe quedar lista hoy para la firma de los asistentes. Dos de los asistentes ya preguntaron cuándo podrán revisar el borrador del acta.',
-  '¿Cómo debe elaborarse el acta?',
-  ['Consignando lo tratado y lo acordado con fidelidad, incluida la existencia de las posiciones discrepantes y la decisión final, sin transcribir la discusión palabra por palabra.',
+  'Asistieron seis personas, el acta debe quedar lista hoy para la firma, dos asistentes ya preguntaron por el borrador y uno pide que la discrepancia no quede consignada. ¿Cómo debe elaborarse el acta?',
+  ['Consignando siempre lo tratado y lo acordado con fidelidad, incluida la existencia de las posiciones discrepantes y la decisión final, sin transcribir la discusión palabra por palabra.',
    'Consignando únicamente el acuerdo final, dado que es lo que produce efectos y la discusión previa no tiene relevancia para la ejecución del apoyo técnico acordado.',
    'Transcribiendo íntegramente la discusión, incluidas las intervenciones textuales de los participantes, para que el acta refleje con exactitud todo lo ocurrido en la reunión.',
    'Consignando el acuerdo final y atendiendo la petición del participante, dejando constancia aparte, en un documento interno, de que hubo posiciones discrepantes.'],
@@ -166,7 +166,7 @@ P = [
 
  (3,
   'Le piden expedir una constancia de que un expediente fue entregado a la Dirección en una fecha determinada. Usted no participó en esa entrega y lo que tiene es el registro del sistema, que muestra la fecha pero no quién entregó físicamente el expediente. La solicitud llegó por escrito y la respuesta debe salir esta semana con la firma del jefe de la Dirección. Quien la solicita la necesita para un trámite ante otra entidad y la pide para hoy.',
-  '¿Cuál es la actuación correcta?',
+  'Usted no participó en la entrega y solo tiene el registro del sistema, que muestra la fecha pero no quién entregó el expediente, y quien la solicita la necesita hoy para un trámite ante otra entidad. ¿Cuál es la actuación correcta?',
   ['Expedir la constancia con la fecha que muestra el sistema, que es el registro oficial de la entidad y basta para acreditar el hecho que se solicita certificar.',
    'Negarse a expedir cualquier tipo de constancia, porque usted no presenció el hecho y dar fe de algo que no observó compromete directamente su responsabilidad personal.',
    'Expedir la constancia señalando el nombre de quien, según sus compañeros, hizo la entrega, de modo que el documento quede completo y plenamente útil.',
@@ -176,7 +176,7 @@ P = [
 
  (1,
   'Está organizando los documentos de un apoyo ya concluido y debe archivarlos. La TRD de la dependencia tiene dos series parecidas y ninguna coincide exactamente con el caso, que mezcla soporte técnico y actuación de policía judicial. El término para dejar el archivo organizado vence el viernes y la persona encargada está incapacitada. El apoyo se concluyó hace un mes y los documentos están sobre su escritorio, sin clasificar todavía.',
-  '¿Cuál es la actuación correcta?',
+  'Ninguna de las dos series de la TRD coincide exactamente con el caso, el plazo vence el viernes, la persona encargada está incapacitada y los documentos siguen sin clasificar. ¿Cuál es la actuación correcta?',
   ['Archivar en la serie de mayor tiempo de retención, porque conservar más tiempo un documento nunca causa perjuicio y evita el riesgo de una eliminación anticipada.',
    'Consultar por el canal institucional al responsable de gestión documental o a quien lo supla, dejar constancia escrita de la consulta y archivar conforme a la orientación recibida.',
    'Archivar en la serie que más se parezca y anotar en la carpeta una nota con la duda, de modo que quien revise después pueda reclasificar el documento si lo estima necesario.',
@@ -186,7 +186,7 @@ P = [
 
  (0,
   'Al recibir un expediente para examinarlo, usted cuenta 209 folios y la última foliación dice 212. La dependencia no sabe explicarlo y le pide que «lo deje cuadrado» antes de devolverlo, porque de lo contrario «va a parecer que perdieron folios». Hay dos personas más presentes en la entrega y el examen está programado para esta misma tarde. La dependencia insiste en que el expediente está completo y que el conteo debe estar mal.',
-  '¿Cuál es la actuación correcta?',
+  'Usted cuenta 209 folios y la foliación dice 212, hay dos personas presentes en la entrega, el examen es esta misma tarde y la dependencia insiste en que el conteo debe estar mal. ¿Cuál es la actuación correcta?',
   ['Consignar por escrito el número que trae la foliación, el conteo real, dónde está la diferencia y lo manifestado por la dependencia, e informarlo al servidor competente.',
    'Refoliar el expediente con el número real de folios, de modo que el documento quede internamente consistente antes de que el examen técnico se practique sobre él.',
    'Devolver el expediente sin examinarlo y solicitar que la dependencia aclare previamente la diferencia, dejando constancia de que el examen quedó pendiente de esa aclaración.',
@@ -196,17 +196,17 @@ P = [
 
  (2,
   'Debe remitir un informe técnico con anexos digitales que suman más de lo que el canal institucional admite. El despacho destinatario lo necesita hoy. Un compañero le sugiere comprimir todo y enviarlo desde su correo personal, «que es más rápido y total el contenido es el mismo». El informe está firmado y los anexos digitales pesan el triple de lo que el canal admite por envío. El despacho destinatario tiene audiencia mañana y llama cada hora preguntando por el envío.',
-  '¿Cuál es la actuación correcta?',
+  'Los anexos pesan el triple de lo que admite el canal, el despacho tiene audiencia mañana y llama cada hora, y su compañero le sugiere enviarlos desde su correo personal. ¿Cuál es la actuación correcta?',
   ['Enviarlo desde el correo personal y dejar constancia en el informe de que el envío se hizo por esa vía debido a la limitación técnica del canal institucional.',
    'Fraccionar el anexo en varios archivos y enviarlos por separado por el canal institucional, aunque ello implique dividir un documento único en partes que deban recomponerse.',
-   'Remitir el informe por el canal institucional, gestionar por el canal interno la entrega del anexo extenso, e informar al despacho ambas cosas dejando constancia.',
+   'Remitir siempre el informe por el canal institucional, gestionar por el canal interno la entrega del anexo extenso, e informar al despacho ambas cosas dejando constancia.',
    'Entregar el anexo en medio físico directamente al servidor del despacho y remitir solo el informe por el canal, sin registrar la entrega del medio físico.'],
   'El canal institucional da trazabilidad y no se sustituye por uno personal. La necesidad real se atiende por una vía compatible y todo queda informado y con constancia.',
   'Un correo personal rompe la trazabilidad por mucha urgencia que haya; fraccionar un documento único lo degrada; y una entrega física sin registro, para el expediente, no ocurrió.'),
 
  (3,
   'Usted elabora una hoja de cálculo para llevar el control de los apoyos de la Dirección: fechas de solicitud, delegación, práctica, rendición y términos. Un compañero le dice que es trabajo perdido, «porque el sistema institucional ya lleva eso y duplicar información genera inconsistencias». Usted elaboró la hoja esta semana y ya le sirvió para anticipar dos vencimientos del grupo. El compañero lo plantea delante del grupo en la reunión semanal de seguimiento.',
-  '¿Cuál es la precisión correcta?',
+  'Su hoja de control ya le sirvió para anticipar dos vencimientos del grupo, y el compañero sostiene delante de todos en la reunión semanal que duplicar información genera inconsistencias. ¿Cuál es la precisión correcta?',
   ['Tiene razón: llevar un control paralelo duplica la información y crea el riesgo de que los dos registros no coincidan, lo que resta credibilidad al trabajo del grupo.',
    'Tiene razón solo si el sistema institucional está actualizado; mientras no lo esté, el control propio sustituye al oficial y prevalece sobre él para efectos de reporte.',
    'Se equivoca: el control propio reemplaza al sistema institucional cuando resulta más completo, y en ese caso debe reportarse a partir de la hoja de cálculo elaborada.',
@@ -216,7 +216,7 @@ P = [
 
  (1,
   'El despacho le pide que proyecte un oficio usando una plantilla que un compañero elaboró hace dos años y que no corresponde al formato institucional vigente. Le dicen que es la que siempre se usa en el grupo y que nadie ha tenido problemas con ella. El oficio debe salir pasado mañana y el formato institucional está publicado en el repositorio interno. El compañero que elaboró la plantilla ya no trabaja en la Dirección y nadie la ha revisado.',
-  '¿Cuál es la actuación correcta?',
+  'El formato institucional está publicado en el repositorio, el compañero que elaboró la plantilla ya no trabaja allí, nadie la ha revisado y el oficio debe salir pasado mañana. ¿Cuál es la actuación correcta?',
   ['Usar la plantilla del grupo, que es la práctica consolidada de la dependencia, y plantear la inquietud sobre el formato en la próxima reunión del equipo de trabajo.',
    'Usar el formato institucional vigente y, si considera que la plantilla del grupo es mejor, proponer su adopción por escrito al superior con el sustento correspondiente.',
    'Usar la plantilla del grupo y ajustar manualmente los elementos que el formato institucional exige, de modo que el documento cumpla con ambos requerimientos a la vez.',
@@ -226,7 +226,7 @@ P = [
 
  (0,
   'Una petición pide copia de un documento que obra en una actuación disciplinaria. El peticionario acredita ser apoderado reconocido del investigado. El expediente está en instrucción. El jefe le pide proyectar la respuesta y el término corre. El poder obra en el expediente y el término para responder vence en cuatro días hábiles. El apoderado llegó personalmente a la Dirección y espera respuesta sobre el trámite. Es la primera solicitud de copias que llega a la Dirección en ese expediente.',
-  '¿Cómo debe proyectarse?',
+  'El poder obra en el expediente, el término vence en cuatro días hábiles, el apoderado espera respuesta en la Dirección y es la primera solicitud de copias en ese expediente. ¿Cómo debe proyectarse la respuesta?',
   ['Verificando la calidad procesal acreditada y, confirmada, dando trámite al acceso conforme al procedimiento, porque la reserva no se opone a los derechos de los sujetos procesales.',
    'Negando el acceso por estar la actuación en instrucción, etapa en la que el art. 115 del CGD establece la reserva de las actuaciones disciplinarias sin excepciones.',
    'Entregando copia del documento de inmediato y sin verificación adicional, dado que el peticionario manifestó ser apoderado del investigado en la actuación disciplinaria.',
@@ -236,7 +236,7 @@ P = [
 
  (2,
   'Usted debe responder una petición cuyo término vence en dos días, pero la información que se requiere está en una dependencia que aún no ha contestado su requerimiento interno. Sin ese insumo no puede elaborarse una respuesta de fondo. La dependencia requerida no responde correos desde la semana pasada y el peticionario ya preguntó por el avance. El término no admite prórroga y usted ya requirió la información por escrito dos veces.',
-  '¿Cuál es la actuación correcta?',
+  'El término vence en dos días y no admite prórroga, usted ya requirió la información por escrito dos veces, la dependencia no responde desde la semana pasada y el peticionario pregunta por el avance. ¿Cuál es la actuación correcta?',
   ['Responder dentro del término con la información disponible, sin mencionar que falta el insumo, para no exponer una demora interna de la entidad ante el peticionario.',
    'Esperar el insumo y responder cuando esté completo, dado que una respuesta parcial no satisface el derecho de petición y podría generar una nueva solicitud del interesado.',
    'Proyectar, dentro del término, la comunicación que informe al peticionario la situación y el plazo en que se dará respuesta de fondo, y reiterar por escrito el requerimiento interno.',
@@ -246,7 +246,7 @@ P = [
 
  (3,
   'Es el último día de contenido. Usted revisa su desempeño y nota que en este bloque falla las preguntas donde la opción correcta implica un trámite más —informar, dejar constancia, consultar— frente a la que resuelve el asunto de una vez. Su registro muestra ese patrón en cinco de los últimos siete casos de este bloque. Lleva un registro de los simulacros resueltos y puede ver exactamente qué opción eligió cada vez que falló.',
-  '¿Cuál es la mejor manera de corregirlo antes del simulacro final?',
+  'Su registro muestra ese patrón en cinco de los últimos siete casos del bloque: falla cuando la opción correcta implica un trámite más —informar, dejar constancia, consultar— frente a la que resuelve el asunto de una vez. ¿Cuál es la mejor manera de corregirlo antes del simulacro final?',
   ['Memorizar los términos del derecho de petición y los elementos del oficio, que son los contenidos que más preguntas generan dentro de este bloque del temario.',
    'Resolver el simulacro final y confiar en que los veinte días de práctica acumulada corrijan el patrón sin un ajuste deliberado del criterio de elección.',
    'Concentrarse en las preguntas de gestión documental, que son las que más falla, y repasar lo demás con los resúmenes y las listas de verificación de las guías.',

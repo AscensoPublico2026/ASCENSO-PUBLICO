@@ -50,7 +50,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (2,
   'Usted está en la sede de la Procuraduría organizando los elementos recaudados en una diligencia cuando se acerca una señora de 78 años, con bastón, que pregunta dónde radicar una queja. Hay cuatro personas esperando turno que llegaron antes que ella y una de ellas protesta en voz alta: dice que «aquí todos tenemos afán» y que no acepta que la atiendan primero. Un compañero le susurra que evite el problema y respete estrictamente el orden de llegada.',
-  '¿Cuál es la actuación correcta frente a la atención preferencial?',
+  'Cuatro personas llegaron antes que ella, una protesta en voz alta y su compañero le susurra que respete estrictamente el orden de llegada. ¿Cuál es la actuación correcta frente a la atención preferencial?',
   ['Respetar estrictamente el orden de llegada, porque la igualdad ante la ley impide dar un trato distinto a unas personas frente a otras en el acceso a los servicios de la entidad.',
    'Pedirle a la señora que regrese en un horario de menor afluencia, cuando pueda ser atendida sin generar molestias entre quienes ya estaban esperando su turno en el punto de atención.',
    'Atenderla de manera preferencial y explicar con cortesía a quienes esperan que se trata de un derecho de las personas mayores, no de un privilegio ni de una decisión discrecional.',
@@ -60,7 +60,7 @@ P = [
 
  (0,
   'Un ciudadano llega alterado porque, según dice, hace un mes presentó una queja y nadie le ha respondido. Habla fuerte, interrumpe y asegura que «aquí nadie trabaja». No amenaza a nadie, pero hay otras personas en la sala y el ambiente se tensiona. Un compañero propone responderle en el mismo tono para «poner orden» y otro sugiere llamar de inmediato al personal de seguridad para que lo retire del lugar.',
-  '¿Cuál es el manejo correcto de la situación?',
+  'La persona habla fuerte e interrumpe pero no amenaza a nadie, hay otras personas en la sala y en el equipo proponen responderle en el mismo tono o llamar a seguridad para retirarlo. ¿Cuál es el manejo correcto de la situación?',
   ['Mantener la calma, escuchar sin interrumpir, reconocer su molestia, verificar el estado del trámite e informarle con precisión los pasos y los tiempos, dejando constancia de lo informado.',
    'Responder con firmeza en el mismo tono para restablecer el orden en la sala y dejar claro que no será atendido mientras no modifique su actitud frente al personal de la entidad.',
    'Llamar de inmediato al personal de seguridad para que lo retire, porque la alteración del orden en una sede pública justifica por sí sola la interrupción de la atención al usuario.',
@@ -70,7 +70,7 @@ P = [
 
  (3,
   'Durante una diligencia, una persona le pregunta por teléfono a usted, que es Técnico Investigador, en qué va la actuación en la que fue citada como testigo y qué encontró la Procuraduría en la entidad. Usted reconoce la voz, sabe que efectivamente es la testigo, y la persona insiste en que «tiene derecho a saber porque es parte del proceso». La llamada entra mientras usted está embalando los elementos y la persona asegura que un funcionario de la entidad «ya le contó algo» y solo quiere confirmarlo.',
-  '¿Qué puede informar y qué no?',
+  'Usted reconoce la voz, sabe que es la testigo, ella insiste en que tiene derecho a saber porque es parte y asegura que un funcionario ya le contó algo. ¿Qué puede informarle y qué no?',
   ['Puede informarle todo lo que ha encontrado, porque quien participa en la actuación tiene derecho de acceso pleno a la información que la entidad haya recaudado hasta ese momento.',
    'No puede informar absolutamente nada, ni siquiera confirmar la existencia de la actuación, porque toda comunicación con un testigo por fuera de la diligencia está prohibida por la ley.',
    'Puede informarle los hallazgos de manera general, sin dar cifras ni nombres, de modo que la persona conozca el sentido de la actuación sin acceder a los detalles reservados del caso.',
@@ -80,7 +80,7 @@ P = [
 
  (1,
   'Llega a la sede una persona que no habla español con fluidez y trae documentos en los que, con dificultad, explica que quiere presentar una queja. Un compañero sugiere pedirle que vuelva con alguien que traduzca, porque «así no se puede atender» y porque podría cometerse un error al entender mal lo que pide. Hay fila en el punto de atención y un compañero insiste en que atenderla tomará el doble de tiempo del que la dependencia puede dedicarle esta mañana.',
-  '¿Cuál es la actuación correcta?',
+  'La persona no habla español con fluidez, hay fila en el punto de atención y su compañero insiste en que atenderla tomará el doble del tiempo disponible esa mañana. ¿Cuál es la actuación correcta?',
   ['Pedirle que regrese acompañada de una persona que traduzca, porque sin una comprensión plena de la solicitud la entidad corre el riesgo de tramitar un asunto distinto al que la persona quiere.',
    'Atenderla con lenguaje claro, apoyos visuales y la ayuda disponible en la entidad, procurando entender su solicitud y dejando constancia de lo recibido, sin exigirle que vuelva acompañada.',
    'Recibirle los documentos sin preguntar nada y darles el trámite que el servidor considere más probable, para no exponerla a una conversación difícil ni hacerla esperar más tiempo del necesario.',
@@ -90,17 +90,17 @@ P = [
 
  (2,
   'El jefe le pide a usted revisar el borrador de una comunicación dirigida a un ciudadano. El texto dice: «En atención a la solicitud del epígrafe, se le informa que, surtido el trámite correspondiente y agotadas las instancias pertinentes, la misma fue objeto de la decisión que en derecho correspondía». El ciudadano es una persona mayor sin formación jurídica que preguntó, simplemente, si su queja seguía o no.',
-  '¿Qué debe observarse sobre la redacción?',
+  'El destinatario es una persona mayor sin formación jurídica que solo preguntó si su queja seguía o no, y el borrador responde con una cadena de fórmulas abstractas. ¿Qué debe observarse sobre la redacción de la comunicación?',
   ['El texto es adecuado, porque el lenguaje técnico-jurídico otorga precisión a las comunicaciones oficiales y protege a la entidad frente a interpretaciones equivocadas del destinatario.',
    'El texto es adecuado siempre que se anexe copia de las normas aplicables, de modo que el ciudadano pueda consultar por su cuenta el significado de los términos empleados en la respuesta.',
-   'El texto incumple el deber de lenguaje claro: debe decir en palabras sencillas qué pasó con la queja, qué sigue y en qué tiempos, sin perder precisión jurídica.',
+   'El texto incumple el deber de lenguaje claro: debe decir siempre en palabras sencillas qué pasó con la queja, qué sigue y en qué tiempos, sin perder nunca precisión jurídica.',
    'El texto debe reemplazarse por una llamada telefónica, porque las comunicaciones escritas resultan siempre más confusas para las personas sin formación jurídica que las explicaciones verbales.'],
   'El lenguaje claro es un deber de la administración: comunicar de modo que el destinatario encuentre, entienda y use la información. Claridad y precisión jurídica no se oponen.',
   'El tecnicismo no da precisión por sí solo, anexar normas no suple la claridad y la llamada no reemplaza la respuesta escrita.'),
 
  (0,
   'Una persona se acerca y, con desconfianza, pregunta: «¿esto que le voy a contar queda guardado o cualquiera lo puede ver?». Trae una denuncia sobre hechos que involucran a su jefe en una entidad pública y teme represalias. Un compañero le dice que le prometa confidencialidad absoluta para que se anime a denunciar, y otro, que le advierta que «en el Estado todo es público». La persona añade que un amigo suyo denunció hace años y «se enteró toda la oficina», y que por eso prefiere no dejar nada por escrito si no hay garantías.',
-  '¿Qué debe informarle usted?',
+  'La persona teme represalias, cuenta que un amigo suyo denunció y se enteró toda la oficina, y en el equipo le sugieren prometerle confidencialidad absoluta o advertirle que en el Estado todo es público. ¿Qué debe informarle usted?',
   ['Que la información se maneja conforme a la ley: hay datos protegidos y actuaciones con reserva, y debe explicarle el alcance real sin prometer una confidencialidad absoluta que la ley no garantiza.',
    'Que puede estar tranquila porque toda la información que entregue será absolutamente confidencial y nadie, en ninguna circunstancia, podrá acceder a su identidad ni al contenido de la denuncia.',
    'Que en el Estado toda la información es pública por mandato de la Ley de Transparencia, de modo que su denuncia y sus datos personales podrán ser consultados por cualquier ciudadano.',
@@ -110,7 +110,7 @@ P = [
 
  (3,
   'La dependencia debe publicar y mantener visible un documento que enuncia los derechos de los usuarios, los medios para garantizarlos y los compromisos de atención. Un compañero sostiene que ese documento «es opcional» y que basta con el manual interno de procedimientos; otro cree que se trata del reglamento disciplinario de la entidad. El jefe quiere zanjar la discusión con fundamento normativo antes de la visita de la oficina de control interno prevista para la próxima semana.',
-  '¿De qué documento se trata y qué lo regula?',
+  'La visita de control interno es la próxima semana, un compañero sostiene que ese documento es opcional y otro lo confunde con el reglamento disciplinario. ¿De qué documento se trata y qué norma lo regula?',
   ['Del manual de procedimientos de la dependencia, que es un documento interno de uso exclusivo del personal y que no requiere publicación ni consulta por parte de los usuarios del servicio.',
    'Del reglamento disciplinario interno, que recoge los deberes de los servidores frente a los usuarios y las consecuencias de incumplirlos en la atención presencial, telefónica y virtual.',
    'Del plan anticorrupción y de atención al ciudadano, documento interno que cada entidad elabora de manera facultativa cuando cuenta con puntos de atención presencial abiertos al público.',
@@ -120,7 +120,7 @@ P = [
 
  (1,
   'Mientras usted atiende presencialmente a una persona que explica un asunto complejo, el teléfono de la dependencia suena de manera insistente. No hay nadie más disponible en ese momento. Un compañero, desde lejos, le grita que conteste porque «puede ser importante» y la persona que usted atiende se muestra incómoda por la interrupción. Quien llama pregunta además por el estado de un expediente y la persona que usted atiende alcanza a escuchar parte de la conversación desde el escritorio.',
-  '¿Cuál es el manejo correcto de los canales de atención?',
+  'Quien llama pregunta por el estado de un expediente, la persona que usted atiende alcanza a escuchar parte de la conversación y no hay nadie más disponible. ¿Cuál es el manejo correcto de los canales de atención?',
   ['Contestar de inmediato el teléfono y pedirle a la persona presente que espere, porque la llamada puede provenir de otra entidad y la comunicación institucional tiene prioridad sobre la atención presencial.',
    'Priorizar a quien está presente, cerrar la atención con claridad y devolver la llamada enseguida, o informar brevemente a quien llama que será atendido en un momento, sin maltratar a ninguno.',
    'Ignorar el teléfono por completo durante toda la atención presencial, porque interrumpir a un usuario que está siendo atendido vulnera su derecho a recibir un servicio continuo y de calidad.',
@@ -130,7 +130,7 @@ P = [
 
  (2,
   'Un ciudadano pide que se le informe de inmediato el resultado de una actuación disciplinaria que involucra a un alcalde. Dice que, como la información es de interés público y el alcalde es una figura pública, «no puede haber reserva». La actuación está en curso y hay pruebas aún no controvertidas por el investigado. El ciudadano agrega que piensa publicar en redes que la entidad «encubre» si no recibe la información hoy mismo, y el jefe pide una respuesta motivada.',
-  '¿Cuál es la respuesta correcta?',
+  'La actuación está en curso y hay pruebas aún no controvertidas por el investigado, y el ciudadano anuncia que publicará que la entidad encubre si no recibe la información hoy. ¿Cuál es la respuesta correcta y cómo se motiva?',
   ['Entregar la información solicitada, porque tratándose de un servidor de elección popular prevalece el interés público sobre cualquier reserva aplicable a la actuación administrativa en curso.',
    'Negar la solicitud sin motivación alguna, informándole que la actuación está en curso y que por esa razón no es posible pronunciarse sobre ninguno de los aspectos consultados.',
    'Explicar con motivación que la actuación en curso está sujeta a reserva, indicar qué información sí es pública y señalar el momento procesal en que podrá conocerse el resultado.',
@@ -140,7 +140,7 @@ P = [
 
  (0,
   'Usted detecta que, en los últimos meses, varias personas han llegado a la sede buscando radicar quejas que corresponden a otra entidad, porque un aviso desactualizado en la cartelera induce a error. El jefe le pide una propuesta y un compañero sostiene que «eso no es problema nuestro, basta con indicarles de palabra a dónde ir». El aviso lleva meses así, nadie lo ha reportado y el compañero insiste en que proponer cambios «no le corresponde a un técnico».',
-  '¿Qué actuación refleja mejor el servicio al ciudadano como política y no solo como trato?',
+  'El aviso desactualizado lleva meses induciendo a error, nadie lo ha reportado y su compañero insiste en que proponer cambios no le corresponde a un técnico. ¿Qué actuación refleja mejor el servicio al ciudadano como política y no solo como trato?',
   ['Proponer la corrección del aviso y una orientación escrita y visible sobre los canales correctos, además de seguir orientando verbalmente, porque el servicio también se diseña y no solo se improvisa.',
    'Continuar orientando de palabra a cada persona que llegue, porque el trato amable resuelve el problema concreto y no corresponde al nivel técnico proponer cambios en la señalización de la sede.',
    'Retirar el aviso de la cartelera sin reemplazarlo, de modo que las personas pregunten directamente en el punto de atención y reciban la orientación verbal de quien esté disponible en el momento.',
@@ -150,7 +150,7 @@ P = [
 
  (3,
   'Una persona con discapacidad visual llega a la sede acompañada de un perro guía. Un compañero le indica que el animal no puede entrar por razones de higiene y le sugiere a la persona que espere afuera mientras alguien le ayuda con el trámite desde adentro. El acompañante de otra persona que espera turno protesta y dice que el animal «no debería estar en una oficina pública», mientras la fila avanza con lentitud. Usted es quien está más cerca de la entrada y la persona espera una respuesta.',
-  '¿Cuál es la actuación correcta?',
+  'La persona llega con un perro guía, un compañero le indica que el animal no puede entrar por higiene, otro usuario protesta y usted es quien está más cerca de la entrada. ¿Cuál es la actuación correcta?',
   ['El compañero actuó bien, porque las normas de higiene de las sedes públicas prohíben el ingreso de animales y la entidad ofrece una alternativa razonable al atender el trámite desde adentro.',
    'Debe permitirse el ingreso del animal solo si la persona presenta un certificado veterinario vigente y una credencial que acredite el entrenamiento del perro como animal de asistencia.',
    'Debe atenderse a la persona afuera de la sede, para evitar el conflicto con otros usuarios que puedan sentirse incómodos y garantizar al mismo tiempo la prestación del servicio solicitado.',
@@ -160,9 +160,9 @@ P = [
 
  (1,
   'En una reunión del equipo se discute cómo medir si la dependencia atiende bien. Un integrante propone contar cuántas personas se atienden por día; otro sostiene que la calidad del servicio «no se puede medir» y que depende del ánimo de cada servidor. El jefe pide un criterio que sirva para mejorar y no solo para reportar. El jefe recuerda que la dependencia debe reportar resultados el mes entrante y que el año pasado el informe se armó solo con el número de atenciones.',
-  '¿Qué criterio refleja mejor la noción de servicio como política pública?',
+  'La dependencia debe reportar resultados el mes entrante y el año pasado el informe se armó solo con el número de atenciones. ¿Qué criterio refleja mejor la noción de servicio como política pública?',
   ['Contar únicamente el número de personas atendidas por día, porque es un dato objetivo, verificable y comparable entre dependencias, y permite mostrar resultados concretos ante la dirección.',
-   'Combinar indicadores de oportunidad y calidad con la medición de la satisfacción y el análisis de las quejas recibidas, para identificar barreras y corregirlas de manera sostenida.',
+   'Combinar siempre indicadores de oportunidad y calidad con la medición de la satisfacción y el análisis de las quejas recibidas, para identificar barreras y corregirlas de manera sostenida.',
    'Confiar en la percepción de cada servidor sobre su propio desempeño, porque quien atiende conoce mejor que nadie las dificultades del servicio y puede juzgar si lo hizo bien o mal.',
    'Medir exclusivamente el tiempo de espera en el punto de atención, dado que la demora es el principal motivo de queja de los usuarios y reducirla mejora automáticamente la percepción del servicio.'],
   'El servicio se gestiona con información: oportunidad, calidad, satisfacción y quejas. Un solo número —personas atendidas o minutos de espera— puede mejorar sin que mejore el servicio real.',
@@ -170,17 +170,17 @@ P = [
 
  (2,
   'Durante una diligencia en una entidad, un funcionario le ofrece a usted un almuerzo «de cortesía» en el casino de la institución, junto con el resto del equipo que acompaña la actuación. Dice que es la práctica habitual con todas las visitas y que rechazarlo sería un desaire. El jefe de la comisión no está presente en ese momento. El funcionario insiste delante de todo el equipo y dice que, si no aceptan, la entidad lo interpretará como un gesto de desconfianza hacia sus servidores.',
-  '¿Cómo se relaciona esto con el trato con el usuario y la integridad del servidor?',
+  'El funcionario insiste delante de todo el equipo, dice que es la práctica habitual con todas las visitas y que rechazarlo se interpretará como desconfianza, y el jefe de la comisión no está. ¿Cómo se relaciona esto con el trato con el usuario y la integridad del servidor?',
   ['Puede aceptarse, porque se trata de una atención de cortesía institucional y no de una dádiva personal, dado que el ofrecimiento se extiende a todo el equipo que participa en la diligencia.',
    'Puede aceptarse siempre que se informe después al jefe de la comisión, ya que la comunicación posterior elimina cualquier duda sobre la imparcialidad de los servidores que participaron.',
-   'Debe declinarse con cortesía y dejar constancia si resulta pertinente, porque aceptar atenciones de la entidad visitada compromete la apariencia de imparcialidad durante la actuación.',
+   'Debe declinarse siempre con cortesía y dejar constancia si resulta pertinente, porque aceptar atenciones de la entidad visitada compromete la apariencia de imparcialidad durante la actuación.',
    'Debe aceptarse para no afectar la relación con la entidad visitada y facilitar la colaboración durante la diligencia, siempre que su valor sea moderado y no se repita en otras visitas.'],
   'La imparcialidad no solo debe existir: debe parecerlo. Aceptar atenciones de la entidad que se está examinando compromete esa apariencia y puede ser cuestionado después por los sujetos procesales.',
   'Ni el carácter colectivo, ni el aviso posterior, ni el valor moderado convierten en aceptable una atención de la entidad visitada durante la diligencia.'),
 
  (0,
   'Un ciudadano solicita por escrito que se le informe el nombre del servidor que practicó una diligencia en su entidad y los datos de contacto personales de ese servidor, porque quiere «hablar directamente con él». El jefe le pide a usted preparar la respuesta. La solicitud llegó por escrito, con firma y dirección de notificación, y el ciudadano advierte que si no le dan los datos presentará una queja disciplinaria. El jefe pide que la respuesta salga hoy porque el término ya corre.',
-  '¿Qué corresponde informar?',
+  'La solicitud llegó por escrito con firma y dirección, el ciudadano advierte que presentará una queja disciplinaria si no le dan los datos personales del servidor y el término ya corre. ¿Qué corresponde informar y qué no?',
   ['Informar los datos institucionales de contacto y el canal oficial para presentar solicitudes, protegiendo los datos personales del servidor, que no son información pública de la entidad.',
    'Entregar el nombre y los datos personales de contacto del servidor, porque quien ejerce funciones públicas pierde la reserva sobre su información personal durante el ejercicio del cargo.',
    'Negar toda la información solicitada, incluido el canal oficial de contacto, porque cualquier dato relativo a los servidores que intervienen en una actuación está amparado por reserva legal.',
@@ -190,7 +190,7 @@ P = [
 
  (3,
   'La dependencia recibe una queja escrita contra usted por la forma en que atendió a una persona en una diligencia: afirma que usted fue «cortante y grosero». Usted recuerda la situación de otra manera y cree que la persona malinterpretó una explicación técnica. El jefe le pide su versión por escrito. La queja llegó por el canal de PQRSD, tiene término de respuesta y la persona pide además que se le informe qué medidas tomó la entidad frente al servidor.',
-  '¿Cuál es la actitud correcta frente a la queja?',
+  'La queja llegó por el canal de PQRSD, tiene término de respuesta, la persona pide saber qué medidas tomó la entidad y usted recuerda la situación de otra manera. ¿Cuál es la actitud correcta frente a esa queja?',
   ['Responder que la queja es infundada y pedir que se archive de inmediato, porque la percepción subjetiva de un usuario no puede convertirse en un reproche a la conducta del servidor.',
    'Abstenerse de responder y esperar a que el jefe resuelva, porque pronunciarse sobre la queja podría interpretarse como una interferencia en el trámite que se adelanta sobre el hecho.',
    'Pedir que se cite al quejoso para aclarar personalmente el malentendido antes de rendir cualquier informe escrito, de modo que el asunto se resuelva sin dejar registro en la dependencia.',

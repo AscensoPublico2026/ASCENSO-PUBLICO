@@ -232,7 +232,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (1,
   'El despacho le solicita practicar una prueba técnica. Al revisar la solicitud, usted advierte que el expediente ya tiene pliego de cargos formulado y notificado, y que el investigado presentó descargos pidiendo precisamente esa prueba. Un compañero le dice que no puede practicarse, «porque en juzgamiento ya no se recaudan pruebas y eso es cosa de la instrucción». La solicitud viene firmada por el servidor competente y acompañada de la delegación correspondiente.',
-  '¿Cuál es la precisión correcta?',
+  'El investigado pidió esa misma prueba en los descargos, la solicitud viene firmada por el competente con su delegación y su compañero sostiene que en juzgamiento ya no se recaudan pruebas. ¿Cuál es la precisión correcta?',
   ['Su compañero tiene razón: una vez formulado el pliego de cargos se cierra la actividad probatoria, de modo que la solicitud debe devolverse al despacho para que corrija la etapa.',
    'Sí puede practicarse: después de los descargos se abre un período probatorio dentro del juzgamiento, donde pueden decretarse pruebas, incluidas las que el investigado pide en su defensa.',
    'Puede practicarse solo si el despacho la decreta de oficio; tratándose de una prueba solicitada por el investigado, debe esperarse a que el fallo de primera instancia resuelva sobre ella.',
@@ -242,7 +242,7 @@ P = [
 
  (2,
   'Practicando una prueba técnica delegada sobre un equipo, usted advierte que en la misma oficina hay otro equipo con señales del mismo problema, perteneciente a un servidor que no está vinculado a la investigación. El objeto de su delegación se limita al primer equipo. El servidor del despacho, al que llama por teléfono, le dice que «revise también ese, total ya está allá». El despacho llamó esta mañana y la diligencia está en curso, con el acta todavía abierta.',
-  '¿Qué corresponde hacer?',
+  'El objeto de su delegación se limita al primer equipo, el despacho le amplía el encargo por teléfono y la diligencia está en curso con el acta abierta. ¿Qué corresponde hacer?',
   ['Revisar el segundo equipo conforme a la indicación telefónica del despacho y dejar constancia en el acta de que la ampliación fue solicitada verbalmente durante la diligencia.',
    'Abstenerse de revisarlo y no mencionarlo, porque referirse a un servidor no vinculado a la investigación podría afectar sus derechos sin que exista actuación abierta en su contra.',
    'No revisarlo, dejar constancia escrita de lo observado y poner el hecho en conocimiento del competente, indicando que una ampliación del objeto requiere delegación escrita.',
@@ -252,7 +252,7 @@ P = [
 
  (0,
   'Usted apoya técnicamente una diligencia de testimonio. El testigo entrega una versión que contradice abiertamente lo que había consignado por escrito semanas antes. Al terminar, el servidor del despacho le pregunta cuál de las dos versiones le pareció más creíble, porque quiere orientar la evaluación del expediente. El acta aún no se ha cerrado. El testigo se retiró hace unos minutos y el servidor del despacho debe rendir la evaluación esta semana.',
-  '¿Cuál es la actuación correcta?',
+  'El testigo se retiró hace unos minutos, el acta no se ha cerrado y el servidor del despacho le pregunta cuál versión le pareció más creíble para orientar la evaluación de esta semana. ¿Cuál es la actuación correcta?',
   ['Dejar constancia fiel y completa de las dos versiones, sin omitir ninguna y sin ordenarlas por credibilidad, y describir lo observado si le preguntan, sin concluir cuál prevalece.',
    'Consignar la versión más reciente, que es la que el testigo sostuvo bajo la formalidad de la diligencia, y anotar que existe una manifestación anterior de contenido distinto.',
    'Indicar cuál versión le pareció más creíble, ya que usted estuvo presente y puede apreciar elementos de la declaración que el servidor competente no podrá valorar después.',
@@ -262,7 +262,7 @@ P = [
 
  (3,
   'Al revisar un expediente que debe apoyar técnicamente, usted advierte que el pliego de cargos fue notificado por un medio que, según el procedimiento, no era el procedente para ese caso. El expediente está próximo a la etapa de fallo. Un compañero le dice que no es asunto suyo, que usted es técnico y que señalarlo podría leerse como un cuestionamiento al despacho. El expediente llegó a la Dirección ayer y el informe técnico se rinde pasado mañana, con sus anexos.',
-  '¿Qué corresponde hacer?',
+  'El expediente está próximo a fallo, llegó ayer a la Dirección, el informe se rinde pasado mañana y su compañero le dice que señalarlo se leería como un cuestionamiento al despacho. ¿Qué corresponde hacer?',
   ['No intervenir, porque las nulidades procesales son materia del operador disciplinario y una observación del técnico sobre el trámite excede por completo el alcance de su función.',
    'Declarar la irregularidad en su informe técnico y abstenerse de rendirlo hasta que el despacho sanee la notificación, para que su trabajo no quede comprometido por el vicio.',
    'Comentarlo verbalmente al servidor del despacho para que lo corrija discretamente, evitando que quede en el expediente un registro que exponga el error ante la segunda instancia.',
@@ -272,7 +272,7 @@ P = [
 
  (1,
   'Un compañero sostiene que la Ley 2094 de 2021 «reemplazó» al Código General Disciplinario y que, por tanto, todas las citas deben hacerse a esa ley. Otro responde que la Ley 2094 solo cambió unos plazos. El jefe pide precisión porque el informe debe citar correctamente la norma aplicable al procedimiento. La duda surgió preparando el informe y el jefe quiere que la cita normativa quede impecable, porque el documento sale a otra dependencia.',
-  '¿Cuál es la precisión correcta?',
+  'El documento sale a otra dependencia y el jefe quiere la cita impecable, mientras en la mesa se sostiene que la Ley 2094 reemplazó al código o que solo cambió unos plazos. ¿Cuál es la precisión correcta?',
   ['La Ley 2094 de 2021 derogó la Ley 1952 de 2019 y es hoy el Código General Disciplinario, de modo que toda referencia normativa debe hacerse exclusivamente a la Ley 2094.',
    'La Ley 2094 de 2021 modificó la Ley 1952 de 2019 —que sigue siendo el Código General Disciplinario— y reforzó garantías del procedimiento, entre ellas la doble instancia.',
    'La Ley 2094 de 2021 es una norma reglamentaria del Código General Disciplinario, por lo que las citas deben hacerse a la Ley 1952 y nunca a la Ley 2094, que carece de rango legal.',
@@ -282,7 +282,7 @@ P = [
 
  (2,
   'El informe técnico que usted debe rendir vence el viernes. Es martes y usted ya sabe, por el volumen del material, que no alcanzará a rendirlo con el rigor que exige. El despacho tiene un término de instrucción corriendo. Un compañero le dice que espere al viernes para avisar, «porque a lo mejor alcanzas y no vale la pena generar alarma antes de tiempo». Nadie más del grupo está disponible para asumir parte del material y el despacho no ha preguntado por el avance.',
-  '¿Cuándo y cómo debe advertirlo?',
+  'Es martes, el informe vence el viernes, nadie más puede asumir parte del material, el despacho no ha preguntado por el avance y le aconsejan esperar al viernes para avisar. ¿Cuándo y cómo debe advertirlo?',
   ['El viernes, cuando ya sea seguro que no alcanzará, informando ese mismo día al despacho para que disponga lo que corresponda respecto del término de instrucción en curso.',
    'El viernes, rindiendo un informe más breve que cumpla formalmente el término y anunciando que ampliará el análisis en un documento complementario la semana siguiente.',
    'Ahora, por escrito y por el canal institucional, exponiendo la razón y el impacto en el término, para que el servidor competente pueda disponer lo que corresponda a tiempo.',
@@ -292,7 +292,7 @@ P = [
 
  (0,
   'Practicando una prueba técnica delegada, usted documenta hechos que apuntan a un posible delito. El objeto de su delegación es disciplinario y no cubre esa materia. Un compañero le propone que remita copia del informe a la Fiscalía apenas lo termine, «porque el delito no espera y la PGN no es competente para eso». El informe se rinde pasado mañana. La diligencia terminó esta mañana, usted conserva el registro fotográfico y el acta ya está firmada por los intervinientes.',
-  '¿Cuál es la actuación correcta?',
+  'El acta ya está firmada por los intervinientes, usted conserva el registro fotográfico y su compañero propone remitir copia a la Fiscalía apenas termine el informe. ¿Cuál es la actuación correcta?',
   ['Describir los hechos observados en el informe, sin calificarlos jurídicamente, y ponerlos por escrito en conocimiento del servidor competente, a quien corresponde decidir la compulsa.',
    'Remitir copia del informe a la Fiscalía e informar de ello al despacho solicitante, ya que la competencia penal corresponde a esa entidad y la demora podría afectar la investigación.',
    'Omitir esos hechos del informe disciplinario y elaborar un documento separado dirigido al despacho, para que el expediente no contenga material ajeno al objeto de la delegación.',
@@ -302,7 +302,7 @@ P = [
 
  (3,
   'El despacho le pide que, además del informe técnico, proyecte el auto por el cual se ordena incorporar las pruebas practicadas al expediente. Es la primera vez que le piden proyectar un auto. Un compañero le advierte que tenga cuidado «porque al firmarlo asume responsabilidad». Usted tiene claro el contenido y el formato institucional del documento. El despacho envió el modelo del auto por correo y el jefe de grupo está de comisión hasta el viernes.',
-  '¿Cuál es la precisión correcta sobre proyectar?',
+  'Es la primera vez que le piden proyectar un auto, el despacho envió el modelo por correo, el jefe de grupo está de comisión hasta el viernes y le advierten que al firmarlo asume responsabilidad. ¿Cuál es la precisión correcta sobre proyectar?',
   ['Proyectar implica asumir la responsabilidad del contenido del auto, por lo que debe abstenerse si no tiene plena certeza jurídica sobre lo que el documento dispone.',
    'Proyectar es redactar y además suscribir el auto en calidad de quien lo elaboró, de modo que el documento tenga dos firmas: la del proyectante y la del servidor competente.',
    'Proyectar es una función ajena al cargo técnico y debe declinarse, porque la redacción de autos corresponde a los cargos del nivel profesional dentro de cada dependencia.',
@@ -312,7 +312,7 @@ P = [
 
  (1,
   'Usted debe presentar las pruebas practicadas y sus anexos ante el despacho. El material incluye un anexo digital extenso que el canal institucional no admite por su tamaño. El servidor del despacho le pide que se lo envíe por correo personal «para no demorar», porque necesita revisarlo antes de la evaluación del expediente, que es pasado mañana. La evaluación del expediente está programada para pasado mañana y el anexo pesa más de lo que el canal admite por envío.',
-  '¿Cómo debe proceder?',
+  'El anexo pesa más de lo que admite el canal institucional, la evaluación del expediente es pasado mañana y el servidor del despacho le pide enviarlo por correo personal. ¿Cómo debe proceder?',
   ['Enviarlo por correo personal dado el carácter excepcional de la situación, y dejar constancia en el informe de que el envío se hizo por esa vía y por esa razón concreta.',
    'Remitir el informe y los anexos por el canal institucional, gestionar por el canal interno la entrega del anexo extenso, e informar al despacho ambas cosas, dejando constancia.',
    'Fraccionar el anexo en varios envíos por el canal institucional hasta completarlo, aunque ello implique dividir un documento único en partes que deberán recomponerse después.',
@@ -322,7 +322,7 @@ P = [
 
  (2,
   'Una persona que dice ser familiar del investigado llama a la Dirección preguntando si ya se practicó la prueba técnica y qué arrojó. El expediente está en instrucción: no se ha formulado pliego de cargos ni se ha ordenado archivo. La persona es insistente y menciona que el investigado está muy angustiado. La llamada entró al teléfono de la Dirección y usted es quien está atendiendo en ese momento, sin nadie más disponible.',
-  '¿Cuál es la actuación correcta?',
+  'El expediente está en instrucción, sin pliego ni archivo, la llamada entró al teléfono de la Dirección y usted es quien atiende, sin nadie más disponible. ¿Cuál es la actuación correcta?',
   ['Confirmarle únicamente si la prueba ya se practicó, sin revelar su resultado, porque la existencia de una diligencia no constituye por sí misma información sometida a reserva.',
    'Verificar si el investigado autorizó a esa persona y, en caso afirmativo, darle la información, ya que se trata de información del propio proceso del investigado.',
    'No suministrar información por esa vía, indicar el canal formal por el que el interesado o su apoderado pueden solicitarla, y dejar constancia de la llamada recibida.',
@@ -332,7 +332,7 @@ P = [
 
  (0,
   'El despacho le anticipa que el pliego de cargos se formulará sobre un hecho concreto y le pide que el informe técnico «se centre en eso y no se disperse». Usted documentó ese hecho y, además, otros dos hallazgos verificables relacionados con la misma diligencia que el pliego no contempla. El informe debe rendirse mañana. El despacho se lo dijo por teléfono esta mañana y usted tiene el borrador del informe con los tres hallazgos ya descritos.',
-  '¿Cómo debe rendir el informe?',
+  'Usted tiene el borrador con los tres hallazgos descritos y el despacho le pidió por teléfono centrarse solo en el hecho sobre el que formulará el pliego. ¿Cómo debe rendir el informe?',
   ['Con la descripción completa de todo lo documentado, incluidos los otros dos hallazgos, porque el informe debe reflejar lo que la diligencia arrojó, no lo que el pliego contemplará.',
    'Centrado en el hecho que será objeto del pliego, para respetar el principio de congruencia entre el pliego de cargos y el fallo que posteriormente se adopte en el proceso.',
    'Centrado en ese hecho y mencionando los otros dos de manera general, sin detalle, para no condicionar la calificación que el despacho ya anunció sobre el objeto del proceso.',
@@ -342,7 +342,7 @@ P = [
 
  (3,
   'Durante la práctica de una prueba técnica, el investigado le manifiesta que quiere rendir versión libre allí mismo, ante usted, porque «está dispuesto a contarlo todo». Nadie del despacho está presente. El objeto de su delegación es practicar una prueba técnica sobre un elemento. El investigado insiste en que puede arrepentirse después. La diligencia continúa, hay dos personas más presentes y el acta todavía no se ha cerrado ni firmado.',
-  '¿Qué corresponde hacer?',
+  'Nadie del despacho está presente, su delegación se refiere a una prueba técnica sobre un elemento, hay dos personas más presentes y el investigado insiste en que puede arrepentirse. ¿Qué corresponde hacer?',
   ['Recibir la versión libre y remitirla con el informe, ya que se trata de una garantía del investigado y negarse podría leerse como una restricción de su derecho de defensa.',
    'Recibir la manifestación por escrito sin darle el carácter de versión libre, para preservar el contenido sin asumir una actuación procesal que no le fue delegada.',
    'Explicarle que no puede recibirla, continuar la diligencia y no dejar ninguna anotación al respecto, para no incorporar al expediente una actuación que no llegó a producirse.',
@@ -352,9 +352,9 @@ P = [
 
  (1,
   'El fallo de primera instancia fue notificado y el investigado interpuso recurso de apelación. El despacho de segunda instancia pide a la DNIE una ampliación del informe técnico que usted rindió en la instrucción. Un compañero dice que no procede, «porque el apoyo técnico se agota con el informe inicial y en segunda instancia ya no se puede intervenir». La solicitud llegó por correo oficial, firmada por el servidor del despacho de segunda instancia, y pide respuesta en cinco días.',
-  '¿Cuál es la precisión correcta?',
+  'La solicitud llegó por correo oficial, firmada por el servidor de segunda instancia y con plazo de cinco días, y su compañero sostiene que el apoyo técnico se agota con el informe inicial. ¿Cuál es la precisión correcta?',
   ['Su compañero tiene razón: el apoyo técnico se agota con el informe rendido en la instrucción, de modo que la solicitud debe devolverse por improcedente al despacho de segunda instancia.',
-   'La DNIE presta apoyo técnico a las dependencias que lo soliciten, y la doble instancia que reforzó la Ley 2094 de 2021 supone un despacho de segunda instancia que también puede requerirlo.',
+   'La DNIE presta apoyo técnico a todas las dependencias que lo soliciten, y la doble instancia que reforzó la Ley 2094 de 2021 supone un despacho de segunda instancia que también puede requerirlo.',
    'Procede únicamente si el investigado lo solicita expresamente en el recurso de apelación, ya que de lo contrario se estaría ampliando de oficio el material probatorio en su contra.',
    'Procede, pero sin necesidad de nueva delegación, porque la delegación otorgada en la instrucción cubre todas las actuaciones derivadas del mismo expediente disciplinario.'],
   'El apoyo técnico se presta a las dependencias que lo soliciten, y la doble instancia reforzada por la Ley 2094 de 2021 supone un despacho de segunda instancia que puede requerirlo. Lo que no cambia es el mecanismo: hace falta delegación del competente.',
@@ -362,7 +362,7 @@ P = [
 
  (2,
   'Usted mantiene actualizado el registro de los apoyos técnicos en el sistema de información. Advierte que un apoyo rendido hace dos semanas figura como «pendiente» porque nunca se cargó el acta de cierre, y que el expediente avanzó igual. El jefe de grupo está de permiso y el servidor del despacho dice que «no importa, porque el informe sí llegó». El sistema permite corregir el estado y el acta de cierre sigue guardada, sin cargar, en su carpeta de trabajo.',
-  '¿Qué corresponde hacer?',
+  'El sistema permite corregir el estado, el acta de cierre sigue sin cargar en su carpeta, el jefe está de permiso y el despacho dice que no importa porque el informe sí llegó. ¿Qué corresponde hacer?',
   ['Nada: si el informe llegó y el expediente avanzó, el estado en el sistema es un dato administrativo interno que no afecta la validez de la actuación ni los derechos de nadie.',
    'Cambiar el estado a «rendido» y cargar el acta de cierre con la fecha de hoy, de modo que el registro quede coherente con la actuación que efectivamente se cumplió en su momento.',
    'Cargar el acta con su fecha real, corregir el estado conforme al procedimiento y dejar constancia de la demora en el cargue, informándolo por el canal institucional.',
@@ -372,7 +372,7 @@ P = [
 
  (3,
   'Faltan nueve días para la prueba escrita. En los simulacros usted acierta las preguntas sobre etapas del procedimiento, pero falla las que le piden ubicar qué puede pedírsele en cada una: confunde lo que hace el operador disciplinario con lo que le toca a usted. Su registro muestra el mismo error en cinco de los últimos ocho casos resueltos. Lleva un registro de los simulacros resueltos y puede ver exactamente en qué opción cayó cada vez que falló.',
-  '¿Cuál es la mejor manera de corregirlo?',
+  'Su registro muestra el mismo error en cinco de los últimos ocho casos: confunde lo que hace el operador disciplinario con lo que le toca a usted en cada etapa. ¿Cuál es la mejor manera de corregirlo?',
   ['Memorizar los términos de cada etapa del procedimiento, porque la mayoría de estas preguntas se resuelven identificando correctamente el plazo aplicable a la actuación descrita.',
    'Repasar las etapas hasta dominarlas de memoria, confiando en que la distinción de roles se deducirá sola una vez que el mapa del procedimiento esté completamente claro.',
    'Resolver más simulacros del bloque disciplinario hasta que la intuición mejore, dejando el repaso de las etapas para los días inmediatamente anteriores a la presentación.',
