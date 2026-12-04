@@ -108,7 +108,11 @@ def generar(path):
     s = re.sub(r'<h1>.*?</h1>', f'<h1>{M["h1"]}</h1>', s, count=1, flags=re.S)
     est = ('background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#fff;'
            'padding:5px 13px;border-radius:20px;font-size:.78rem;font-weight:600')
-    badges = (f'<span style="{est}" class="badge">📅 Día {M["dia"]} de 21</span>'
+    # El total de días lo fija el plan, no el generador: los cursos del Técnico
+    # Investigador y del Técnico en Criminalística tienen 14 guías funcionales
+    # en vez de 12 y no caben en 21 días sin doblar dos. Se declara en META.
+    ndias = M.get('dias', 21)
+    badges = (f'<span style="{est}" class="badge">📅 Día {M["dia"]} de {ndias}</span>'
               + ''.join(f'<span class="badge" style="{est}">{b}</span>' for b in M['badges']))
     s = re.sub(r'<div class="badges"[^>]*>.*?</div>\n',
                '<div class="badges" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;'

@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-ATC-4TC17B-01',
     archivo='FUN-ATC-4TC17B-01-atencion-usuario-servicio-ciudadano.html',
-    dia=3,
+    dia=4,
+    dias=23,
     titulo_doc='Atención al Usuario y Servicio al Ciudadano',
     h1='Atención al Usuario y Servicio al Ciudadano',
-    kicker='Día 3 · Conocimientos comunes',
+    kicker='Día 4 · Conocimientos comunes',
     sub='<strong>Atención al usuario</strong> es uno de los conocimientos comunes que exige el formato de convocatoria del <strong>Técnico en Criminalística 4TC-17</strong>. Aquí verás el servicio al ciudadano como deber y como política, los <strong>canales de atención</strong> y sus reglas, el <strong>protocolo</strong> de atención presencial, telefónica y virtual, la <strong>atención preferencial</strong> y los enfoques diferenciales, el manejo de situaciones difíciles, el <strong>lenguaje claro</strong>, la <strong>carta de trato digno</strong> (art. 7 del CPACA) y la frontera entre informar y revelar: lo que puedes decir y lo que está sujeto a reserva cuando trabajas con expedientes y trámites.',
     badges=['⏱ 95-115 min', '🏛️ Régimen PGN', '📘 Conocimientos comunes'],
     fmeta='Atención al Usuario y Servicio al Ciudadano (CPACA, Ley 1755 de 2015 y protocolos de servicio)',

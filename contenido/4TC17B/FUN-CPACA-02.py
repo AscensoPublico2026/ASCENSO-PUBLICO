@@ -12,10 +12,11 @@ from _fugas import DIAN as _FUGAS
 META = meta(
     codigo='FUN-CPACA-4TC17B-02',
     archivo='FUN-CPACA-4TC17B-02-procedimiento-acto-notificaciones-recursos.html',
-    dia=12,
+    dia=14,
+    dias=23,
     titulo_doc='CPACA II: procedimiento, acto administrativo, notificaciones, recursos, silencio y firmeza',
     h1='CPACA II<br>Procedimiento, acto administrativo, notificaciones, recursos y firmeza',
-    kicker='Día 12 · Conocimiento específico',
+    kicker='Día 14 · Conocimiento específico',
     sub='La segunda mitad del CPACA, y la que más se parece a tu día a día: el <strong>procedimiento administrativo general</strong> paso a paso, la <strong>decisión</strong> y sus exigencias de motivación, las <strong>publicaciones, citaciones, comunicaciones y notificaciones</strong> —personal, por aviso y electrónica—, los <strong>recursos</strong> contra los actos administrativos con sus términos y requisitos, el <strong>silencio administrativo</strong> negativo y positivo, y la <strong>firmeza</strong> del acto con la presunción de legalidad y la constancia de ejecutoria. Todo lo que proyectas en la División de Gestión Humana pasa por aquí.',
     badges=['⏱ 100-120 min', '⚖️ CPACA', '📖 Específico'],
     fmeta='CPACA II: procedimiento, acto administrativo, notificaciones, recursos, silencio y firmeza (Ley 1437 de 2011)',

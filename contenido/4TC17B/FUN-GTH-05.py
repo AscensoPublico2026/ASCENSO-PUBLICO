@@ -9,10 +9,11 @@ from _regimen import TODAS as _REGIMEN
 META = meta(
     codigo='FUN-GTH-4TC17B-05',
     archivo='FUN-GTH-4TC17B-05-capacitacion-bienestar-seguridad-salud-trabajo.html',
-    dia=18,
+    dia=20,
+    dias=23,
     titulo_doc='Talento humano V: capacitación, bienestar y seguridad y salud en el trabajo',
     h1='Talento humano V<br>Capacitación, bienestar y seguridad y salud en el trabajo',
-    kicker='Día 18 · Conocimiento específico',
+    kicker='Día 20 · Conocimiento específico',
     sub='Cierra el bloque de talento humano con las tres líneas que desarrollan a las personas y las protegen. Verás el <strong>Plan Institucional de Capacitación</strong> y cómo nace de un diagnóstico de necesidades, la diferencia entre <strong>capacitación y educación formal</strong>, la <strong>inducción y la reinducción</strong>, los <strong>programas de bienestar y estímulos</strong> con criterios objetivos de selección, y el <strong>Sistema de Gestión de la Seguridad y Salud en el Trabajo</strong>: política, matriz de riesgos, <strong>jerarquía de controles</strong>, incidentes y accidentes, el <strong>COPASST</strong> frente al comité de convivencia, el <strong>riesgo psicosocial</strong> y la <strong>reserva de la historia clínica ocupacional</strong>.',
     badges=['⏱ 100-120 min', '🛡️ Desarrollo y SST', '📖 Específico'],
     fmeta='Talento humano V: capacitación, bienestar y SST (Decretos 1083 de 2015 y 1072 de 2015, Resolución 2646 de 2008 y Decreto Ley 262 de 2000)',

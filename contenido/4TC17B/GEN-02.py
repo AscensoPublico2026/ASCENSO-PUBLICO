@@ -8,6 +8,7 @@ META = dict(
     codigo='GEN-02-PGN-4TC17B',
     archivo='GEN-02-PGN-4TC17B-relacion-estado-ciudadano.html',
     dia=3,
+    dias=23,
     titulo_doc='La Relación Estado–Ciudadano',
     h1='La Relación Estado–Ciudadano',
     kicker='Día 3 · Conocimientos comunes',

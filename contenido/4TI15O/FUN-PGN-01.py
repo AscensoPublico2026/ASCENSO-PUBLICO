@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-PGN-4TI15O-01',
     archivo='FUN-PGN-4TI15O-01-estructura-pgn-investigaciones-especiales.html',
-    dia=5,
+    dia=7,
+    dias=23,
     titulo_doc='Estructura y Funciones de la PGN y la DNIE',
     h1='Estructura y Funciones de la PGN<br>y la Dirección Nacional de Investigaciones Especiales',
-    kicker='Día 5 · Conocimientos comunes',
+    kicker='Día 7 · Conocimientos comunes',
     sub='La <strong>estructura, organización y funciones de la Procuraduría General de la Nación</strong> es un conocimiento común exigido por el formato de convocatoria. Aquí verás qué es la PGN y de dónde viene su autoridad, sus <strong>tres funciones misionales</strong> (preventiva, disciplinaria y de intervención), el <strong>poder disciplinario preferente</strong>, la estructura del nivel central y de las procuradurías territoriales, las dependencias de apoyo y, con detalle propio, la <strong>Dirección Nacional de Investigaciones Especiales</strong>: qué es, de quién depende, qué funciones le asigna el <strong>artículo 10 del Decreto Ley 262 de 2000</strong> y por qué es la dependencia donde se ubica el <strong>Técnico Investigador 4TI-15</strong>.',
     badges=['⏱ 95-115 min', '🏛️ Régimen PGN', '🔬 DNIE'],
     fmeta='Estructura y Funciones de la PGN y la Dirección Nacional de Investigaciones Especiales (Decreto Ley 262 de 2000)',

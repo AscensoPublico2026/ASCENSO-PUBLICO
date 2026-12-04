@@ -6,6 +6,7 @@ META = dict(
     codigo='INTRO-00-PGN-4TI15O',
     archivo='INTRO-00-PGN-4TI15O-presentacion-curso.html',
     dia=1,
+    dias=23,
     titulo_doc='Presentación del Curso y del Concurso',
     h1='Bienvenida y presentación del curso<br>Técnico Investigador 4TI-15',
     kicker='Día 1 · Presentación',

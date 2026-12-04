@@ -9,10 +9,11 @@ from _regimen import TODAS as _REGIMEN
 META = meta(
     codigo='FUN-GTH-4TC17B-02',
     archivo='FUN-GTH-4TC17B-02-provision-carrera-situaciones-administrativas-retiro.html',
-    dia=15,
+    dia=17,
+    dias=23,
     titulo_doc='Talento humano II: provisión, carrera, situaciones administrativas y retiro',
     h1='Talento humano II<br>Provisión, carrera, situaciones administrativas y retiro',
-    kicker='Día 15 · Conocimiento específico',
+    kicker='Día 17 · Conocimiento específico',
     sub='El día del <strong>ciclo de vida del servidor</strong>, y probablemente el más rentable de todo el curso: es lo que harás cada día en la <strong>División de Gestión Humana</strong> y lo que más se pregunta. Verás la <strong>provisión</strong> de los empleos y su orden legal, el <strong>nombramiento y la posesión</strong> (con la verificación de requisitos y el concepto escrito previo que te encarga el art. 63, núm. 7), la <strong>historia laboral</strong> y sus reglas, las <strong>situaciones administrativas</strong> una por una —vacaciones, licencias, permisos, comisiones, encargo, suspensión— distinguiendo las que son <strong>derecho</strong> de las que son <strong>potestativas</strong>, y las <strong>causales de retiro</strong> con sus efectos.',
     fmeta='Talento humano II: provisión, carrera, situaciones administrativas y retiro (Ley 909 de 2004, Decretos 1083 de 2015 y 648 de 2017, y Decreto Ley 262 de 2000)',
     alerta='Talento humano II: provisión, carrera, situaciones administrativas y retiro',

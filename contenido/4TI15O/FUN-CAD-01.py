@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol, modulos, armar
 META = dict(
     codigo='FUN-CAD-4TI15O-01',
     archivo='FUN-CAD-4TI15O-01-cadena-custodia-emp-ef.html',
-    dia=15,
+    dia=17,
+    dias=23,
     titulo_doc='Cadena de custodia y manejo de EMP y EF',
     h1='Cadena de custodia<br>y manejo de EMP y EF',
-    kicker='Día 15 · Conocimientos específicos',
+    kicker='Día 17 · Conocimientos específicos',
     sub='El procedimiento operativo que hace que lo recaudado <strong>sirva</strong>. La <strong>diligencia</strong> y su acta, la <strong>organización y logística</strong> de una actuación, el <strong>inventario paso a paso</strong>, la <strong>cadena de custodia</strong> con sus eslabones y responsables, el tratamiento de <strong>discrepancias y novedades</strong>, el <strong>registro fotográfico</strong>, la <strong>trazabilidad documental</strong> del expediente y los <strong>reportes</strong>. Es el día más práctico del curso: aquí no se discute qué dice la norma, sino cómo se cumple con las manos.',
     badges=['⏱ 110-130 min', '📦 EMP y EF', '🔗 Custodia'],
     fmeta='Cadena de custodia y manejo de elementos materiales probatorios y evidencia física',

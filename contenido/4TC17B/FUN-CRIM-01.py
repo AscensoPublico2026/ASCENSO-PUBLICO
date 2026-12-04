@@ -9,10 +9,11 @@ from _brenda import IDENTIDAD, CARGO, PLURAL, meta
 META = meta(
     codigo='FUN-CRIM-4TC17B-01',
     archivo='FUN-CRIM-4TC17B-01-area-disciplinar-aplicada-cargo.html',
-    dia=19,
+    dia=21,
+    dias=23,
     titulo_doc='Conocimientos técnicos del área disciplinar aplicados al cargo',
     h1='Conocimientos técnicos<br>del área disciplinar aplicados al cargo',
-    kicker='Día 19 · Conocimiento específico',
+    kicker='Día 21 · Conocimiento específico',
     sub='El sexto y último conocimiento específico del formato: los <strong>conocimientos técnicos del área disciplinar</strong>. Para un cargo de la División de Gestión Humana eso significa dos cosas muy concretas. Primero, el <strong>marco disciplinario</strong> que te alcanza como servidor y que explica por qué la historia laboral que custodias es la fuente de los antecedentes: qué es una falta, cómo se clasifican, el elemento subjetivo, las sanciones, las <strong>inhabilidades</strong> que de ellas derivan, la <strong>reserva</strong> de la actuación y la <strong>prescripción</strong>. Y segundo, la <strong>mirada técnica</strong> que tu manual te encarga en la función 2: examinar la <strong>pertinencia e idoneidad de los métodos, procedimientos y técnicas</strong> —aplicada a los documentos que pasan por tus manos—.',
     badges=['⏱ 100-120 min', '⚖️ Área disciplinar', '📖 Específico'],
     fmeta='Conocimientos técnicos del área disciplinar aplicados al cargo (Ley 1952 de 2019, Ley 2094 de 2021 y Decreto Ley 262 de 2000)',

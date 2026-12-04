@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-CONST-4TI15O-01',
     archivo='FUN-CONST-4TI15O-01-constitucion-aplicada-investigacion.html',
-    dia=10,
+    dia=12,
+    dias=23,
     titulo_doc='Constitución aplicada a la investigación y al control disciplinario',
     h1='Constitución aplicada<br>a la investigación',
-    kicker='Día 10 · Conocimientos específicos',
+    kicker='Día 12 · Conocimientos específicos',
     sub='El cimiento de todo el bloque funcional: la <strong>supremacía de la Constitución</strong> (art. 4), el <strong>debido proceso</strong> (art. 29) y su regla de oro probatoria, los <strong>derechos fundamentales</strong> que limitan la actuación material de quien recolecta prueba (arts. 15, 28 y 32), el <strong>bloque de constitucionalidad</strong> (art. 93), los principios de la función administrativa (art. 209), la <strong>función disciplinaria de la PGN</strong> (arts. 277 y 278), la acción de tutela (art. 86) y la <strong>regla de exclusión de la prueba ilícita</strong>. Si una prueba se obtiene mal, no sirve: por eso esta guía va antes que cualquier técnica.',
     badges=['⏱ 100-120 min', '📜 Constitución', '🔍 Prueba'],
     fmeta='Constitución Política aplicada a la investigación y al control disciplinario',

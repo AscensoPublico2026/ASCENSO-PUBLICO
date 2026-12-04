@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-PJUD-4TI15O-01',
     archivo='FUN-PJUD-4TI15O-01-marco-normativo-policia-judicial.html',
-    dia=14,
+    dia=16,
+    dias=23,
     titulo_doc='Marco normativo de Policía Judicial',
     h1='Marco normativo<br>de Policía Judicial',
-    kicker='Día 14 · Conocimientos específicos',
+    kicker='Día 16 · Conocimientos específicos',
     sub='El conocimiento específico que más distingue a tu cargo. Qué es la <strong>policía judicial</strong> y de dónde nace, quiénes la ejercen de forma <strong>permanente, transitoria y especial</strong>, por qué la <strong>DNIE</strong> la ejerce (art. 10 del Decreto Ley 262 de 2000), qué significa que tus funciones sean <strong>por delegación del servidor competente y para la práctica de pruebas técnicas</strong>, cuál es el <strong>marco procesal aplicable</strong> cuando la PGN la ejerce —y aquí hay una sorpresa que casi nadie estudia—, los <strong>actos urgentes</strong>, los <strong>límites y garantías</strong>, y la <strong>coordinación con la Fiscalía</strong> cuando el hallazgo disciplinario revela un posible delito.',
     badges=['⏱ 110-130 min', '🔍 Policía judicial', '⚖️ Marco normativo'],
     fmeta='Marco normativo de Policía Judicial aplicado a la DNIE',

@@ -64,10 +64,14 @@ def main():
     s = s.replace('291-2026', META['conv'])
     s = s.replace('SIM-PGN-4TC17B-001-001', META['codigo'])
 
-    # insignia del día, para que el simulacro quede coherente con el plan de 21 días
-    if '📅 Día 21 de 21' not in s:
+    # insignia del día, para que el simulacro quede coherente con el plan de 23 días
+    if '📅 Día 23 de 23' not in s:
         s = s.replace('<div class="badges"><span class="badge">',
-                      '<div class="badges"><span class="badge">📅 Día 21 de 21</span><span class="badge">', 1)
+                      '<div class="badges"><span class="badge">📅 Día 23 de 23</span><span class="badge">', 1)
+    # El kicker viene de la plantilla con el día 21. Este plan tiene 14 guías
+    # funcionales en vez de 12 y va a 23 días, así que el simulacro es el 23.
+    s = re.sub(r'(class="(?:hero-)?kicker"[^>]*>\s*(?:🎯\s*)?)Día\s*\d+', r'\g<1>Día 23', s, count=1)
+    assert re.search(r'class="(?:hero-)?kicker"[^>]*>\s*(?:🎯\s*)?Día 23\b', s), 'el kicker no quedó en el día 23'
 
     assert 'Secretari' not in s, 'quedaron menciones del cargo de la plantilla'
     assert '4SP' not in s and '291-2026' not in s, 'quedaron identidades de la plantilla'

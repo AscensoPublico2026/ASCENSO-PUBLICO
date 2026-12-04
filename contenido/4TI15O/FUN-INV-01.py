@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol, modulos, armar
 META = dict(
     codigo='FUN-INV-4TI15O-01',
     archivo='FUN-INV-4TI15O-01-investigacion-criminal-delito-falta.html',
-    dia=16,
+    dia=18,
+    dias=23,
     titulo_doc='Investigación criminal I: la frontera entre falta y delito',
     h1='Investigación criminal I<br>Falta y delito',
-    kicker='Día 16 · Conocimientos específicos',
+    kicker='Día 18 · Conocimientos específicos',
     sub='Practicando una prueba técnica usted va a encontrarse, tarde o temprano, con un hecho que <strong>además</strong> puede ser delito. Este día le da el marco para reconocerlo sin invadir competencia ajena: el <strong>ius puniendi</strong> y la diferencia entre lo penal y lo disciplinario, los <strong>principios del derecho penal</strong> y su paralelo disciplinario, la <strong>conducta punible</strong> (dolo, culpa y preterintención), los <strong>delitos contra la administración pública</strong> que más aparecen en el control, el <strong>prevaricato</strong>, las causales de ausencia de responsabilidad, la <strong>autoría y participación</strong>, y —el módulo que más le va a servir— qué ocurre <strong>cuando un mismo hecho es falta y delito</strong>.',
     badges=['⏱ 110-130 min', '⚖️ Penal y disciplinario', '🔍 Investigación'],
     fmeta='Investigación criminal I: derecho penal aplicado al control y la frontera entre falta y delito',

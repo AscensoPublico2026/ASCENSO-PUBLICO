@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='FUN-PGN-4TC17B-01',
     archivo='FUN-PGN-4TC17B-01-estructura-pgn-gestion-humana.html',
-    dia=5,
+    dia=7,
+    dias=23,
     titulo_doc='Estructura y Funciones de la PGN y la División de Gestión Humana',
     h1='Estructura y Funciones de la PGN<br>y la División de Gestión Humana',
-    kicker='Día 5 · Conocimientos comunes',
+    kicker='Día 7 · Conocimientos comunes',
     sub='La <strong>estructura, organización y funciones de la Procuraduría General de la Nación</strong> es un conocimiento común exigido por el formato de convocatoria. Aquí verás qué es la PGN y de dónde viene su autoridad, sus <strong>tres funciones misionales</strong> (preventiva, disciplinaria y de intervención), el <strong>poder disciplinario preferente</strong>, la estructura del nivel central y de las procuradurías territoriales, las dependencias de apoyo y, con detalle propio, la <strong>Secretaría General</strong> y la <strong>División de Gestión Humana</strong>: dónde están en la estructura, qué funciones les asignan los <strong>artículos 62 y 63 del Decreto Ley 262 de 2000</strong>, cómo se reparten competencias entre las dos y por qué la División es la dependencia donde se ubica el <strong>Técnico en Criminalística 4TC-17</strong>.',
     badges=['⏱ 95-115 min', '🏛️ Régimen PGN', '👥 Gestión Humana'],
     fmeta='Estructura y Funciones de la PGN y de la División de Gestión Humana (Decreto Ley 262 de 2000, arts. 2, 62 y 63)',

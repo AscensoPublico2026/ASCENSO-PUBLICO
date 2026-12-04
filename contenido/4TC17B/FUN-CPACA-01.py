@@ -12,10 +12,11 @@ from _fugas import DIAN as _FUGAS
 META = meta(
     codigo='FUN-CPACA-4TC17B-01',
     archivo='FUN-CPACA-4TC17B-01-ambito-principios-derecho-peticion.html',
-    dia=11,
+    dia=13,
+    dias=23,
     titulo_doc='CPACA I: ámbito, principios, derechos y deberes, y derecho de petición',
     h1='CPACA I<br>Ámbito, principios, derechos y deberes, y derecho de petición',
-    kicker='Día 11 · Conocimiento específico',
+    kicker='Día 13 · Conocimiento específico',
     sub='El <strong>Código de Procedimiento Administrativo y de lo Contencioso Administrativo</strong> (Ley 1437 de 2011) es el segundo conocimiento específico que exige el formato de la Convocatoria 285-2026, y el que gobierna todo lo que proyectas en la <strong>División de Gestión Humana</strong>: cada acto de personal es un acto administrativo. Hoy, la primera mitad: a quién obliga el código y cuál es su <strong>ámbito</strong>, los <strong>principios</strong> del artículo 3, los <strong>derechos y deberes</strong> de las personas ante las autoridades y las <strong>prohibiciones</strong> a estas, cómo se inicia una actuación, y el <strong>derecho de petición</strong> completo: modalidades, requisitos, términos, prórroga, traslado por falta de competencia, peticiones de información y copias, y reserva legal.',
     badges=['⏱ 100-120 min', '⚖️ CPACA', '📖 Específico'],
     fmeta='CPACA I: ámbito, principios, derechos y deberes y derecho de petición (Ley 1437 de 2011 y Ley 1755 de 2015)',

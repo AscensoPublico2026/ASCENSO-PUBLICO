@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, secciones, aplicar_todas, limpieza_rol, mod
 META = dict(
     codigo='FUN-DDHH-4TI15O-01',
     archivo='FUN-DDHH-4TI15O-01-derechos-humanos-dih.html',
-    dia=18,
+    dia=20,
+    dias=23,
     titulo_doc='Derechos Humanos y Derecho Internacional Humanitario',
     h1='Derechos Humanos<br>y DIH',
-    kicker='Día 18 · Conocimientos específicos',
+    kicker='Día 20 · Conocimientos específicos',
     sub='Uno de los <strong>conocimientos específicos</strong> que el formato de convocatoria exige expresamente a su cargo. El <strong>bloque de constitucionalidad</strong> (art. 93), las <strong>obligaciones de respeto y garantía</strong>, la <strong>prohibición absoluta</strong> del artículo 12 de la Constitución y lo que significa para quien obtiene prueba, el <strong>DIH</strong> y sus principios, la diferencia entre una <strong>violación de DDHH</strong> y una <strong>infracción al DIH</strong>, el <strong>control de convencionalidad</strong>, la <strong>justicia transicional</strong> y sus cuatro pilares, la <strong>Ley 1448 de 2011</strong> y el papel del Ministerio Público frente a las víctimas.',
     badges=['⏱ 110-130 min', '🕊️ DDHH y DIH', '⚖️ Bloque'],
     fmeta='Derechos Humanos y Derecho Internacional Humanitario aplicados a la actividad investigativa',

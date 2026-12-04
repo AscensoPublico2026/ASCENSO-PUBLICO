@@ -7,10 +7,11 @@ from _lib import secciones_mapeadas, aplicar_todas, limpieza_rol
 META = dict(
     codigo='4TI15O-COM-01',
     archivo='4TI15O-COM-01-responsabilidad-organizacion-trabajo.html',
-    dia=6,
+    dia=8,
+    dias=23,
     titulo_doc='Responsabilidad con la Organización y Organización del Trabajo',
     h1='Responsabilidad con la Organización<br>y Organización del Trabajo',
-    kicker='Día 6 · Competencias comportamentales',
+    kicker='Día 8 · Competencias comportamentales',
     sub='Las dos <strong>competencias transversales</strong> que el formato de convocatoria exige al <strong>Técnico Investigador 4TI-15</strong>, ambas en <strong>Nivel B</strong>: <strong>Responsabilidad con la Organización</strong> (hacer propios los objetivos y la misión de la entidad, cuidar sus recursos y su imagen, y guardar la reserva) y <strong>Organización del Trabajo</strong> (planear, priorizar por término y riesgo, anticipar y responder por el resultado). Aquí verás qué conductas concretas las demuestran, cuáles las contradicen y cómo reconocer la opción correcta en una pregunta de juicio situacional.',
     badges=['⏱ 95-115 min', '🧭 Nivel B', '🧠 Comportamental'],
     fmeta='Responsabilidad con la Organización y Organización del Trabajo (competencias transversales, Nivel B)',

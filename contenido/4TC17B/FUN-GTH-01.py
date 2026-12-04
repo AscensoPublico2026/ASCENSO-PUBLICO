@@ -10,10 +10,11 @@ from _regimen import TODAS as _REGIMEN
 META = dict(
     codigo='FUN-GTH-4TC17B-01',
     archivo='FUN-GTH-4TC17B-01-funcion-publica-clasificacion-empleos-planeacion.html',
-    dia=14,
+    dia=16,
+    dias=23,
     titulo_doc='Talento humano I: función pública, clasificación de los empleos y planeación',
     h1='Talento humano I<br>Función pública, clasificación de los empleos y planeación',
-    kicker='Día 14 · Conocimiento específico',
+    kicker='Día 16 · Conocimiento específico',
     sub='Empieza el bloque más importante de tu preparación. La <strong>gestión del talento humano</strong> es uno de los <strong>conocimientos esenciales específicos</strong> que el formato de la Convocatoria 285-2026 exige para el <strong>Técnico en Criminalística 4TC-17</strong>, y es el terreno donde trabajarás todos los días en la <strong>División de Gestión Humana</strong>. Hoy: qué es un empleo público y dónde nace, la <strong>clasificación de los empleos</strong> por naturaleza y por nivel, quién es servidor público y quién no, los <strong>actores del sistema</strong> de función pública, la <strong>planeación</strong> del talento humano (plan de vacantes, plan de previsión, manual de funciones, SIGEP II) y las formas de provisión, con su orden legal. Y, con módulo propio, <strong>en qué se aparta la PGN del régimen general</strong>, porque tiene carrera especial.',
     badges=['⏱ 100-120 min', '👥 Talento humano', '📖 Específico'],
     fmeta='Talento humano I: función pública, clasificación de los empleos y planeación (Ley 909 de 2004, Decreto 1083 de 2015 y Decreto Ley 262 de 2000)',
