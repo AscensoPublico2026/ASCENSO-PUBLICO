@@ -113,7 +113,7 @@ P = [
   ['Comenzar por el dato estadístico que pidió el jefe, porque atender de inmediato cualquier requerimiento del superior es siempre la prioridad institucional más alta.',
    'Dedicar los primeros días al inventario de equipos, porque una dependencia ordenada es el presupuesto de todo el trabajo técnico que se realice después durante la semana.',
    'Atender los cuatro asuntos en partes iguales cada día, de modo que todos avancen al mismo ritmo y ninguno quede rezagado frente a los demás compromisos de la semana.',
-   'Asegurar siempre la diligencia con fecha fija, reservar bloques para el informe complejo antes de que se vuelva urgente, agendar el dato estadístico y dejar el inventario como tarea reprogramable.'],
+   'Asegurar siempre la diligencia con fecha fija, reservar bloques para el informe complejo antes de que se vuelva urgente, agendar el dato estadístico y dejar el inventario como reprogramable.'],
   'Planear en Nivel B es ordenar por consecuencia: lo que tiene fecha o término va primero, lo importante que puede volverse urgente se protege con tiempo reservado, y lo reprogramable cede.',
   'Ni atender primero lo que pide el jefe sin término, ni empezar por lo material, ni repartir el tiempo por igual sin mirar el riesgo.'),
 

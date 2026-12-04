@@ -331,7 +331,7 @@ P = [
   'Su registro muestra ese patrón en siete de los últimos diez casos: elige la opción que resuelve la situación —recibir la declaración, confrontar al testigo, ampliar el examen—. ¿Cuál es la mejor manera de corregirlo?',
   ['Memorizar las etapas del proceso penal y los roles de cada interviniente, porque dominar el marco hará evidente qué corresponde hacer en cada situación concreta de diligencia.',
    'Resolver más simulacros de este bloque hasta que la intuición mejore, dejando el repaso de las técnicas de documentación para los días previos a la presentación de la prueba.',
-   'Aplicar el denominador común de los ocho patrones: hacer lo que el título autoriza, documentar lo demás y poner en conocimiento de quien decide. Lo que «resuelve» el problema suele invadir competencia ajena.',
+   'Aplicar el denominador común de los ocho patrones: hacer lo que el título autoriza, documentar lo demás y poner en conocimiento de quien decide. Lo que «resuelve» el caso suele invadir competencia ajena.',
    'Concentrarse en los casos de entrevista y declaración, que son los que más preguntas generan en este bloque, y repasar lo demás con la tabla de patrones de esta guía.'],
   'Las siete opciones que usted eligió comparten la misma falla: resuelven el problema invadiendo una competencia ajena. El denominador común de los ocho patrones es el filtro que las descarta de entrada.',
   'Dominar las etapas no corrige la confusión de roles; repetir simulacros sin cambiar el criterio repite el error; y concentrarse en un solo patrón deja fuera los otros siete.'),
