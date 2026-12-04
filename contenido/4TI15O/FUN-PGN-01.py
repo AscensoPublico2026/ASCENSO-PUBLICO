@@ -54,7 +54,7 @@ MOD6 = '''<div class="modulo-head"><div class="modulo-n">6</div><h3>La Direcció
       <p>Junto a la DNIE conviene conocer la <strong>Procuraduría Auxiliar para Asuntos Disciplinarios</strong>, que apoya y coordina aspectos específicos del ejercicio de la función disciplinaria dentro de la entidad. No la confundas con la Dirección: la Auxiliar acompaña la función disciplinaria en su conjunto, mientras la DNIE investiga por asignación y aporta la capacidad técnico-científica y de policía judicial.</p>
       <div class="acordeon">
         <details class="acc"><summary>🔎 ¿Por qué una dependencia nacional de investigaciones especiales?</summary><div class="acc-body"><p>Algunos procesos disciplinarios exigen recursos de investigación que una dependencia territorial no tiene: análisis técnicos, verificaciones en terreno, aseguramiento de evidencia con cadena de custodia, trabajo conjunto con otras autoridades. Concentrar esa capacidad en una dirección del nivel central permite un manejo riguroso y homogéneo en todo el país, y poner esa capacidad al servicio de cualquier dependencia que la necesite.</p></div></details>
-        <details class="acc"><summary>🔎 ¿La DNIE puede actuar con otras autoridades?</summary><div class="acc-body"><p>Sí. El numeral 5 del artículo 10 prevé que, <strong>previa designación del Procurador General</strong>, participe en comisiones que investiguen conjuntamente con la Fiscalía General de la Nación, con funcionarios judiciales, con la Contraloría y con otros servidores que tengan funciones de policía judicial. Es trabajo coordinado, no absorción de competencias: cada autoridad conserva la suya.</p></div></details>
+        <details class="acc"><summary>🔎 ¿La DNIE puede actuar con otras autoridades?</summary><div class="acc-body"><p>Sí. El numeral 6 del artículo 10 prevé que, <strong>previa designación del Procurador General</strong>, participe en comisiones que investiguen conjuntamente con la Fiscalía General de la Nación, con funcionarios judiciales, con la Contraloría y con otros servidores que tengan funciones de policía judicial. Es trabajo coordinado, no absorción de competencias: cada autoridad conserva la suya.</p></div></details>
       </div>
       <div class="box info"><div class="box-title">🧭 Síntesis del módulo</div><p><strong>Síntesis del módulo:</strong> la Dirección Nacional de Investigaciones Especiales es una dependencia del nivel central adscrita al Despacho del Procurador General (art. 10 del Decreto Ley 262 de 2000). Adelanta las investigaciones que le asignan o delegan, presta apoyo técnico-científico a las dependencias de la PGN y a los demás órganos del Ministerio Público, informa al Procurador General, coordina las seccionales que se creen, ejerce funciones de policía judicial y participa en comisiones conjuntas previa designación. Es la dependencia donde se ubica el Técnico Investigador 4TI-15.</p></div>
     </div>
@@ -134,7 +134,7 @@ P = [
    'La DNIE presta asesoría y apoyo técnico-científico a las dependencias que lo soliciten (num. 3 del art. 10): aporta la prueba técnica y la entrega, y la Provincial conserva su expediente.',
    'La DNIE debe negarse porque solo puede actuar en las investigaciones que le asigne o delegue el Procurador General, de modo que el apoyo técnico a otras dependencias excede sus funciones.',
    'La DNIE debe remitir la solicitud a la Procuraduría Auxiliar para Asuntos Disciplinarios, que es la dependencia encargada de coordinar el apoyo entre las distintas áreas de la entidad.'],
-  'El numeral 2 del artículo 10 del Decreto Ley 262 de 2000 asigna a la DNIE prestar asesoría y apoyo técnico-científico a las demás dependencias de la PGN y a los otros órganos del Ministerio Público. El apoyo no traslada la competencia: el expediente sigue en la Provincial.',
+  'El numeral 3 del artículo 10 del Decreto Ley 262 de 2000 asigna a la DNIE prestar asesoría y apoyo técnico-científico a las demás dependencias de la PGN y a los otros órganos del Ministerio Público. El apoyo no traslada la competencia: el expediente sigue en la Provincial.',
   'Ni la Provincial pierde el caso, ni la DNIE debe negarse, ni el apoyo se canaliza por la Procuraduría Auxiliar.'),
 
  (3,
@@ -169,12 +169,12 @@ P = [
 
  (1,
   'Al preparar una actuación conjunta, surge la pregunta de si el equipo de la DNIE puede trabajar con la Fiscalía en una misma diligencia. Un servidor sostiene que está prohibido porque son autoridades distintas; otro, que puede hacerse siempre que el Director lo autorice internamente; y un tercero, que la PGN quedaría subordinada a la Fiscalía durante esa actuación.',
-  'En la mesa se sostiene que está prohibido, que basta la autorización interna del Director o que la PGN quedaría subordinada a la Fiscalía durante la actuación. Conforme al numeral 5 del artículo 10 del Decreto Ley 262 de 2000, ¿qué es lo correcto?',
+  'En la mesa se sostiene que está prohibido, que basta la autorización interna del Director o que la PGN quedaría subordinada a la Fiscalía durante la actuación. Conforme al numeral 6 del artículo 10 del Decreto Ley 262 de 2000, ¿qué es lo correcto?',
   ['Está prohibido: cada autoridad debe practicar sus propias diligencias por separado, de modo que la actuación conjunta vicia lo recaudado y compromete la autonomía de los órganos.',
    'La DNIE puede participar en comisiones que investiguen conjuntamente con la Fiscalía y otras autoridades, previa designación del Procurador General, conservando cada entidad su competencia.',
    'Puede hacerse con la sola autorización interna del Director Nacional, porque la coordinación operativa entre autoridades es un asunto administrativo que no requiere designación superior.',
    'Puede hacerse, pero durante la comisión la Procuraduría queda subordinada a la dirección de la Fiscalía, que es la autoridad titular de la acción penal y dirige la investigación conjunta.'],
-  'El numeral 5 prevé expresamente la participación en comisiones conjuntas con la Fiscalía, funcionarios judiciales, la Contraloría y otros servidores con funciones de policía judicial, previa designación del Procurador General. Es coordinación, no subordinación.',
+  'El numeral 6 prevé expresamente la participación en comisiones conjuntas con la Fiscalía, funcionarios judiciales, la Contraloría y otros servidores con funciones de policía judicial, previa designación del Procurador General. Es coordinación, no subordinación.',
   'Ni está prohibido, ni basta la autorización interna, ni la PGN queda subordinada: se requiere designación del Procurador General y cada autoridad conserva su competencia.'),
 
  (3,
@@ -184,7 +184,7 @@ P = [
    'El apoyo técnico de la DNIE solo procede para las procuradurías delegadas del nivel central, porque son las únicas que pertenecen a la misma estructura orgánica de la Dirección.',
    'El apoyo procede únicamente cuando el Procurador General lo ordena caso por caso, de modo que una solicitud directa de una Provincial debe devolverse sin trámite por falta de competencia.',
    'Las procuradurías territoriales son dependencias de la misma entidad y la DNIE presta apoyo técnico-científico a todas las dependencias que lo soliciten, sin necesidad de convenio alguno.'],
-  'Regionales, distritales y provinciales son dependencias de la PGN desconcentradas en el territorio, no entidades distintas. El numeral 2 del artículo 10 habla de apoyo a «las dependencias» sin restringirlo al nivel central.',
+  'Regionales, distritales y provinciales son dependencias de la PGN desconcentradas en el territorio, no entidades distintas. El numeral 3 del artículo 10 habla de apoyo a «las dependencias» sin restringirlo al nivel central.',
   'No son entidades independientes, el apoyo no se limita a las delegadas y no exige orden caso por caso del Procurador General.'),
 
  (2,
@@ -254,7 +254,7 @@ P = [
    'El apoyo se presta a todas las demás dependencias de la PGN y también a los otros órganos del Ministerio Público, de modo que una solicitud de la Defensoría del Pueblo tiene cabida.',
    'El apoyo puede prestarse a cualquier entidad del Estado que lo solicite, siempre que medie un convenio interadministrativo que defina las condiciones técnicas y económicas del servicio.',
    'El apoyo solo procede cuando el Procurador General lo autoriza expresamente para cada solicitud, incluso si proviene de una dependencia interna de la propia Procuraduría General.'],
-  'El numeral 2 del artículo 10 menciona expresamente a las demás dependencias de la PGN y a los demás órganos del Ministerio Público, que son la Defensoría del Pueblo y las personerías.',
+  'El numeral 3 del artículo 10 menciona expresamente a las demás dependencias de la PGN y a los demás órganos del Ministerio Público, que son la Defensoría del Pueblo y las personerías.',
   'No se limita a la PGN, no se extiende a cualquier entidad mediante convenio y no exige autorización caso por caso.'),
 
  (3,
