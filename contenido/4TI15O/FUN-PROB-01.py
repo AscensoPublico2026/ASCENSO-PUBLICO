@@ -99,7 +99,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (1,
   'El despacho le delega practicar una prueba técnica. Al rendir el informe, usted documenta que el hecho investigado no pudo acreditarse con el material disponible: la técnica aplicada no arroja un resultado concluyente. El servidor del despacho le dice que, entonces, «lo escriba de forma que al menos quede la sospecha, porque si no el investigado se va libre y todos sabemos lo que pasó». El término vence pasado mañana y usted tiene el borrador listo con el resultado real.',
-  '¿Qué principio del régimen probatorio resuelve el caso y cómo debe actuar?',
+  'El término vence pasado mañana, usted tiene el borrador listo con el resultado real y el servidor del despacho le pide escribirlo de modo que al menos quede la sospecha. ¿Qué principio del régimen probatorio resuelve el caso y cómo debe actuar?',
   ['La libertad probatoria del art. 150 le permite formular el resultado del modo que mejor refleje su convicción técnica, siempre que no afirme hechos que no observó durante la diligencia.',
    'La carga de la prueba corresponde al Estado (art. 147): si el material no alcanza, eso es lo que el informe debe decir, sin insinuaciones; el investigado no tiene que desvirtuar nada.',
    'La sana crítica del art. 149 autoriza a consignar la inferencia que el técnico extrae del conjunto, aunque la técnica aplicada no haya arrojado por sí sola un resultado concluyente.',
@@ -109,7 +109,7 @@ P = [
 
  (0,
   'Practicando una prueba técnica usted obtiene dos resultados: uno que confirma la hipótesis del despacho y otro que la contradice con igual solidez técnica. El informe debe rendirse mañana. Un compañero le sugiere describir el primero con todo el detalle del método y mencionar el segundo en una línea, «porque el despacho ya tiene su línea y el segundo solo va a generar ruido y devoluciones».',
-  '¿Qué exige el artículo 148 del Código General Disciplinario?',
+  'Los dos resultados tienen igual solidez técnica, el informe se rinde mañana y le sugieren describir uno con todo el detalle del método y el otro en una línea. ¿Qué exige el artículo 148 del Código General Disciplinario?',
   ['Investigar con igual rigor las circunstancias que acreditan la falta y las que la desvirtúan: los dos resultados se describen con el mismo nivel de detalle y método.',
    'Describir primero el resultado que confirma la hipótesis, por ser el que motivó la actuación, y después el que la contradice, en el orden en que fueron obtenidos durante la diligencia.',
    'Consignar únicamente el resultado que el despacho solicitó verificar, ya que el objeto de la prueba delegada define qué debe contener el informe técnico que se rinde.',
@@ -119,17 +119,17 @@ P = [
 
  (2,
   'El investigado solicitó en sus descargos una prueba técnica sobre un segundo dispositivo y el despacho la decretó. Al delegarle la práctica, el servidor del despacho le dice por teléfono que «con el primero basta, el segundo no aporta nada» y que rinda el informe solo sobre aquel. Usted tiene la delegación escrita, que sí comprende los dos dispositivos, y el término corre. La delegación llegó por correo oficial esta mañana y el dispositivo está bajo custodia de la misma dependencia.',
-  '¿Cuál es la actuación correcta?',
+  'La delegación escrita llegó esta mañana y comprende los dos dispositivos, el segundo está bajo custodia de la misma dependencia y el despacho le indica por teléfono que rinda el informe solo sobre el primero. ¿Cuál es la actuación correcta?',
   ['Practicar solo el primero conforme a la indicación recibida y consignar en el informe que el segundo se omitió por instrucción verbal del despacho solicitante del apoyo técnico.',
    'Practicar los dos y señalar en el informe que, a su juicio técnico, el segundo dispositivo no aportaba elementos relevantes para el objeto de la prueba decretada por el despacho.',
-   'Practicar lo decretado sobre los dos dispositivos y, si existe una razón técnica real para no hacerlo, exponerla por escrito para que el competente resuelva, dejando constancia.',
+   'Practicar siempre lo decretado sobre los dos dispositivos y, si existe una razón técnica real para no hacerlo, exponerla por escrito para que el competente resuelva, dejando constancia.',
    'Suspender la práctica y devolver la delegación al despacho para que aclare por escrito el alcance, sin iniciar ninguna actuación mientras esa aclaración no se produzca formalmente.'],
   'La prueba fue decretada y además la pidió la defensa: recortarla de hecho por una indicación verbal equivale a negarla sin motivación, que es justamente lo que el art. 151 prohíbe. Se practica lo decretado y, si hay razón técnica, se expone por escrito.',
   'Omitirla por instrucción verbal es negar sin motivar una prueba de la defensa; valorar si «aportaba» es calificar; y devolver la delegación paraliza una actuación que sí estaba autorizada por escrito.'),
 
  (3,
   'Un compañero sostiene que, como el art. 150 consagra la libertad de pruebas, la DNIE puede acreditar un hecho «por cualquier vía», incluida una grabación de comunicaciones obtenida sin la autorización que la ley exige, siempre que el contenido sea cierto. El jefe pide precisión porque el punto va a quedar en un documento interno de la Dirección. La duda surgió preparando un documento interno y el jefe quiere la precisión por escrito para todo el grupo de trabajo.',
-  '¿Cuál es la precisión correcta?',
+  'El jefe quiere la precisión por escrito para todo el grupo, y su compañero sostiene que la libertad probatoria permite usar una grabación obtenida sin la autorización que la ley exige si el contenido es cierto. ¿Cuál es la precisión correcta?',
   ['Tiene razón: la libertad probatoria del art. 150 permite acreditar la falta con cualquier medio, y la veracidad del contenido sanea el defecto en la forma de obtención del elemento.',
    'Tiene razón parcialmente: la grabación puede incorporarse si se somete a contradicción del investigado, lo que subsana la ausencia de autorización previa para su obtención.',
    'Se equivoca: la libertad de pruebas no existe en el proceso disciplinario, donde la ley exige un medio determinado para cada hecho que pretenda acreditarse en la actuación.',
@@ -139,9 +139,9 @@ P = [
 
  (1,
   'El despacho le pide que, en su informe técnico sobre un equipo, concluya si el hecho documentado «constituye falta gravísima por uso indebido de bienes del Estado». Usted tiene elementos para describir con precisión el estado del equipo, el método aplicado y lo que el examen arrojó. Un compañero le dice que lo haga, «porque el art. 149 admite la peritación y el perito concluye». El informe se rinde pasado mañana y usted ya tiene redactados el método, los hallazgos y las limitaciones de la técnica.',
-  '¿Cuál es la precisión correcta sobre la peritación?',
+  'Usted ya tiene redactados el método, los hallazgos y las limitaciones de la técnica, pero el despacho le pide concluir que el hecho constituye falta gravísima. ¿Cuál es la precisión correcta sobre el alcance de la peritación?',
   ['Su compañero tiene razón: el dictamen pericial del art. 149 incluye la conclusión sobre la calificación del hecho, que es precisamente lo que aporta el conocimiento especializado del perito.',
-   'La peritación responde preguntas técnicas —qué muestra el material, con qué método y con qué certeza—, no jurídicas: calificar la falta corresponde al servidor competente, no al perito.',
+   'La peritación responde únicamente preguntas técnicas —qué muestra el material, con qué método y con qué certeza—, nunca jurídicas: calificar la falta corresponde al servidor competente.',
    'La peritación solo es procedente cuando el competente la decreta expresamente como tal, de modo que un informe técnico de apoyo no constituye peritación y puede incluir conclusiones jurídicas.',
    'La peritación admite conclusiones jurídicas siempre que se formulen como hipótesis y se advierta que no vinculan la decisión que el servidor competente adopte sobre el fondo del asunto.'],
   'El informe técnico se mueve en el terreno de la peritación: dice qué muestra el material, con qué método se estableció y con qué grado de certeza. Cuando cruza a la calificación jurídica deja de ser dictamen y pierde valor justo donde debía tenerlo.',
@@ -149,7 +149,7 @@ P = [
 
  (2,
   'La Fiscalía adelanta una investigación penal sobre hechos relacionados con el expediente disciplinario que usted apoya. El despacho quiere incorporar unos elementos materiales probatorios que la Fiscalía descubrió con el escrito de acusación, aunque no se debatieron en juicio. Un compañero afirma que no pueden usarse «porque son de otro proceso y de otra jurisdicción». El expediente penal sigue en curso y el despacho disciplinario tiene un término de instrucción corriendo.',
-  '¿Qué dice el régimen de prueba trasladada?',
+  'Los elementos los descubrió la Fiscalía con el escrito de acusación y no se debatieron en juicio, el expediente penal sigue en curso y el despacho tiene un término de instrucción corriendo. ¿Qué dice el régimen de prueba trasladada?',
   ['No pueden incorporarse: la prueba trasladada solo procede entre actuaciones de la misma naturaleza, de modo que un elemento de un proceso penal no sirve en uno disciplinario.',
    'Pueden incorporarse sin ninguna condición adicional, porque fueron recaudados por una autoridad competente dentro de un proceso reglado y gozan de presunción de legalidad.',
    'Pueden trasladarse elementos materiales descubiertos por la Fiscalía aunque no se hayan debatido en juicio, siempre que se sometan a contradicción dentro del proceso disciplinario.',
@@ -159,7 +159,7 @@ P = [
 
  (0,
   'Al recibir un elemento para examinar, usted advierte que el registro de entrega no identifica quién lo recolectó ni en qué fecha, y que el embalaje no tiene rótulo. La dependencia que lo custodia dice que «siempre se ha entregado así» y que el elemento es sin duda el correcto. El informe debe rendirse en tres días y el examen técnico es posible de practicar. La dependencia no entrega certificación en el acto y su jefe inmediato está fuera de la ciudad hasta mañana.',
-  '¿Cuál es la actuación correcta?',
+  'El registro de entrega no identifica quién recolectó el elemento ni cuándo, el embalaje no tiene rótulo, la dependencia no certifica en el acto y su jefe está fuera hasta mañana. ¿Cuál es la actuación correcta?',
   ['Dejar constancia escrita y detallada de la ruptura documental de la cadena de custodia, informarla al competente y precisar en el informe qué puede y qué no puede sostenerse con ese vacío.',
    'Practicar el examen y rendir el informe sin referirse al punto, dado que la dependencia confirmó la identidad del elemento y el examen técnico pudo realizarse con normalidad.',
    'Rechazar el elemento y devolverlo a la dependencia, porque un elemento sin trazabilidad documental no puede ser objeto de ninguna actuación técnica dentro de la investigación.',
@@ -169,7 +169,7 @@ P = [
 
  (3,
   'El competente comisiona a un servidor de una personería para practicar una prueba en otro municipio y, al mismo tiempo, le delega a usted una prueba técnica en Bogotá sobre el mismo expediente. Un compañero afirma que «comisión y delegación son lo mismo, solo cambia el nombre». El jefe pide la distinción por escrito porque va en un documento interno. Los dos encargos llegaron el mismo día, por escrito, firmados por el mismo servidor competente del despacho.',
-  '¿Cuál es la diferencia correcta?',
+  'Los dos encargos llegaron el mismo día, por escrito y firmados por el mismo servidor competente, y su compañero sostiene que comisión y delegación son lo mismo. ¿Cuál es la diferencia correcta entre una y otra?',
   ['Son lo mismo en efecto jurídico: ambas trasladan íntegramente la competencia del funcionario que las otorga a quien las recibe, que pasa a actuar como titular de la actuación.',
    'La comisión habilita a practicar cualquier prueba del proceso, mientras la delegación de policía judicial se limita a las pruebas que el delegado considere necesarias para el caso.',
    'La diferencia es de jerarquía: la comisión se otorga a un superior y la delegación a un subalterno, pero el alcance de lo que cada uno puede hacer es exactamente el mismo.',
@@ -179,7 +179,7 @@ P = [
 
  (1,
   'Un compañero afirma en una capacitación que, según el artículo 158 del Código General Disciplinario, la prueba obtenida con violación del debido proceso «es nula de pleno derecho». Otro responde que esa expresión es de la Constitución y que el Código usa otra. El jefe pide la precisión exacta porque el punto va en un informe que sale a otra dependencia. El documento sale pasado mañana y el jefe quiere que la cita normativa quede impecable ante la otra dependencia.',
-  '¿Cuál es la precisión correcta?',
+  'El documento sale pasado mañana a otra dependencia y el jefe quiere la cita impecable, mientras en la mesa se discute si el artículo 158 habla de nulidad o de inexistencia. ¿Cuál es la precisión correcta?',
   ['El art. 158 del Código y el art. 29 de la Constitución usan la misma fórmula, «nula de pleno derecho», de modo que ambas expresiones son intercambiables en cualquier respuesta.',
    'El art. 29 de la Constitución habla de prueba «nula de pleno derecho»; el art. 158 del Código dice que la recaudada sin formalidades sustanciales se tendrá como «inexistente».',
    'El art. 158 del Código habla de nulidad y el art. 29 de la Constitución de inexistencia, por lo que el Código es más exigente que la norma constitucional en materia probatoria.',
@@ -189,17 +189,17 @@ P = [
 
  (2,
   'El despacho solicitante le pide apoyo técnico y, al tramitarlo, el área administrativa pregunta si debe gestionarse algún pago o contrato, porque se trata de un servicio especializado. El apoyo lo presta la DNIE a una procuraduría regional dentro de la misma entidad, y el jefe quiere dejar el punto motivado en la respuesta que se enviará. La solicitud llegó por correo oficial y la respuesta debe salir esta semana, firmada por el jefe de la Dirección.',
-  '¿Qué dispone el Código sobre el apoyo técnico?',
+  'El apoyo lo presta la DNIE a una procuraduría regional dentro de la misma entidad, el área administrativa pregunta por un pago y la respuesta la firma el jefe esta semana. ¿Qué dispone el Código sobre el apoyo técnico entre organismos del Estado?',
   ['Que el apoyo técnico entre dependencias requiere un acuerdo interno previo que fije las condiciones y los costos asociados a la prestación del servicio especializado solicitado.',
    'Que el apoyo técnico solo procede cuando la entidad carece de capacidad propia, de modo que debe acreditarse esa carencia antes de solicitarlo a otro organismo del Estado.',
-   'Que el servidor que conoce de la actuación puede solicitar la colaboración técnica que estime necesaria a los organismos del Estado, y que esa colaboración es gratuita (art. 156).',
+   'Que el servidor que conoce de la actuación puede solicitar la colaboración técnica que estime necesaria a cualquiera de los organismos del Estado, y que esa colaboración es siempre gratuita (art. 156).',
    'Que el apoyo técnico debe canalizarse siempre a través de la Fiscalía General de la Nación, que es la entidad que concentra las capacidades técnico-científicas del Estado.'],
   'El art. 156 permite al servidor que conoce de la actuación pedir la colaboración técnica que considere necesaria a los organismos del Estado, y establece que es gratuita. Dentro de la PGN, ese apoyo técnico es la DNIE.',
   'No hay acuerdo previo ni acreditación de carencia que condicionen el apoyo, y no se canaliza por la Fiscalía: el Código lo prevé directamente y lo declara gratuito.'),
 
  (0,
   'Usted practica una prueba técnica y, al apreciar el conjunto, advierte que de los hechos documentados se desprende con bastante claridad una conclusión sobre lo que ocurrió. No es un dato que haya medido: es una inferencia que extrae de tres hechos que sí midió. Un compañero le dice que la incluya «porque los indicios son prueba y el art. 149 los admite». El informe debe rendirse en dos días y los tres hechos están medidos, fotografiados y descritos en el acta.',
-  '¿Cómo debe tratarse ese razonamiento?',
+  'Los tres hechos están medidos, fotografiados y descritos en el acta, pero la conclusión es una inferencia que usted no midió, y le dicen que los indicios son prueba. ¿Cómo debe tratarse ese razonamiento en el informe?',
   ['Consignar con precisión los tres hechos indicadores que usted acreditó y abstenerse de formular la inferencia: los indicios se tienen en cuenta al apreciar las pruebas, y esa apreciación es del competente.',
    'Incluir la inferencia en el informe como conclusión indiciaria, ya que el art. 149 admite expresamente los indicios como medio de prueba dentro del proceso disciplinario.',
    'Incluir la inferencia señalando que se formula con reserva, de modo que el competente disponga del razonamiento técnico sin que la conclusión condicione formalmente su decisión.',
@@ -209,7 +209,7 @@ P = [
 
  (3,
   'Durante la diligencia, el apoderado del investigado le pide estar presente mientras usted practica la prueba técnica y le anuncia que impugnará el resultado si no se le permite. Usted no tiene instrucción alguna sobre su presencia y el procedimiento técnico que aplicará no la contempla expresamente. La diligencia está en curso y hay un término corriendo. El apoderado insiste en voz alta delante de los demás presentes y el acta todavía no se ha cerrado ni firmado.',
-  '¿Cuál es la actuación correcta?',
+  'El apoderado insiste en voz alta delante de los demás presentes, anuncia que impugnará, usted no tiene instrucción sobre su presencia y el acta no se ha cerrado. ¿Cuál es la actuación correcta?',
   ['Permitir su presencia sin más, porque la contradicción es una garantía del investigado y negarla viciaría la prueba que usted está a punto de practicar en la diligencia.',
    'Negar la presencia y continuar, dejando constancia de la solicitud, porque la contradicción se ejerce sobre el resultado del dictamen y no durante su práctica material.',
    'Suspender la diligencia hasta que el competente resuelva la solicitud, para evitar que la prueba quede expuesta a una impugnación posterior por parte de la defensa.',
@@ -219,7 +219,7 @@ P = [
 
  (1,
   'Al revisar un informe técnico que otro servidor rindió, usted advierte que afirma una causa a partir de un método que, según el protocolo, solo permite describir un estado. El informe ya fue remitido, el caso sigue en instrucción y el autor es un compañero cercano. Nadie más lo ha advertido y señalarlo generaría tensión en el grupo. El informe se remitió hace una semana y usted conoce el material porque apoyó la misma diligencia.',
-  '¿Qué corresponde hacer, a la luz de la sana crítica?',
+  'El informe se remitió hace una semana, el caso sigue en instrucción, usted conoce el material porque apoyó la misma diligencia y el autor es un compañero cercano. ¿Qué corresponde hacer, a la luz de la sana crítica?',
   ['No intervenir: la valoración del informe conforme a la sana crítica corresponde al competente, que detectará el exceso cuando aprecie el conjunto del material probatorio.',
    'Poner la observación técnica en conocimiento del superior por escrito, de manera objetiva y referida a la afirmación concreta, para que quien es competente valore su incidencia.',
    'Hablar primero con el compañero para que él mismo rinda una corrección, e informar al superior solo si no lo hace antes de que el despacho adopte una decisión sobre el fondo.',
@@ -229,7 +229,7 @@ P = [
 
  (2,
   'Le delegan asegurar unos elementos en una dependencia donde, según la solicitud, podrían alterarse. Al llegar, el jefe de esa dependencia le dice que no autoriza el ingreso al archivo donde están, que necesita «una orden de juez» y que, mientras tanto, él mismo los resguardará. Usted tiene la delegación escrita del servidor competente de la PGN y el riesgo de alteración es real. La delegación es de hoy, el riesgo fue reportado por escrito y usted está en la sede de la dependencia.',
-  '¿Cuál es la actuación correcta?',
+  'La delegación escrita es de hoy, el riesgo fue reportado por escrito, usted está en la sede y el jefe de la dependencia le niega el ingreso ofreciendo resguardar él mismo los elementos. ¿Cuál es la actuación correcta?',
   ['Ingresar al archivo amparado en la delegación, ya que el art. 155 habilita a tomar las medidas necesarias para asegurar los elementos y la oposición de un servidor no puede impedirlo.',
    'Aceptar que el jefe de la dependencia resguarde los elementos y dejar constancia de ello, porque así se logra el aseguramiento sin necesidad de forzar el acceso al archivo.',
    'Dejar constancia escrita y detallada de la oposición, del riesgo advertido y de los elementos involucrados, y comunicarlo de inmediato al competente para que disponga lo que corresponda.',
@@ -239,7 +239,7 @@ P = [
 
  (0,
   'Faltan ocho días para la prueba escrita. En los simulacros usted acierta cuando la pregunta nombra el artículo, pero falla cuando el caso describe la situación sin citarlo: duda entre dos opciones que suenan razonables. Su registro muestra que casi siempre elige la que resuelve el problema práctico y descarta la que documenta y consulta. Lleva un registro de los simulacros resueltos y puede ver exactamente en qué opción cayó cada vez que falló.',
-  '¿Cuál es la mejor manera de corregirlo?',
+  'Su registro muestra que casi siempre elige la opción que resuelve el problema práctico y descarta la que documenta y consulta, y falla cuando el caso no cita el artículo. ¿Cuál es la mejor manera de corregirlo?',
   ['Leer cada caso identificando primero qué regla probatoria está en juego —carga, imparcialidad, licitud, contradicción o aseguramiento— y después qué de eso le corresponde a usted hacer.',
    'Memorizar los doce artículos del Título VI con su número y su título, confiando en que reconocer la norma hará evidente cuál es la conducta correcta en cada caso planteado.',
    'Resolver más simulacros del bloque probatorio hasta que la intuición mejore, dejando el repaso del articulado para los últimos días antes de presentar la prueba escrita.',

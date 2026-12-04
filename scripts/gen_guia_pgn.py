@@ -69,7 +69,7 @@ def castellano(s):
     # mezclas como «la Técnico en Criminalística» junto a «el Técnico en
     # Criminalística» en la misma guía, que se leen como un descuido.
     for d in ('Técnico en Criminalística', 'Técnico Investigador', 'Técnico Administrativo',
-              'Sustanciador', 'Citador', 'Asesor', 'Gestor', 'Analista'):
+              'Sustanciador', 'Citador', 'Asesor', 'Gestor', 'Analista', 'Investigador'):
         s = re.sub(r'\bLa (' + d + r')\b', r'El \1', s)
         s = re.sub(r'\bla (' + d + r')\b', r'el \1', s)
         s = re.sub(r'\bUna (' + d + r')\b', r'Un \1', s)

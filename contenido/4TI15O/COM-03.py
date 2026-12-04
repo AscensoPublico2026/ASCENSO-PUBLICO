@@ -176,7 +176,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (2,
   'Usted practica por delegación una prueba técnica en una investigación disciplinaria. El despacho que solicitó el apoyo le había anticipado su hipótesis: que el equipo se dañó por un mal manejo del servidor investigado. Al practicar la prueba, usted encuentra dos elementos: uno compatible con esa hipótesis y otro que apunta claramente a una falla de fábrica anterior a la entrega del equipo. El término para rendir el informe vence mañana y el servidor del despacho le comenta, de paso, que «el caso está bastante claro».',
-  '¿Cómo debe redactar el informe técnico?',
+  'Un elemento es compatible con la hipótesis del despacho y el otro apunta a una falla de fábrica anterior a la entrega, el término vence mañana y le comentan que el caso está bastante claro. ¿Cómo debe redactar el informe técnico?',
   ['Consignar el hallazgo compatible con la hipótesis y mencionar el otro de manera general, para no desorientar al despacho con un elemento que podría requerir una prueba técnica adicional.',
    'Consignar solo el hallazgo compatible y comunicar verbalmente el segundo al despacho, de modo que sea este quien decida si corresponde ordenar una ampliación de la prueba técnica.',
    'Consignar los dos hallazgos con el mismo nivel de detalle y rigor, describiendo lo que cada uno acredita y las limitaciones de la técnica, sin calificar ninguna conducta ni atribuir responsabilidad.',
@@ -186,7 +186,7 @@ P = [
 
  (0,
   'Le asignan practicar una prueba técnica en un caso cuyo investigado resulta ser el esposo de una compañera de otra dependencia con la que usted comparte almuerzo casi a diario y a la que considera amiga. No existe parentesco entre usted y el investigado, y nadie en la Dirección conoce esa amistad. La diligencia está programada para pasado mañana y el grupo está corto de personal. Usted se siente capaz de actuar con imparcialidad.',
-  '¿Cuál es la actuación correcta?',
+  'No hay parentesco, nadie en la Dirección conoce esa amistad, el grupo está corto de personal y usted se siente capaz de actuar con imparcialidad. ¿Cuál es la actuación correcta frente a esa asignación?',
   ['Poner el vínculo en conocimiento por escrito de su superior antes de iniciar, describiendo la relación y dejando que quien es competente decida si procede o no su participación en el caso.',
    'Practicar la diligencia normalmente, ya que no hay parentesco con el investigado y la amistad es con una tercera persona que no es parte en la investigación disciplinaria en curso.',
    'Practicar la diligencia y, al final, consignar en el informe que existe una amistad con la esposa del investigado, para que el despacho valore la información al momento de decidir.',
@@ -196,7 +196,7 @@ P = [
 
  (3,
   'Su jefe inmediato revisa el borrador de su informe técnico y le pide dos cambios. El primero: cambiar el orden de los apartados y unificar la redacción al formato institucional. El segundo: suprimir el párrafo donde usted describe que la técnica aplicada no permite determinar la antigüedad del daño, «porque esa frase le quita fuerza al informe y el despacho va a devolverlo pidiendo aclaraciones». Ambos cambios se le piden en la misma conversación y con tono cordial.',
-  '¿Cómo debe proceder?',
+  'El primer cambio es de forma y el segundo suprime la frase donde usted advierte que la técnica no determina la antigüedad del daño, y ambos se le piden en la misma conversación cordial. ¿Cómo debe proceder?',
   ['Aceptar los dos cambios, porque provienen del superior que revisa y firma la remisión del informe, y la decisión sobre el contenido final corresponde a quien tiene esa competencia.',
    'Rechazar los dos cambios y remitir el informe en su versión original, dejando constancia escrita de que se le pidió modificarlo, para proteger la integridad de la prueba practicada.',
    'Aceptar los dos cambios y, por separado, informar el hecho a la Dirección, de modo que quede un registro de la presión recibida sin entrar en conflicto directo con su jefe inmediato.',
@@ -206,7 +206,7 @@ P = [
 
  (1,
   'Faltan dos horas para el cierre de la jornada y usted debe rendir hoy el informe de una diligencia practicada esta mañana. Ha hecho tres diligencias similares este mes, con resultados parecidos. Para ganar tiempo, un compañero le sugiere partir del informe del caso anterior, cambiar los datos de identificación y los valores medidos, y conservar el resto del análisis, «porque el procedimiento fue idéntico y así no se reescribe lo mismo tres veces».',
-  '¿Cuál es la conducta objetiva?',
+  'El procedimiento fue idéntico en tres casos del mes, faltan dos horas para el cierre y le sugieren partir del informe anterior cambiando solo los datos de identificación y los valores. ¿Cuál es la conducta objetiva?',
   ['Reutilizar el informe anterior cambiando datos y valores, ya que la metodología aplicada fue efectivamente la misma y el análisis general es válido para los tres casos practicados.',
    'Elaborar el informe sobre el caso concreto, y si el tiempo no alcanza para hacerlo con rigor, informar por escrito la limitación de tiempo y pedir el ajuste del plazo por el canal.',
    'Rendir hoy una versión resumida del informe, con los datos esenciales, y complementarla mañana con el análisis completo, de modo que el término se cumpla sin sacrificar el rigor.',
@@ -216,7 +216,7 @@ P = [
 
  (2,
   'Mientras practica una diligencia, la persona investigada se le acerca aparte y le dice que quiere «explicarle su versión» para que la tenga en cuenta en el informe. Añade que ya ha hablado con otros servidores de la entidad, que su caso es injusto y que lo único que pide es que usted «no se deje llevar por lo que dice el expediente». Usted está solo en ese momento y la diligencia aún no ha terminado. Su jefe inmediato está en una reunión y los demás integrantes del grupo salieron a otra diligencia.',
-  '¿Qué corresponde hacer?',
+  'Usted está solo, la diligencia no ha terminado, su jefe está en una reunión, el resto del grupo salió y el investigado le pide que no se deje llevar por lo que dice el expediente. ¿Qué corresponde hacer?',
   ['Escuchar su versión sin comprometerse a nada y no consignarla en el informe, ya que oírla no afecta la objetividad y negarse podría leerse como un trato descortés hacia el investigado.',
    'Escuchar su versión y consignarla en el informe como manifestación del investigado, para que el servidor competente conozca todos los elementos antes de adoptar cualquier decisión.',
    'No recibir la versión por esa vía, informarle que las manifestaciones se presentan ante el servidor competente por el canal procesal, y dejar constancia del acercamiento ocurrido.',
@@ -226,7 +226,7 @@ P = [
 
  (1,
   'En el grupo circula un comentario: que el servidor investigado en el caso que usted está apoyando «ya tuvo un problema parecido en otra entidad». Nadie precisa la fuente. El dato explicaría bien un hallazgo que usted encontró y le resulta tentador mencionarlo en el informe como antecedente que da contexto al resultado técnico. El expediente que usted conoce no contiene ninguna referencia a ese supuesto antecedente. El informe debe rendirse en dos días y el hallazgo es, hasta ahora, el elemento más llamativo que usted documentó.',
-  '¿Cómo debe actuar?',
+  'El expediente no contiene ninguna referencia a ese supuesto antecedente, nadie precisa la fuente, el informe se rinde en dos días y el hallazgo es el elemento más llamativo que usted documentó. ¿Cómo debe actuar?',
   ['Incluir el antecedente en el informe señalando que se trata de información no confirmada, de modo que el despacho pueda verificarlo y valorar si guarda relación con el hallazgo técnico.',
    'No incluirlo en el informe ni usarlo como base del análisis, y limitarse a lo que el material examinado y la técnica aplicada efectivamente acreditan en este caso concreto.',
    'Verificar el rumor consultando informalmente a servidores de la otra entidad y, si se confirma, incorporarlo al informe como elemento de contexto del hallazgo que usted documentó.',
@@ -236,7 +236,7 @@ P = [
 
  (3,
   'Usted debe documentar un hallazgo que, en su lectura, «es evidente». Al redactar, escribe: «se observó un deterioro notorio y claramente atribuible a un uso inadecuado del equipo». Al releer, nota que no consignó ni la medición, ni el método con que la obtuvo, ni el estado en que recibió el equipo. El informe debe salir hoy y el párrafo, tal como está, se entiende perfectamente. Nadie ha revisado todavía el borrador y usted es la única persona que estuvo presente durante la práctica de la prueba técnica.',
-  '¿Qué debe corregir?',
+  'El párrafo se entiende perfectamente pero no consigna la medición, el método ni el estado en que recibió el equipo, y usted fue la única persona presente durante la prueba. ¿Qué debe corregir antes de que salga?',
   ['Nada sustancial: basta añadir el método aplicado, porque la descripción del deterioro es comprensible y refleja fielmente lo que usted observó durante la práctica de la prueba.',
    'Suavizar la redacción cambiando «claramente atribuible» por «posiblemente atribuible», de modo que la afirmación quede prudente sin obligarlo a reescribir todo el apartado del hallazgo.',
    'Mantener la redacción y añadir al final una nota aclarando que la atribución del deterioro corresponde al servidor competente y no al técnico que practicó la prueba técnica.',
@@ -246,7 +246,7 @@ P = [
 
  (0,
   'Dos casos de la misma naturaleza llegan a su grupo en la misma semana. Uno es de bajo perfil; el otro involucra a un servidor de alto nivel y ha tenido menciones en prensa. Para el segundo, el jefe pide «especial cuidado». Usted advierte que, sin proponérselo, está aplicando al caso mediático un nivel de verificación mayor: repite mediciones, documenta más detalladamente y revisa dos veces el informe, mientras que al otro le aplicó el procedimiento estándar.',
-  '¿Qué revela esa diferencia y qué corresponde hacer?',
+  'Al caso mediático le repite mediciones y lo revisa dos veces, mientras al de bajo perfil le aplicó el procedimiento estándar, sin habérselo propuesto. ¿Qué revela esa diferencia y qué corresponde hacer?',
   ['Revela una inconsistencia de criterio: el estándar de rigor debe ser el mismo en ambos, por lo que corresponde elevar el del caso de bajo perfil al nivel que usted aplicó en el mediático.',
    'No revela un problema: la mayor exposición pública del segundo caso justifica objetivamente un control más estricto, porque un error allí tendría consecuencias institucionales mayores.',
    'Revela un exceso en el caso mediático: lo correcto es volver al procedimiento estándar en ambos, porque repetir mediciones no previstas puede introducir variaciones en los resultados.',
@@ -256,7 +256,7 @@ P = [
 
  (2,
   'Al final de una jornada larga, con dos diligencias ya practicadas, le piden apoyar una tercera que no estaba programada: una prueba técnica sencilla pero que exige precisión en la toma de medidas. Usted está cansado, sabe que el procedimiento lo domina y calcula que puede terminarlo en media hora. Nadie más del grupo está disponible y el elemento a examinar debe devolverse hoy a la dependencia que lo custodia. La dependencia que custodia el elemento cierra en cuarenta minutos y el jefe del grupo ya salió de la Dirección.',
-  '¿Cuál es la actuación objetiva?',
+  'La dependencia que custodia el elemento cierra en cuarenta minutos, el jefe del grupo ya salió, nadie más está disponible y usted está cansado al final de una jornada de dos diligencias. ¿Cuál es la actuación objetiva?',
   ['Practicar la prueba confiando en que domina el procedimiento, ya que la experiencia compensa el cansancio y la devolución del elemento no admite aplazamiento alguno.',
    'Negarse a practicarla y dejar constancia del cansancio, de modo que la responsabilidad por el aplazamiento recaiga en quien programó una diligencia fuera del horario previsto.',
    'Informar por el canal la situación y el riesgo que el cansancio supone para la precisión, y actuar conforme a lo que se disponga, dejando constancia de la condición en que se practicó.',
@@ -266,9 +266,9 @@ P = [
 
  (1,
   'Debe reportar al jefe el avance de los apoyos asignados. En uno de ellos usted cometió un error: envió un elemento a la dependencia equivocada y la devolución tomó dos días, lo que retrasó la diligencia. El retraso no afectó ningún término. En el mismo reporte debe informar el desempeño de un compañero en una diligencia conjunta en la que, a su juicio, el compañero fue descuidado con el registro de los elementos. El reporte es escrito, lo lee el jefe de grupo y queda en el expediente interno de seguimiento de los apoyos del mes.',
-  '¿Cómo debe elaborar el reporte?',
+  'El reporte es escrito, lo lee el jefe de grupo y queda en el expediente interno de seguimiento, e incluye su propio error y el descuido que usted atribuye a un compañero. ¿Cómo debe elaborarlo?',
   ['Informar el retraso sin precisar su causa, ya que ningún término se vio afectado, y describir con detalle el descuido del compañero, que sí puede comprometer la trazabilidad de los elementos.',
-   'Informar su propio error con sus causas y consecuencias reales, y describir la conducta del compañero en hechos concretos y verificables, sin calificaciones sobre su desempeño general.',
+   'Informar siempre su propio error con sus causas y consecuencias reales, y describir la conducta del compañero en hechos concretos y verificables, sin calificaciones sobre su desempeño general.',
    'Informar solo lo relativo al avance de los apoyos, sin mencionar ni su error ni la conducta del compañero, y plantear ambos temas verbalmente en la próxima reunión del grupo.',
    'Informar su propio error con detalle y omitir lo del compañero, para no exponerlo en un reporte escrito y darle primero la oportunidad de corregir su manejo de los registros.'],
   'La objetividad en los reportes internos corta en dos direcciones: no minimizar el error propio ni exagerar o calificar el ajeno. Lo propio se informa con causas y consecuencias reales; lo del compañero, en hechos concretos y verificables, sin juicios sobre su desempeño.',
@@ -276,7 +276,7 @@ P = [
 
  (3,
   'Recibe una instrucción escrita ambigua: «practicar la prueba técnica sobre el material recibido y determinar su estado». El material recibido incluye tres elementos de naturaleza distinta y la instrucción no precisa si debe examinarlos todos, ni qué se entiende por «estado» en cada caso. Examinar los tres toma el triple de tiempo. La instrucción proviene del despacho solicitante y el término es corto. Usted ya invirtió media jornada en organizar el material recibido y el despacho solicitante no responde llamadas desde ayer.',
-  '¿Qué corresponde hacer?',
+  'La instrucción no precisa si debe examinar los tres elementos ni qué se entiende por «estado», el término es corto y el despacho solicitante no responde llamadas desde ayer. ¿Qué corresponde hacer?',
   ['Examinar el elemento que a su juicio resulte más relevante para la investigación y consignar en el informe la razón por la que limitó el alcance de la prueba técnica practicada.',
    'Examinar los tres elementos aplicando el criterio de estado más amplio posible, para cubrir cualquier interpretación de la instrucción y evitar una devolución del informe por insuficiencia.',
    'Rendir el informe advirtiendo que la instrucción era ambigua y que, por ello, no fue posible practicar la prueba, y solicitar que se precise el alcance para una nueva asignación.',
@@ -286,8 +286,8 @@ P = [
 
  (0,
   'Lleva tres semanas apoyando un caso complejo. Hoy advierte que su informe, ya avanzado, se apoya en una afirmación que usted tomó como cierta al comienzo: que el equipo examinado era el mismo que aparece en el inventario de la dependencia. Al revisar, ve que nadie verificó la coincidencia de los seriales y que el registro de recepción no los consigna. El informe debe entregarse en dos días y rehacer la verificación implicaría solicitar otra vez el elemento.',
-  '¿Cuál es la actuación objetiva?',
-  ['Dejar constancia de que la identidad del elemento no está verificada, informarla por el canal al competente y precisar en el informe qué conclusiones quedan condicionadas por ese vacío.',
+  'Nadie verificó la coincidencia de los seriales, el registro de recepción no los consigna, el informe se entrega en dos días y rehacer la verificación implicaría solicitar otra vez el elemento. ¿Cuál es la actuación objetiva?',
+  ['Dejar siempre constancia de que la identidad del elemento no está verificada, informarla por el canal al competente y precisar en el informe qué conclusiones quedan condicionadas por ese vacío.',
    'Mantener la afirmación inicial, ya que la cadena de entrega fue continua y no existe ningún indicio de que el elemento examinado sea distinto al que figura en el inventario.',
    'Suprimir del informe toda referencia al inventario y presentar el análisis sobre «el elemento examinado», sin vincularlo a ningún registro, para que el vacío no afecte el resultado.',
    'Entregar el informe en el plazo y, en paralelo, solicitar el elemento para verificar los seriales, de modo que la verificación se incorpore después como anexo complementario.'],
@@ -296,7 +296,7 @@ P = [
 
  (2,
   'Dos personas solicitan en el mismo día información sobre el estado del apoyo técnico en sus respectivos casos. La primera es cordial, explica bien su situación y usted siente simpatía por ella. La segunda llega alterada, eleva la voz y cuestiona el trabajo de la Dirección. Ambas tienen la misma calidad procesal y piden exactamente lo mismo. Usted dispone de poco tiempo y nadie más está atendiendo en ese momento. Las dos esperan en el mismo punto de atención y pueden oír lo que usted responde a la otra persona.',
-  '¿Cuál es la actuación correcta?',
+  'Las dos tienen la misma calidad procesal y piden exactamente lo mismo, esperan en el mismo punto de atención y pueden oír lo que usted responde a la otra. ¿Cuál es la actuación correcta?',
   ['Atender primero y con más detalle a la primera, porque su actitud permite una comunicación más eficaz, y remitir a la segunda al canal escrito para que su solicitud quede formalizada.',
    'Atender primero a la segunda para contener su alteración y evitar que el malestar escale, y luego a la primera, que por su actitud comprensiva puede esperar sin mayor dificultad.',
    'Dar a las dos el mismo trato y la misma información, conforme a su calidad procesal y al canal previsto, sin que la actitud de cada una altere el contenido ni el alcance de la respuesta.',
@@ -306,9 +306,9 @@ P = [
 
  (1,
   'Usted registra la inconformidad que una persona expresa sobre la práctica de una prueba técnica: afirma que la diligencia duró menos de lo que debía y que no se le permitió estar presente. Usted estuvo en la diligencia y sabe que la persona no tenía derecho a estar presente y que el tiempo fue el que el procedimiento exige. Debe dejar el registro de la inconformidad para su trámite. La persona insiste en que quede constancia exacta de lo que dijo y pide copia del registro que usted elabore.',
-  '¿Cómo debe hacer el registro?',
+  'Usted estuvo en la diligencia y sabe que la persona no tenía derecho a estar presente, pero ella insiste en que quede constancia exacta de lo que dijo y pide copia del registro. ¿Cómo debe hacer el registro?',
   ['Registrar la inconformidad corrigiendo los puntos inexactos, de modo que quien la tramite reciba una versión ajustada a lo que efectivamente ocurrió durante la práctica de la prueba.',
-   'Registrar textualmente lo que la persona manifiesta, sin corregirlo ni calificarlo, y dejar por separado la constancia de lo ocurrido en la diligencia según el acta correspondiente.',
+   'Registrar textualmente lo que la persona manifiesta, sin corregirlo ni calificarlo nunca, y dejar por separado la constancia de lo ocurrido en la diligencia según el acta correspondiente.',
    'Registrar solo la parte de la inconformidad que resulta verificable y omitir las afirmaciones que usted sabe equivocadas, para no trasladar información errónea a quien deba tramitarla.',
    'Explicar primero a la persona por qué sus afirmaciones son equivocadas y registrar la inconformidad únicamente si, después de esa explicación, decide mantenerla en los mismos términos.'],
   'El registro objetivo de una inconformidad consigna lo que la persona manifiesta, tal como lo manifiesta, y deja aparte la constancia de los hechos según el acta. Corregir o filtrar su versión convierte el registro en una valoración que no le corresponde.',
@@ -316,7 +316,7 @@ P = [
 
  (3,
   'Compara dos informes suyos sobre casos equivalentes: uno de hace seis meses y otro reciente. En el primero consignó una limitación de la técnica aplicada; en el segundo, con el mismo procedimiento y un material en condiciones parecidas, no la consignó. No recuerda por qué. El informe reciente ya fue remitido, está en el expediente y nadie ha observado nada. Usted conserva los dos informes en su carpeta de trabajo y puede comparar, línea por línea, el apartado de metodología de cada uno.',
-  '¿Qué corresponde hacer?',
+  'El informe reciente ya fue remitido, está en el expediente, nadie ha observado nada y usted conserva los dos informes y puede comparar el apartado de metodología línea por línea. ¿Qué corresponde hacer?',
   ['Nada: el informe reciente ya fue remitido, no ha sido observado y una corrección posterior sobre un documento aceptado podría restar credibilidad a su trabajo técnico ante el despacho.',
    'Aplicar de aquí en adelante el criterio del informe más reciente, que es el más ágil, y mantener la uniformidad hacia el futuro sin revisar lo que ya fue remitido al expediente.',
    'Anotar la diferencia en su propia bitácora de trabajo, para no repetirla, y revisar únicamente si en el futuro algún despacho formula una observación sobre el informe reciente.',

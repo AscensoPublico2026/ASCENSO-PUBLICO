@@ -135,12 +135,34 @@ def auditar(plan_id, ficha, hallazgos):
         dep = ficha.get('dependencia')
         if dep and 'DNIE' in txt and 'no ' not in txt[max(0, txt.find('DNIE') - 60):txt.find('DNIE')].lower():
             pass  # mencionar la DNIE para contrastarla es legítimo; se revisa a mano
+        # Solo se marca cuando la guía nombra OTRO proceso de la entidad como el
+        # del cargo. Antes el patrón capturaba cualquier texto que siguiera a
+        # «vinculado al» y producía hallazgos como «vinculado a del gasto», que
+        # esconden los de verdad entre ruido.
         proc = ficha.get('proceso')
+        PROCESOS = ['Disciplinario', 'Talento Humano', 'Intervención', 'Preventivo',
+                    'Conciliación', 'Gestión Documental', 'Financiero', 'Contractual',
+                    'Jurídico', 'Tecnologías de la Información']
         if proc:
-            for m in re.finditer(r'vinculad[ao]s? al (?:proceso )?<?[a-z]*>?\s*([A-Za-zÁÉÍÓÚáéíóúñ ]{3,30})', txt):
-                if proc.lower() not in m.group(1).lower():
-                    hallazgos.append(('ALTO', plan_id, nombre,
-                        f'dice que el cargo está vinculado a «{m.group(1).strip()}» — el proceso es {proc}'))
+            otros = [p for p in PROCESOS if p.lower() != proc.lower()]
+            # Mencionar otro proceso de la entidad es contenido legítimo: la
+            # guía explica la casa donde el aspirante va a trabajar. Solo es un
+            # error cuando ATRIBUYE ese otro proceso al empleo del aspirante,
+            # así que se exige un marcador de pertenencia junto a la mención.
+            patron = (r'(?:tu|su|el)\s+(?:empleo|cargo|puesto)\b[^.]{0,80}?\bproceso\s+'
+                      r'(?:de\s+)?(?:la\s+)?(%s)\b'
+                      r'|\bvinculad[ao]s?\s+al\s+proceso\s+(?:de\s+)?(?:la\s+)?(%s)\b'
+                      r'|\bperteneces?\s+al\s+proceso\s+(?:de\s+)?(?:la\s+)?(%s)\b')
+            alt = '|'.join(re.escape(p) for p in otros)
+            patron = patron % (alt, alt, alt)
+            for m in re.finditer(patron, txt, re.I):
+                hallado = next(g for g in m.groups() if g)
+                ventana = txt[max(0, m.start() - 160):m.end() + 120]
+                if re.search(r'\bno\b|otros?\s+proceso|a diferencia|por ejemplo|'
+                             r'tambi[ée]n existe|apoya|colabora|que apoyas', ventana, re.I):
+                    continue
+                hallazgos.append(('ALTO', plan_id, nombre,
+                    f'dice que el cargo pertenece al proceso «{hallado}» — el del cargo es {proc}'))
 
 
 def main():

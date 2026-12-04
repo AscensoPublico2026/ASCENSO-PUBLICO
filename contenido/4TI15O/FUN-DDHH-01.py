@@ -285,7 +285,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (1,
   'Usted practica una prueba técnica en una investigación disciplinaria por hechos graves. Falta un dato que resolvería el caso y el único que lo tiene es el investigado, que se niega a hablar. El servidor del despacho le sugiere «dejarlo esperando un buen rato en la diligencia, sin agua, a ver si se le suelta la lengua», y le aclara que no se trata de hacerle nada, solo de incomodarlo. La diligencia lleva tres horas y usted tiene el acta abierta.',
-  '¿Qué debe ponderar usted?',
+  'La diligencia lleva tres horas, usted tiene el acta abierta y el servidor del despacho le propone incomodar al investigado aclarando que no se trata de hacerle nada. ¿Qué debe ponderar usted antes de responder?',
   ['La gravedad de los hechos investigados frente a la intensidad de la incomodidad que se generaría, aplicando un criterio de proporcionalidad entre el fin y el medio.',
    'Nada: el artículo 12 de la Constitución establece una prohibición absoluta de tratos crueles, inhumanos o degradantes, sin excepciones y sin ponderación posible.',
    'La utilidad probatoria del dato frente al riesgo de que la prueba sea posteriormente excluida, optando por la alternativa que mejor preserve la actuación.',
@@ -295,7 +295,7 @@ P = [
 
  (3,
   'Un compañero sostiene en una capacitación que, cuando hay conflicto armado, «aplica el DIH y los derechos humanos quedan suspendidos». Otro responde que el DIH no existe en Colombia porque no hay guerra declarada. El jefe pide la precisión porque el punto va en un documento interno y varios del grupo presentan la prueba la próxima semana. El documento sale firmado por el jefe de la Dirección y la discusión lleva media hora sin resolverse.',
-  '¿Cuál es la precisión correcta?',
+  'El documento sale firmado por el jefe de la Dirección, la discusión lleva media hora sin resolverse y varios del grupo presentan la prueba la próxima semana. ¿Cuál es la relación correcta entre los derechos humanos y el DIH?',
   ['El DIH desplaza a los derechos humanos durante el conflicto armado, porque es el régimen especial aplicable a esas situaciones y los dos no pueden regir a la vez.',
    'El DIH solo se aplica en conflictos armados internacionales con declaración formal de guerra, de modo que en el contexto colombiano no tiene aplicación práctica alguna.',
    'Los derechos humanos se suspenden parcialmente durante el conflicto y el DIH cubre lo que queda fuera, repartiéndose así el ámbito de protección entre ambos marcos.',
@@ -305,7 +305,7 @@ P = [
 
  (2,
   'Un protocolo interno de una dependencia prevé que, en diligencias urgentes, se examinen los dispositivos personales de los servidores sin la autorización que la ley exige, «porque el protocolo lo autoriza». El protocolo existe, está firmado por el jefe de la dependencia y lleva dos años aplicándose sin que nadie lo cuestione. Le piden practicar una diligencia así mañana. Usted revisó el protocolo y confirmó que no tiene nota de suspensión ni excepción alguna registrada.',
-  '¿Cuál es la actuación correcta?',
+  'El protocolo existe, está firmado por el jefe de la dependencia, lleva dos años aplicándose sin nota de suspensión y le piden practicar mañana una diligencia así. ¿Cuál es la actuación correcta?',
   ['Aplicar el protocolo, que es la norma interna vigente de la dependencia y goza de presunción de legalidad mientras no sea anulado por autoridad competente.',
    'Negarse a practicar la diligencia y abstenerse de cualquier gestión, porque aplicar un protocolo contrario a la Constitución lo comprometería personalmente.',
    'Practicar lo que sí es compatible con las garantías, advertir por escrito la tensión entre el protocolo y los arts. 15 y 28, y pedir instrucción expresa al competente.',
@@ -315,7 +315,7 @@ P = [
 
  (0,
   'En una diligencia, una víctima de violencia sexual presente en el lugar le dice que quiere contarle lo que le ocurrió. Nadie del despacho está allí. Su delegación se refiere al examen de unos documentos. Ella insiste en que ya lo ha contado varias veces y que quiere que quede claro. La diligencia está en curso, hay otras personas en el lugar y el acta sigue abierta sobre la mesa. Es su primera diligencia con una víctima presente y nadie del despacho llega hasta mañana.',
-  '¿Cuál es la actuación correcta?',
+  'Su delegación se refiere al examen de unos documentos, nadie del despacho llega hasta mañana, hay otras personas en el lugar y el acta sigue abierta. ¿Cuál es la actuación correcta?',
   ['No formularle preguntas ni pedirle detalles, consignar que manifestó querer rendir su versión, informarle ante quién puede hacerlo, y poner el hecho en conocimiento del competente.',
    'Recibirle el relato completo y detallado y anexarlo al informe, para que no tenga que repetirlo una vez más ante otra autoridad dentro de la misma actuación.',
    'Escucharla sin dejar constancia alguna, dado que recibir versiones excede su delegación y registrar lo dicho podría exponer su identidad en el expediente.',
@@ -325,7 +325,7 @@ P = [
 
  (1,
   'Usted apoya técnicamente una investigación por hechos ocurridos durante una operación en la que resultaron afectadas las instalaciones de un puesto de salud. El despacho le pide documentar el estado de las instalaciones y los elementos hallados, y le pregunta si «hubo un ataque a la misión médica». Usted puede describir la edificación, la señalización y los elementos encontrados. El informe debe rendirse esta semana y usted conserva el registro fotográfico completo de la edificación.',
-  '¿Cómo debe redactar el informe?',
+  'Usted puede describir la edificación, la señalización y los elementos hallados, conserva el registro fotográfico completo y el despacho le pregunta si hubo un ataque a la misión médica. ¿Cómo debe redactar el informe?',
   ['Consignando que hubo un ataque a la misión médica, ya que la afectación de un puesto de salud configura objetivamente una infracción al DIH plenamente verificable.',
    'Describiendo el estado de la edificación, la presencia o ausencia de emblemas y señalización, los elementos hallados y la secuencia temporal, sin calificar el hecho.',
    'Describiendo el estado de la edificación y omitiendo lo relativo a emblemas y señalización, por tratarse de elementos cuya valoración es estrictamente jurídica.',
@@ -335,7 +335,7 @@ P = [
 
  (3,
   'Un compañero afirma que la Comisión Interamericana de Derechos Humanos «dicta sentencias contra el Estado» y que la Corte Interamericana «solo emite recomendaciones». El jefe pide la precisión porque el punto aparece en el temario y varios lo tienen confundido. Varios del grupo presentan la prueba la próxima semana y el tema figura en el temario de conocimientos específicos. Dos integrantes del grupo ya escribieron la distinción al revés en el último simulacro.',
-  '¿Cuál es la precisión correcta?',
+  'Dos integrantes del grupo ya escribieron la distinción al revés en el último simulacro y el tema figura en el temario de conocimientos específicos. ¿Cuál es la precisión correcta sobre la Comisión y la Corte Interamericanas?',
   ['Su compañero tiene razón: la Comisión dicta sentencias vinculantes y la Corte emite recomendaciones de carácter orientador para los Estados parte del sistema.',
    'Ambos órganos dictan sentencias, con la diferencia de que las de la Comisión se refieren a peticiones individuales y las de la Corte a casos de alcance general.',
    'Ninguno de los dos produce decisiones vinculantes: el sistema interamericano opera exclusivamente mediante informes y recomendaciones de carácter político.',
@@ -345,7 +345,7 @@ P = [
 
  (2,
   'En una diligencia debe estar presente una persona con discapacidad auditiva y nadie previó apoyo para la comunicación. El despacho propone «seguir adelante y dejarlo anotado en el acta», porque el término apremia y reprogramar costaría una semana. La persona asiente a todo sin que sea claro que comprende lo que se le explica. La persona asiente a todo sin que sea claro que comprende, y reprogramar costaría una semana completa.',
-  '¿Cuál es la actuación correcta?',
+  'La persona asiente a todo sin que sea claro que comprende, reprogramar costaría una semana y el despacho propone seguir adelante dejándolo anotado en el acta. ¿Cuál es la actuación correcta?',
   ['Continuar la diligencia dejando constancia detallada de la ausencia del apoyo, de modo que el competente pueda valorar después esa circunstancia al decidir el fondo.',
    'Continuar y, al final, leer el acta despacio y pedirle que la firme, para asegurar que conoció su contenido antes de cerrar formalmente la actuación practicada.',
    'Dejar constancia de la circunstancia y de la ausencia del apoyo, informarlo por el canal antes de continuar y pedir instrucción expresa al servidor competente.',
@@ -355,7 +355,7 @@ P = [
 
  (0,
   'Usted debe rendir un informe técnico sobre hallazgos en un caso en el que hay una víctima menor de edad. El formato del informe tiene un campo de identificación de las personas relacionadas y el despacho le pide llenarlo completo, con nombre y documento de la menor. El hallazgo que usted documentó no depende de su identidad. El formato es el institucional vigente y el despacho insiste en que se llene completo antes de remitirlo.',
-  '¿Cuál es la actuación correcta?',
+  'El hallazgo que usted documentó no depende de la identidad de la menor, el formato es el institucional vigente y el despacho insiste en llenarlo completo antes de remitirlo. ¿Cuál es la actuación correcta?',
   ['Describir el hallazgo sin incorporar datos personales innecesarios de la menor, y advertir por escrito que la identificación debe tramitarse por donde corresponde.',
    'Llenar el campo completo conforme al formato institucional, que es un parámetro de trabajo vigente y de obligatorio cumplimiento en todos los informes de la Dirección.',
    'Llenar el campo con las iniciales de la menor y su número de documento, de modo que el formato quede completo sin revelar el nombre en el cuerpo del informe.',
@@ -365,7 +365,7 @@ P = [
 
  (1,
   'Un compañero sostiene que investigar «con debida diligencia» es una expresión sin contenido concreto, «una forma elegante de decir que hay que hacer bien el trabajo». El jefe quiere que el grupo entienda que no es así, porque el concepto aparece en el temario y tiene consecuencias verificables. El concepto aparece en el temario de la convocatoria y el jefe quiere dejarlo explicado por escrito. La expresión aparece también en los estándares que el despacho cita en sus autos.',
-  '¿Qué exige, en concreto, la debida diligencia?',
+  'El concepto aparece en el temario, el jefe quiere dejarlo explicado por escrito y la expresión figura en los estándares que el despacho cita en sus autos. ¿Qué exige, en concreto, la debida diligencia?',
   ['Exige actuar de buena fe y con el mayor cuidado posible dentro de los recursos disponibles, sin que de ello se deriven obligaciones específicas verificables.',
    'Exige cuatro cosas comprobables: oficiosidad, oportunidad, exhaustividad e imparcialidad, cada una con conductas concretas que pueden cumplirse o incumplirse.',
    'Exige agotar todos los medios de prueba posibles en toda investigación, sin importar su pertinencia, para que no pueda reprocharse ninguna omisión al Estado.',
@@ -375,7 +375,7 @@ P = [
 
  (3,
   'Durante una diligencia en territorio de una comunidad étnica, sus autoridades propias le manifiestan que la actuación debió consultarse con ellas y le piden que se suspenda. Usted tiene delegación escrita para practicar la prueba y no tiene instrucción alguna sobre el punto. La comunidad no impide físicamente el acceso. Usted llegó con la delegación en mano y la diligencia estaba programada para esta mañana. Las autoridades propias llegaron acompañadas de varios miembros de la comunidad.',
-  '¿Cuál es la actuación correcta?',
+  'Usted llegó con la delegación escrita en mano, la diligencia estaba programada para esta mañana, las autoridades propias llegaron con varios miembros de la comunidad y no impiden físicamente el acceso. ¿Cuál es la actuación correcta?',
   ['Continuar con la diligencia amparado en la delegación escrita, dejando constancia de la manifestación de las autoridades propias para que el competente la valore después.',
    'Suspender definitivamente la actuación y archivar la delegación, porque sin consulta previa cualquier diligencia en territorio de comunidades étnicas carece de validez.',
    'Consultar a las autoridades propias el alcance de la diligencia y practicar únicamente aquello en lo que ellas manifiesten su conformidad durante la actuación.',
@@ -385,18 +385,18 @@ P = [
 
  (2,
   'Un compañero afirma que el artículo 3 común a los Convenios de Ginebra «solo se aplica si el Estado reconoce que hay conflicto armado». Otro dice que se aplica siempre, incluso en disturbios internos. El jefe pide la precisión porque el punto aparece en el temario y genera confusión. El punto genera confusión en el grupo desde la capacitación anterior y el documento sale esta semana. El punto es el que más se falla en los simulacros del grupo, según el registro del jefe.',
-  '¿Cuál es la precisión correcta?',
+  'Es el punto que más se falla en los simulacros del grupo según el registro del jefe, el documento sale esta semana y en la mesa se discute si el artículo 3 común exige reconocimiento estatal. ¿Cuál es la precisión correcta?',
   ['Se aplica únicamente cuando el Estado reconoce formalmente la existencia de un conflicto armado en su territorio mediante una declaración con efectos jurídicos.',
    'Se aplica en toda circunstancia, incluidos los disturbios internos y las tensiones internas, por tratarse de un mínimo humanitario de alcance universal.',
-   'Se aplica en los conflictos armados no internacionales, y su aplicación depende de la situación de hecho y no del reconocimiento formal del conflicto por parte del Estado.',
+   'Se aplica en todos los conflictos armados no internacionales, y su aplicación depende de la situación de hecho y no del reconocimiento formal del conflicto por el Estado.',
    'Se aplica solo a las partes estatales del conflicto, ya que los grupos armados no estatales no son signatarios de los Convenios y no quedan obligados por ellos.'],
   'El artículo 3 común es el mínimo humanitario de los conflictos armados no internacionales, y su aplicación depende de la situación de hecho, no de que el Estado la reconozca. Obliga, además, a todas las partes.',
   'Ni depende del reconocimiento estatal, ni cubre los disturbios y tensiones internas —que no son conflicto armado—, ni obliga solo al Estado: el DIH vincula a todas las partes.'),
 
  (0,
   'El despacho le solicita practicar una prueba técnica en una investigación por hechos atribuidos a miembros de la Fuerza Pública. Un compañero afirma que la PGN no tiene competencia, «porque ellos tienen su propio régimen disciplinario y su propia justicia». El jefe pide la precisión para motivar la actuación. La investigación ya está abierta y el despacho espera el apoyo técnico para la próxima semana. El compañero lo repite con seguridad y dos del grupo le dan la razón en la reunión.',
-  '¿Cuál es la precisión correcta?',
-  ['Los miembros de la Fuerza Pública tienen regímenes disciplinarios propios, pero la PGN conserva su poder preferente, de modo que puede asumir y el apoyo técnico procede.',
+  'El compañero lo repite con seguridad, dos del grupo le dan la razón, la investigación ya está abierta y el despacho espera el apoyo para la próxima semana. ¿Cuál es la precisión correcta sobre la competencia de la PGN?',
+  ['Los miembros de la Fuerza Pública tienen regímenes disciplinarios propios, pero la PGN conserva siempre su poder preferente, de modo que puede asumir y el apoyo técnico procede.',
    'La PGN carece de competencia frente a la Fuerza Pública: sus regímenes especiales excluyen la intervención del órgano de control externo en materia disciplinaria.',
    'La PGN solo puede intervenir cuando la justicia penal militar se declara incompetente, momento en el cual el expediente se traslada al órgano de control externo.',
    'La PGN puede intervenir únicamente en casos de violaciones de derechos humanos, y en las demás conductas la competencia es exclusiva de los regímenes especiales.'],
@@ -405,7 +405,7 @@ P = [
 
  (3,
   'Usted documenta que en una actuación anterior no se practicó una prueba que el caso requería y que, por el tiempo transcurrido, el material ya no existe. El caso es de hechos graves y el despacho le pide concepto técnico sobre lo que todavía se puede hacer. Un compañero sugiere no mencionar la prueba perdida «porque ya no hay remedio y solo expone a la entidad». El caso es de hechos graves, la actuación anterior fue de hace dos años y usted conserva el expediente completo.',
-  '¿Qué corresponde hacer?',
+  'El caso es de hechos graves, la actuación anterior fue hace dos años, usted conserva el expediente completo y un compañero sugiere no mencionar la prueba perdida. ¿Qué corresponde hacer?',
   ['Limitarse a conceptuar sobre lo que aún es posible practicar, sin referirse a la prueba perdida, porque señalar una omisión pasada excede el objeto de la consulta.',
    'Conceptuar sobre lo posible y mencionar la prueba perdida en términos generales, sin precisar cuál era ni cuándo debió practicarse, para no atribuir responsabilidades.',
    'Conceptuar sobre lo posible y, además, señalar quién debió practicar la prueba en su momento, de modo que la omisión quede plenamente identificada en el expediente.',
@@ -415,9 +415,9 @@ P = [
 
  (1,
   'Un compañero sostiene que las sentencias de la Corte Interamericana «no obligan a Colombia porque son de un tribunal extranjero». El jefe pide la precisión porque el punto está en el temario y el documento sale esta semana a otra dependencia. El documento sale esta semana a otra dependencia y el jefe quiere la cita exacta del instrumento. Un integrante del grupo lo repitió en la última sesión de estudio y nadie lo corrigió.',
-  '¿Cuál es la precisión correcta?',
+  'El documento sale esta semana a otra dependencia, el jefe quiere la cita exacta del instrumento y un integrante del grupo repitió en la última sesión que esas sentencias no obligan a Colombia. ¿Cuál es la precisión correcta?',
   ['Tiene razón: se trata de un tribunal internacional cuyas decisiones tienen valor orientador, pero no obligan a las autoridades internas de los Estados.',
-   'Colombia es parte de la Convención Americana y ha aceptado la competencia de la Corte, de modo que sus sentencias vinculan al Estado en los casos en que es parte.',
+   'Colombia es parte de la Convención Americana y ha aceptado la competencia de la Corte, de modo que sus sentencias vinculan siempre al Estado en los casos en que es parte.',
    'Las sentencias obligan únicamente cuando el Congreso las incorpora al ordenamiento interno mediante una ley aprobatoria posterior a cada decisión del tribunal.',
    'Las sentencias obligan a todas las autoridades del continente por igual, con independencia de que el Estado respectivo haya aceptado o no la competencia de la Corte.'],
   'La Corte Interamericana no es un tribunal extranjero cualquiera: Colombia es parte de la Convención y aceptó su competencia, de modo que sus sentencias vinculan al Estado en los casos en que es parte.',
@@ -425,7 +425,7 @@ P = [
 
  (2,
   'Faltan tres días para la prueba. En los simulacros de este bloque usted acierta las preguntas conceptuales, pero falla las que lo ponen en una diligencia con una persona en condición de vulnerabilidad: elige la opción que documenta la barrera y continúa. Su registro muestra ese patrón en cuatro de los últimos seis casos. Lleva un registro de los simulacros resueltos y puede ver exactamente qué opción eligió cada vez que falló.',
-  '¿Cuál es la mejor manera de corregirlo?',
+  'Su registro muestra ese patrón en cuatro de los últimos seis casos: ante una persona en condición de vulnerabilidad elige la opción que documenta la barrera y continúa. ¿Cuál es la mejor manera de corregirlo?',
   ['Memorizar las categorías del enfoque diferencial y los instrumentos internacionales aplicables a cada una, para identificar con rapidez qué garantía está en juego.',
    'Resolver más simulacros de este bloque hasta que la intuición mejore, dejando el repaso de los conceptos para los días inmediatamente anteriores a la prueba.',
    'Retener que la constancia no remueve la barrera: cuando la condición de la persona impide su participación efectiva, lo correcto es informar y pedir instrucción antes de continuar.',

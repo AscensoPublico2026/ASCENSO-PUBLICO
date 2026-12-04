@@ -49,7 +49,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (2,
   'El Director Nacional expide una directriz interna que fija un formato único para los informes técnicos de la Dirección. Usted considera que el formato anterior permitía explicar mejor la metodología y que el nuevo deja poco espacio para los anexos. Un compañero le dice que siga usando el formato viejo «porque nadie se va a dar cuenta» y otro, que use el nuevo sin decir nada aunque el informe pierda claridad. El próximo informe debe entregarse en tres días.',
-  '¿Cuál conducta refleja la Responsabilidad con la Organización en Nivel B?',
+  'El próximo informe se entrega en tres días y sus compañeros le proponen seguir con el formato viejo porque nadie se dará cuenta, o usar el nuevo sin decir nada aunque el informe pierda claridad. ¿Cuál conducta refleja la Responsabilidad con la Organización en Nivel B?',
   ['Seguir usando el formato anterior, porque permite explicar mejor la metodología y el resultado técnico es lo que realmente importa para la dependencia que recibe el informe.',
    'Usar el nuevo formato sin comentar nada, aunque el informe pierda claridad, porque las directrices internas no admiten observaciones de quienes deben aplicarlas en su trabajo diario.',
    'Adoptar el nuevo formato y, por el canal institucional, plantear la dificultad con una propuesta concreta de ajuste, dejando constancia de la observación presentada al superior.',
@@ -59,8 +59,8 @@ P = [
 
  (0,
   'Usted tiene asignadas tres diligencias para la misma semana. El martes recibe el aviso de que un expediente al que apoya tiene un término que vence el jueves y que la prueba técnica pendiente es indispensable para que la dependencia pueda decidir. Las otras dos diligencias no tienen fecha fija. Un compañero le sugiere atenderlas en el orden en que llegaron, para no exponerse a reclamos de las otras dependencias solicitantes.',
-  '¿Cómo debe organizar el trabajo?',
-  ['Priorizar la prueba del expediente con término que vence el jueves, informar a las otras dependencias la reprogramación con su motivo y dejar constancia de la decisión adoptada.',
+  'El término del jueves hace indispensable una de las pruebas, las otras dos diligencias no tienen fecha fija y su compañero sugiere atenderlas por orden de llegada. ¿Cómo debe organizar el trabajo de la semana?',
+  ['Priorizar siempre la prueba del expediente con término que vence el jueves, informar a las otras dependencias la reprogramación con su motivo y dejar constancia de la decisión adoptada.',
    'Atender las tres diligencias en el orden en que fueron solicitadas, porque es un criterio objetivo que evita cualquier reclamo por preferir a una dependencia sobre las demás.',
    'Avanzar parcialmente en las tres diligencias durante la semana, de modo que ninguna quede sin empezar y todas las dependencias vean que su solicitud está en trámite.',
    'Consultar al jefe cuál atender primero sin proponer ninguna alternativa, porque la priorización entre dependencias es una decisión que excede el alcance del nivel técnico.'],
@@ -69,7 +69,7 @@ P = [
 
  (3,
   'Al terminar una diligencia, usted advierte que el vehículo oficial en el que se desplazó tiene un daño que no estaba al salir y que un equipo de medición quedó con la batería agotada y sin reportar. Un compañero sugiere no decir nada porque «eso le pasa a todo el mundo» y otro, anotar el daño en el informe técnico del caso para que quede en alguna parte. El vehículo debe usarse mañana en otra actuación y el equipo de medición está programado para una diligencia en dos días.',
-  '¿Qué conducta refleja el cuidado de los recursos de la entidad en Nivel B?',
+  'El vehículo debe usarse mañana en otra actuación y el equipo de medición está programado para dentro de dos días, y le sugieren no decir nada o anotarlo en el informe del caso. ¿Qué conducta refleja el cuidado de los recursos de la entidad en Nivel B?',
   ['No reportar el daño, porque se trata de un desgaste normal del uso de los bienes y reportarlo generaría un trámite administrativo que no aporta nada al resultado de la diligencia.',
    'Anotar el daño dentro del informe técnico del caso, de modo que quede registrado en el expediente y cualquier persona que lo consulte pueda conocer lo ocurrido con el vehículo.',
    'Esperar a que el área administrativa detecte el daño en la revisión periódica de los bienes, para no generar un reporte que podría interpretarse como una acusación a un compañero.',
@@ -79,7 +79,7 @@ P = [
 
  (1,
   'Un conocido suyo se entera de que usted trabaja en la Dirección Nacional de Investigaciones Especiales y le pregunta, en una reunión familiar, si es cierto que están investigando a cierta entidad de la que ha leído en la prensa. Insiste en que «solo quiere saber si es verdad» y que no le pide detalles. Usted efectivamente participó en una diligencia relacionada con esos hechos. Varias personas en la mesa escuchan la conversación y uno de ellos comenta que «si no es secreto, no pasa nada por confirmarlo».',
-  '¿Cuál es la conducta correcta?',
+  'Usted participó en una diligencia relacionada con esos hechos, varias personas en la mesa escuchan y uno comenta que si no es secreto no pasa nada por confirmarlo. ¿Cuál es la conducta correcta?',
   ['Confirmar únicamente la existencia de la actuación, sin dar detalles, porque el hecho ya es de conocimiento público por la prensa y negarlo afectaría la credibilidad de la entidad.',
    'No confirmar ni negar, explicar con cortesía que las actuaciones están sujetas a reserva y que cualquier información oficial se consulta por los canales institucionales de la entidad.',
    'Explicarle en términos generales lo que vio en la diligencia, sin mencionar nombres ni cifras, dado que se trata de una conversación privada en un entorno familiar de confianza.',
@@ -89,7 +89,7 @@ P = [
 
  (2,
   'La dependencia atraviesa un pico de solicitudes y su jefe le pide quedarse dos horas adicionales durante una semana para sacar adelante dos informes urgentes. Es la tercera semana consecutiva en que ocurre lo mismo y usted empieza a acumular cansancio y errores. Un compañero le dice que acceda siempre sin comentar nada, porque «así se ve el compromiso», y otro, que se niegue de plano porque «ese no es su horario».',
-  '¿Qué conducta refleja mejor el compromiso razonable que exige el Nivel B?',
+  'Es la tercera semana consecutiva, usted acumula cansancio y errores, y le aconsejan acceder siempre sin comentar nada o negarse de plano porque no es su horario. ¿Qué conducta refleja mejor el compromiso razonable que exige el Nivel B?',
   ['Acceder siempre sin comentar nada, porque la disponibilidad permanente es la mejor demostración de compromiso con la entidad y con los objetivos de la dependencia.',
    'Negarse de plano invocando el horario laboral, porque la entidad no puede trasladar al servidor las consecuencias de una planeación deficiente de la carga de trabajo.',
    'Apoyar el esfuerzo puntual y, a la vez, plantear al jefe que la sobrecarga ya es sostenida, con datos concretos, para que se adopten medidas de redistribución o apoyo.',
@@ -99,7 +99,7 @@ P = [
 
  (0,
   'Usted detecta que en un informe técnico que ya entregó quedó un error en una cifra: la diferencia no cambia la conclusión, pero sí altera uno de los cuadros anexos. El informe ya fue remitido a la dependencia solicitante. Un compañero le dice que no lo mencione, porque «la conclusión es la misma» y porque advertirlo ahora «deja mal al equipo» justo cuando se evalúa el desempeño de la dependencia. La dependencia solicitante ya empezó a usar el informe para sustentar una actuación y el jefe está en una reunión de evaluación de resultados esa misma semana.',
-  '¿Cuál es la conducta correcta?',
+  'La dependencia solicitante ya empezó a usar el informe para sustentar una actuación y el jefe está esa semana en la reunión de evaluación de resultados. ¿Cuál es la conducta correcta frente al error en la cifra?',
   ['Informar de inmediato el error a su jefe, explicar cómo se produjo, proponer la corrección y el alcance correspondiente, y dejar constancia de la gestión realizada.',
    'No mencionarlo, dado que la conclusión del informe no cambia y una corrección por un detalle numérico generaría dudas innecesarias sobre todo el trabajo entregado.',
    'Corregir el cuadro por su cuenta y enviarlo nuevamente a la dependencia solicitante sin informar al jefe, para que el error quede subsanado sin generar un trámite interno.',
@@ -109,17 +109,17 @@ P = [
 
  (3,
   'En la planeación de la semana usted tiene: una diligencia programada con fecha fija, un informe sin término pero complejo que, si se posterga, se volverá urgente, una solicitud verbal del jefe de un dato estadístico «para cuando pueda» y la organización del inventario de equipos de la dependencia. El jefe pide el plan de la semana por escrito y advierte que la diligencia con fecha fija ya fue comunicada a la entidad, que dispuso personal para atenderla.',
-  '¿Cuál planeación refleja mejor la Organización del Trabajo en Nivel B?',
+  'La diligencia con fecha fija ya fue comunicada a la entidad, que dispuso personal, y el informe sin término se volverá urgente si se posterga. ¿Cuál planeación refleja mejor la Organización del Trabajo en Nivel B?',
   ['Comenzar por el dato estadístico que pidió el jefe, porque atender de inmediato cualquier requerimiento del superior es siempre la prioridad institucional más alta.',
    'Dedicar los primeros días al inventario de equipos, porque una dependencia ordenada es el presupuesto de todo el trabajo técnico que se realice después durante la semana.',
    'Atender los cuatro asuntos en partes iguales cada día, de modo que todos avancen al mismo ritmo y ninguno quede rezagado frente a los demás compromisos de la semana.',
-   'Asegurar la diligencia con fecha fija, reservar bloques para el informe complejo antes de que se vuelva urgente, agendar el dato estadístico y dejar el inventario como tarea reprogramable.'],
+   'Asegurar siempre la diligencia con fecha fija, reservar bloques para el informe complejo antes de que se vuelva urgente, agendar el dato estadístico y dejar el inventario como tarea reprogramable.'],
   'Planear en Nivel B es ordenar por consecuencia: lo que tiene fecha o término va primero, lo importante que puede volverse urgente se protege con tiempo reservado, y lo reprogramable cede.',
   'Ni atender primero lo que pide el jefe sin término, ni empezar por lo material, ni repartir el tiempo por igual sin mirar el riesgo.'),
 
  (1,
   'Durante una diligencia en una entidad, el funcionario que los atiende hace un comentario despectivo sobre la Procuraduría y sobre «los que vienen a buscar errores». Dos integrantes del equipo responden con ironía y el ambiente se tensa. Usted es quien está coordinando la parte técnica de la actuación y faltan dos horas de trabajo en el sitio. El funcionario repite el comentario delante de su propio equipo y uno de los integrantes de la comisión pregunta en voz baja si deben retirarse del sitio.',
-  '¿Qué conducta protege la imagen de la entidad conforme al Nivel B?',
+  'El funcionario repite el comentario delante de su propio equipo, dos integrantes ya respondieron con ironía, faltan dos horas de trabajo y usted coordina la parte técnica. ¿Qué conducta protege la imagen de la entidad conforme al Nivel B?',
   ['Responder con firmeza al comentario para dejar claro que la entidad no acepta ese trato, porque permitir la descalificación debilita la autoridad de la actuación en curso.',
    'Mantener un trato correcto, no entrar en la discusión, centrar la conversación en el objeto de la diligencia y, si el hecho entorpece la actuación, dejar constancia de lo ocurrido.',
    'Suspender la diligencia e informar al jefe que la entidad obstruyó la actuación, de modo que el caso se reprograme cuando exista un ambiente de colaboración adecuado.',
@@ -129,7 +129,7 @@ P = [
 
  (2,
   'Un compañero de otra dependencia le pide que firme como suyo un informe técnico que él elaboró, porque está atrasado y «a usted le queda más fácil justificar el tiempo». Le asegura que el contenido es correcto y que nadie va a revisar quién lo hizo. Usted no participó en esa diligencia ni conoce los soportes del caso. El compañero insiste en que el informe ya está completo y solo falta la firma, y le recuerda que él lo cubrió a usted en una ocasión anterior.',
-  '¿Cuál es la conducta responsable?',
+  'Usted no participó en esa diligencia ni conoce los soportes, el compañero dice que solo falta la firma y le recuerda que él lo cubrió una vez. ¿Cuál es la conducta responsable?',
   ['Firmar el informe por colaboración, dado que el compañero garantiza que el contenido es correcto y que la demora perjudicaría a la dependencia que espera el resultado.',
    'Firmar el informe dejando una nota que aclare que lo elaboró otro servidor, de modo que quede registro de la autoría real sin retrasar la entrega del documento.',
    'Explicar que no puede suscribir un informe sobre una diligencia en la que no participó y sugerir que el atraso se informe al coordinador para que se adopten medidas de apoyo.',
@@ -139,7 +139,7 @@ P = [
 
  (0,
   'La Dirección adopta un nuevo procedimiento para el registro de los elementos recaudados. Durante la primera semana, usted nota que el procedimiento añade un paso que duplica un registro que ya se hace en otro formato. El trabajo sale, pero toma más tiempo. Un compañero propone omitir el paso duplicado «mientras alguien lo corrige». El procedimiento es nuevo, nadie ha reportado la duplicidad y la dependencia debe mostrar resultados de su implementación el mes entrante.',
-  '¿Cuál conducta refleja la Responsabilidad con la Organización en Nivel B?',
+  'El procedimiento es nuevo, nadie ha reportado la duplicidad, la dependencia debe mostrar resultados de su implementación el mes entrante y le proponen omitir el paso mientras alguien lo corrige. ¿Cuál conducta refleja la Responsabilidad con la Organización en Nivel B?',
   ['Cumplir el procedimiento mientras esté vigente y, a la vez, documentar la duplicidad con datos concretos y proponer el ajuste por el canal institucional previsto para ello.',
    'Omitir el paso duplicado mientras se corrige el procedimiento, porque duplicar un registro no aporta valor y el tiempo de la dependencia es un recurso que también debe cuidarse.',
    'Cumplir el procedimiento sin comentar nada, porque proponer ajustes a un documento recién adoptado puede interpretarse como resistencia al cambio por parte del equipo técnico.',
@@ -149,7 +149,7 @@ P = [
 
  (3,
   'Usted recibe una llamada de un abogado que dice representar a un investigado y le pide «orientación» sobre qué tipo de pruebas técnicas suele practicar la Dirección en casos como el suyo. Aclara que no le pide información del expediente, solo «cómo trabajan ustedes», y le ofrece invitarlo a un almuerzo para conversarlo con calma. El abogado insiste en que la conversación «no tiene nada de irregular» y le da su número personal para coordinar la reunión en los próximos días.',
-  '¿Cuál es la conducta correcta?',
+  'El abogado insiste en que la conversación no tiene nada de irregular, le ofrece un almuerzo y le deja su número personal para coordinar la reunión. ¿Cuál es la conducta correcta?',
   ['Explicarle en términos generales la metodología de trabajo, porque se trata de información institucional que no está sujeta a reserva y aceptar el almuerzo sin hablar del caso concreto.',
    'Responder la consulta por escrito para que quede constancia, evitando la reunión personal, dado que la información metodológica puede entregarse si no se refiere a un expediente.',
    'Remitirlo a la página web institucional para que consulte allí los procedimientos y aceptar la invitación, siempre que la conversación no toque ningún caso en curso de la entidad.',
@@ -159,7 +159,7 @@ P = [
 
  (1,
   'El profesional de apoyo de la dependencia se incapacita por tres semanas justo cuando coinciden dos diligencias programadas y un informe con término. La carga que antes se repartía entre dos recae sobre usted, que percibe un riesgo real de incumplir. Un compañero le aconseja no alertar a nadie y «sacarlo como sea» para no parecer incapaz. La incapacidad empezó esta semana y la primera diligencia con fecha fija está programada para el martes siguiente, ya comunicada a la entidad.',
-  '¿Cuál conducta refleja la Organización del Trabajo en Nivel B ante la contingencia?',
+  'La incapacidad empezó esta semana, la primera diligencia con fecha fija es el martes y ya está comunicada a la entidad, y le aconsejan no alertar a nadie y sacarlo como sea. ¿Cuál conducta refleja la Organización del Trabajo en Nivel B ante la contingencia?',
   ['Intentar hacerlo todo trabajando horas adicionales en silencio, confiando en que el esfuerzo personal sostenido permitirá cumplir con las tres obligaciones durante las semanas de la incapacidad.',
    'Recalcular prioridades, proteger lo improrrogable, armar un plan con lo reprogramable, informar al jefe el impacto de la ausencia y pedir apoyo si resulta indispensable, dejando constancia.',
    'Atender solo las dos diligencias con fecha fija por ser las más visibles y asumir que el informe con término deberá esperar hasta que el profesional de apoyo se reincorpore.',
@@ -169,17 +169,17 @@ P = [
 
  (2,
   'En la evaluación del semestre, el jefe pregunta cómo se demuestra que un servidor «hizo propios los objetivos de la entidad». Un integrante responde que cumpliendo horario; otro, que aceptando todas las tareas que se le asignen sin objetar ninguna de ellas, por difícil que resulte. El jefe aclara que la respuesta se usará para orientar la inducción de los servidores nuevos de la dependencia durante el semestre.',
-  '¿Qué conducta demuestra mejor esa competencia en Nivel B?',
+  'La respuesta se usará para orientar la inducción de los servidores nuevos, y en la mesa se dice que basta cumplir horario o aceptar todas las tareas sin objetar ninguna. ¿Qué conducta demuestra mejor esa competencia en Nivel B?',
   ['Cumplir estrictamente el horario y las tareas asignadas, porque la puntualidad y la obediencia son las manifestaciones más verificables del compromiso con la entidad.',
    'Aceptar todas las tareas sin objetar ninguna, de modo que la dependencia pueda contar siempre con el servidor para cualquier necesidad que se presente durante la vigencia.',
-   'Orientar el trabajo a la misión de la entidad: cuidar la reserva y los recursos, proteger su imagen, alinear la actuación con las directrices y advertir los riesgos que se detecten.',
+   'Orientar siempre el trabajo a la misión de la entidad: cuidar la reserva y los recursos, proteger su imagen, alinear la actuación con las directrices y advertir los riesgos que se detecten.',
    'Mantener una relación cordial con todas las dependencias y evitar los conflictos internos, porque un buen clima laboral es la mejor evidencia del compromiso institucional del servidor.'],
   'La competencia se demuestra con conductas vinculadas a la misión: reserva, cuidado de recursos, imagen institucional, alineación con las directrices y alerta temprana de riesgos. No se agota en horario ni en obediencia.',
   'Puntualidad, obediencia y buen clima son deseables, pero ninguno es por sí solo la Responsabilidad con la Organización.'),
 
  (0,
   'Usted planea una diligencia para el jueves. El miércoles en la tarde la entidad avisa que el funcionario que debe acompañar la actuación estará incapacitado y que no hay reemplazo. La diligencia puede practicarse igual en lo que depende de usted, pero una parte requiere esa presencia. El término del expediente vence en diez días. La entidad queda a tres horas de la sede y el desplazamiento ya está autorizado para el jueves con el vehículo oficial de la dependencia.',
-  '¿Cuál es la conducta de Nivel B?',
+  'La entidad queda a tres horas de la sede, el desplazamiento ya está autorizado con el vehículo oficial, parte de la diligencia requiere la presencia del funcionario incapacitado y el término vence en diez días. ¿Cuál es la conducta de Nivel B?',
   ['Practicar lo que sí es posible el jueves, dejar constancia de lo que no pudo realizarse y su causa, e informar de inmediato al despacho para reprogramar la parte pendiente dentro del término.',
    'Aplazar la diligencia completa hasta que la entidad disponga de un funcionario, porque practicarla de manera parcial podría afectar la validez de lo recaudado en la actuación.',
    'Practicar toda la diligencia sin la presencia del funcionario, dejando constancia de su ausencia, dado que la entidad fue advertida con antelación y no dispuso un reemplazo oportuno.',
@@ -189,11 +189,11 @@ P = [
 
  (3,
   'Un ítem de práctica propone la siguiente conducta: «Como la carga es alta, dejar para el final los registros de cadena de custodia de los elementos recaudados y diligenciarlos todos juntos al cierre del mes, cuando haya tiempo de hacerlo con calma». Un compañero sostiene que esa opción demuestra buena organización del trabajo porque agrupa tareas similares. El facilitador advierte que esta opción apareció en simulacros anteriores y que varios aspirantes la marcaron como correcta por el argumento de la eficiencia.',
-  '¿Cómo debe valorarse esa conducta?',
+  'El facilitador advierte que esta opción apareció en simulacros anteriores y que varios aspirantes la marcaron como correcta por el argumento de la eficiencia. ¿Cómo debe valorarse la conducta de dejar los registros de cadena de custodia para el cierre del mes?',
   ['Es correcta: agrupar tareas similares es una técnica válida de organización del trabajo que reduce el tiempo total invertido y permite un diligenciamiento más uniforme de los registros.',
    'Es correcta siempre que los elementos permanezcan bajo llave mientras se diligencian los registros, porque la custodia material suple temporalmente la ausencia del registro formal.',
    'Es incorrecta solo por el volumen: si fueran pocos elementos, aplazar el registro hasta el cierre del mes no tendría ninguna consecuencia sobre el valor probatorio de lo recaudado.',
-   'Es incorrecta: el registro de cadena de custodia se diligencia en el momento, porque documenta quién tuvo el elemento y cuándo; aplazarlo rompe la continuidad y compromete la prueba.'],
+   'Es incorrecta: el registro de cadena de custodia se diligencia siempre en el momento, porque documenta quién tuvo el elemento y cuándo; aplazarlo rompe la continuidad y compromete la prueba.'],
   'Organizar el trabajo nunca significa aplazar lo que forma parte del acto mismo. El registro de cadena de custodia acompaña la recolección: diferido, deja un vacío que la defensa puede aprovechar.',
   'Ni la agrupación de tareas, ni la custodia material, ni el volumen justifican diferir un registro que debe hacerse en el momento.'),
 ]

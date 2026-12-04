@@ -146,7 +146,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (2,
   'Usted practicó una prueba técnica sobre un equipo y debe rendir el informe. El despacho le pide que sea «breve y al punto», porque el expediente ya está muy voluminoso. Usted puede describir el método aplicado en media página, los hallazgos en una y las limitaciones de la técnica en un párrafo. El servidor del despacho le sugiere dejar solo los hallazgos, que es lo que él necesita para decidir. El término vence pasado mañana y usted ya tiene el borrador con las tres partes redactadas.',
-  '¿Cómo debe estructurarse el informe?',
+  'Usted ya tiene el borrador con método, hallazgos y limitaciones, el término vence pasado mañana y el despacho le sugiere dejar solo los hallazgos porque es lo que necesita para decidir. ¿Cómo debe estructurarse el informe?',
   ['Con los hallazgos únicamente, atendiendo la solicitud del despacho, que conoce el expediente y sabe qué necesita para adoptar su decisión sobre el fondo del asunto.',
    'Con los hallazgos y el método, omitiendo las limitaciones, que pueden exponerse verbalmente si el despacho pregunta por el alcance del resultado obtenido.',
    'Con las tres partes: qué se hizo y cómo, qué resultó de manera completa, y qué no permite concluir la técnica aplicada o el estado del material examinado.',
@@ -156,7 +156,7 @@ P = [
 
  (0,
   'Al redactar el informe, usted advierte que escribió «el servidor incurrió en una falta al no seguir el procedimiento». Lo que usted documentó es que el procedimiento establecido no se siguió en tres de los cinco pasos, con los registros que lo acreditan. El informe no ha sido remitido y el término vence mañana. Usted conserva el acta de la diligencia y el registro fotográfico de los cinco pasos del procedimiento. Nadie más ha leído el borrador y el despacho confía en lo que usted consigne.',
-  '¿Qué debe corregir?',
+  'Usted conserva el acta y el registro fotográfico de los cinco pasos, nadie más ha leído el borrador, el despacho confía en lo que usted consigne y el término vence mañana. ¿Qué debe corregir antes de remitirlo?',
   ['Sustituir la frase por la descripción de los tres pasos que no se siguieron, con sus registros, sin afirmar que hubo falta ni calificar la conducta del servidor.',
    'Nada: describir que el procedimiento no se siguió y que eso constituye una falta es una constatación objetiva que el examen técnico permite sostener plenamente.',
    'Matizar la frase a «habría incurrido en una falta», de modo que la afirmación quede planteada con reserva y no comprometa la decisión final del despacho.',
@@ -166,7 +166,7 @@ P = [
 
  (3,
   'Su informe presenta un dato porcentual: de 40 registros examinados, 12 presentaban la inconsistencia. Un compañero le sugiere escribir «el 30 % de los registros presentaba la inconsistencia» y omitir el total, «porque el porcentaje es más impactante y más fácil de leer para el despacho». El informe se rinde esta semana y el despacho piensa citar el dato en el auto de evaluación del expediente. El compañero insiste y dos del grupo le dan la razón en la reunión de la mañana.',
-  '¿Cuál es la actuación correcta?',
+  'El despacho piensa citar el dato en el auto de evaluación, el compañero insiste en omitir el total y dos del grupo le dan la razón en la reunión. ¿Cuál es la actuación correcta al presentar el porcentaje?',
   ['Usar solo el porcentaje, que es la forma estándar de presentar este tipo de resultados y resulta más clara para un lector no técnico que las cifras absolutas.',
    'Usar solo las cifras absolutas, porque los porcentajes sobre bases pequeñas siempre inducen a error y no deben aparecer en un informe de contenido técnico.',
    'Usar el porcentaje en el cuerpo del informe y las cifras absolutas en un anexo, de modo que el texto quede ágil y el dato completo esté disponible si se requiere.',
@@ -176,7 +176,7 @@ P = [
 
  (1,
   'Usted elabora un informe que debe incluir datos de 14 servidores, de los cuales solo tres están vinculados a la actuación. Los datos de los otros once aparecen en los registros que usted examinó porque comparten el mismo sistema. El despacho no pidió nada sobre ellos. El sistema es compartido por toda la dependencia y el informe debe rendirse pasado mañana con sus anexos. El despacho no preguntó nada sobre los once servidores restantes del sistema.',
-  '¿Cómo debe tratar esos datos?',
+  'Solo tres de los catorce servidores están vinculados a la actuación, el sistema es compartido por toda la dependencia y el despacho no preguntó nada sobre los once restantes. ¿Cómo debe tratar esos datos?',
   ['Incluirlos todos, porque fueron efectivamente examinados y omitirlos podría leerse como una selección sesgada del material disponible en el sistema institucional.',
    'Incluir únicamente los datos de los tres servidores vinculados, y referirse a los demás de manera agregada y anonimizada cuando sea indispensable para describir el hallazgo.',
    'Incluirlos todos pero con las iniciales en lugar de los nombres completos, de modo que el informe quede completo sin identificar directamente a quienes no están vinculados.',
@@ -186,7 +186,7 @@ P = [
 
  (2,
   'Al revisar el borrador de su informe, usted advierte que los datos que sustentan un hallazgo provienen de una planilla que le entregó la dependencia, sin firma ni fecha, y que usted no pudo cotejar con el sistema. El hallazgo es relevante y el término vence pasado mañana. La planilla la entregó el jefe de la dependencia en la diligencia, en papel y sin membrete institucional. Usted pidió el cotejo al área de sistemas y la respuesta tardará una semana.',
-  '¿Cómo debe proceder?',
+  'La planilla la entregó el jefe de la dependencia en papel, sin firma, fecha ni membrete, el cotejo con sistemas tardará una semana y el término vence pasado mañana. ¿Cómo debe proceder?',
   ['Presentar el hallazgo con los datos de la planilla, dado que fue entregada oficialmente por la dependencia competente del asunto y goza de presunción de veracidad documental.',
    'Omitir el hallazgo del informe por completo, porque un dato que no pudo cotejarse con la fuente oficial no debe sustentar ninguna afirmación en un documento con valor probatorio.',
    'Presentar el hallazgo identificando la fuente exacta —la planilla, quién la entregó, cuándo, y que no fue posible cotejarla— y declarar esa limitación junto al hallazgo.',
@@ -196,7 +196,7 @@ P = [
 
  (0,
   'El despacho le pide un informe ad hoc para hoy sobre un asunto que normalmente tomaría tres días de verificación. Usted puede entregar hoy un análisis parcial con los datos ya disponibles, o entregar el lunes el análisis completo. El término del expediente no vence esta semana. El informe lo pidió el despacho por correo esta mañana y usted tiene verificados tres de los cinco puntos. El despacho prefiere tener algo hoy antes de la reunión de la tarde con el jefe.',
-  '¿Cuál es la actuación correcta?',
+  'Usted tiene verificados tres de los cinco puntos, el término del expediente no vence esta semana y el despacho prefiere tener algo hoy antes de su reunión de la tarde. ¿Cuál es la actuación correcta?',
   ['Entregar hoy el análisis con los datos disponibles, identificando con precisión qué se verificó y qué no, y proponer la fecha en que puede completarse lo pendiente.',
    'Entregar hoy el análisis con los datos disponibles sin advertir qué quedó sin verificar, dado que el despacho conoce la urgencia con la que fue solicitado el informe.',
    'Negarse a entregar un análisis parcial y comprometer la entrega completa para el lunes, porque un informe incompleto no cumple el estándar de rigor exigible.',
@@ -206,7 +206,7 @@ P = [
 
  (3,
   'Su informe compara dos periodos y el resultado del segundo es notablemente mejor. Al revisar, usted advierte que en el segundo periodo cambió el criterio con que la dependencia registraba los casos, de modo que las dos cifras no son estrictamente comparables. El despacho ya conoce el dato preliminar y lo está citando. El despacho ya citó la cifra preliminar en un correo interno y el informe debe rendirse esta semana. Nadie en la dependencia advirtió el cambio de criterio cuando se produjo.',
-  '¿Qué corresponde hacer?',
+  'El despacho ya citó la cifra preliminar en un correo interno, nadie advirtió el cambio de criterio cuando se produjo y el informe debe rendirse esta semana. ¿Qué corresponde hacer?',
   ['Mantener la comparación, ya que las dos cifras provienen de la misma fuente oficial y el cambio de criterio es un detalle metodológico interno de la dependencia.',
    'Eliminar la comparación del informe y presentar solo las cifras de cada periodo por separado, sin referirse al cambio de criterio que afecta su comparabilidad.',
    'Mantener la comparación y añadir una nota al final del informe advirtiendo que hubo un cambio de criterio en el registro durante el periodo analizado.',
@@ -216,7 +216,7 @@ P = [
 
  (1,
   'Usted debe presentar las pruebas practicadas con sus anexos. El informe remite a un «anexo 3» que es un registro fotográfico, pero el archivo quedó en un equipo al que no tiene acceso hasta el lunes. El despacho tiene audiencia mañana y le pide el paquete hoy. Usted ya tiene el informe firmado y el resto de los anexos completos, ordenados e inventariados. El servidor del despacho lo llama cada hora preguntando si el paquete ya salió.',
-  '¿Cuál es la actuación correcta?',
+  'El anexo 3 quedó en un equipo al que no tiene acceso hasta el lunes, el despacho tiene audiencia mañana, el resto está completo e inventariado y lo llaman cada hora. ¿Cuál es la actuación correcta?',
   ['Presentar el paquete tal como está, con la referencia al anexo 3, e incorporar el archivo faltante el lunes, cuando la referencia del informe quedará plenamente satisfecha.',
    'No presentar un paquete que anuncie un anexo ausente: consignar expresamente qué queda pendiente, por qué y para cuándo, e informar hoy el impacto en la audiencia.',
    'Eliminar del informe la referencia al anexo 3, de modo que el documento quede internamente coherente, e incorporar luego el registro fotográfico como un anexo nuevo el lunes.',
@@ -226,7 +226,7 @@ P = [
 
  (2,
   'Un compañero le muestra su informe: presenta una gráfica de barras cuyo eje vertical empieza en 85 en lugar de cero, lo que hace que una diferencia de tres puntos parezca enorme. Le explica que así «se ve mejor el hallazgo» y que los datos son todos correctos. El compañero debe presentar su informe hoy y le pide su opinión antes de remitirlo al despacho. El hallazgo que la gráfica muestra es real y está bien documentado en el informe.',
-  '¿Cuál es la precisión correcta?',
+  'El hallazgo es real y está bien documentado, pero el eje de la gráfica empieza en 85, el compañero debe presentar hoy y le pide su opinión antes de remitirla. ¿Cuál es la precisión correcta?',
   ['La gráfica es admisible: los datos son correctos y la escala elegida es una decisión de presentación que no altera la veracidad de la información consignada en el informe.',
    'La gráfica es admisible si el eje está rotulado con sus valores, porque un lector atento puede advertir dónde comienza la escala y valorar el dato correctamente.',
    'La gráfica induce a error aunque los datos sean correctos: una escala truncada exagera la diferencia, y la presentación de datos no debe producir una lectura que los datos no sostienen.',
@@ -236,7 +236,7 @@ P = [
 
  (0,
   'Al terminar el informe, usted lo relee preguntándose cómo lo leería la defensa. Advierte que no identificó la delegación con la que actuó: el documento describe el método y los hallazgos, pero no dice de dónde salió su competencia para practicar la prueba. El informe está listo para firma. El informe quedó impreso y listo para su firma, y el despacho lo espera a primera hora de mañana. Es su primer informe en ese formato y nadie más lo ha revisado antes de la firma.',
-  '¿Qué debe hacer?',
+  'El informe quedó impreso y listo para su firma, el despacho lo espera a primera hora, es su primer informe en ese formato y nadie más lo ha revisado. ¿Qué debe hacer antes de firmarlo?',
   ['Incorporar la identificación de la delegación —su fecha, quién la expidió y su alcance— antes de presentar el informe, porque es la primera pregunta que la contradicción va a plantear.',
    'Presentarlo así: la delegación consta en el expediente y el informe no necesita repetir información que ya obra en la actuación disciplinaria correspondiente.',
    'Presentarlo así y aportar la delegación por separado si la defensa llega a cuestionar la competencia con la que el examen técnico fue practicado en su momento.',
@@ -246,7 +246,7 @@ P = [
 
  (3,
   'El despacho le pide que el informe incluya una recomendación sobre las medidas que la dependencia debería adoptar para evitar que el hecho se repita. Usted tiene criterio técnico para formularla y sería útil. El formato del informe técnico no contempla un apartado de recomendaciones. La solicitud llegó por correo del despacho y el informe debe rendirse dentro del término ya fijado. Es la primera vez que el despacho le pide algo así en un informe técnico.',
-  '¿Cómo debe proceder?',
+  'Su delegación se refiere a practicar la prueba, el formato del informe no contempla recomendaciones y es la primera vez que el despacho le pide algo así. ¿Cómo debe proceder?',
   ['Incluir la recomendación en el cuerpo del informe, porque fue expresamente solicitada por el despacho y proviene de su propio criterio técnico sobre el asunto examinado.',
    'No incluirla ni mencionar el tema, porque el objeto del informe es acreditar un hecho y cualquier añadido alteraría el formato institucional vigente del documento.',
    'Incluirla creando un apartado para ello, advirtiendo que es una recomendación técnica y no una conclusión derivada de la prueba que fue practicada por delegación.',
@@ -256,7 +256,7 @@ P = [
 
  (1,
   'Su informe periódico mensual sobre los apoyos de la Dirección debe entregarse hoy. Dos de los apoyos del mes quedaron sin rendir por demoras ajenas a usted. Un compañero le sugiere reportarlos como «en trámite» sin más detalle, «porque así no se ve mal el indicador del grupo». El reporte lo lee el jefe de grupo y queda en el expediente interno de seguimiento del mes. El indicador del grupo se publica en la reunión mensual de la Dirección.',
-  '¿Cuál es la actuación correcta?',
+  'El reporte lo lee el jefe de grupo, queda en el expediente interno de seguimiento, el indicador se publica en la reunión mensual y le sugieren reportar los dos apoyos como «en trámite». ¿Cuál es la actuación correcta?',
   ['Reportarlos como «en trámite», que es técnicamente exacto, y reservar la explicación de las causas para cuando alguien pregunte por el estado de esos dos apoyos.',
    'Reportar el estado real de los dos apoyos con la causa de la demora y la fecha estimada de rendición, aunque el indicador del grupo refleje un resultado menos favorable.',
    'Excluir los dos apoyos del informe mensual e incorporarlos al del mes siguiente, cuando ya estén rendidos y el reporte pueda presentarlos como cumplidos en su totalidad.',
@@ -266,7 +266,7 @@ P = [
 
  (2,
   'Al preparar el informe, usted debe elegir cómo presentar un resultado que depende de cuatro variables. Una tabla de cuatro columnas lo muestra con precisión pero obliga a leer con cuidado; una frase resume la conclusión pero pierde el detalle. El lector será el servidor competente, que no es técnico en la materia. El informe debe rendirse pasado mañana y usted ya tiene los datos de las cuatro variables verificados. El servidor competente le ha pedido antes que le explique los cuadros por teléfono.',
-  '¿Cuál es la mejor decisión?',
+  'El lector será el servidor competente, que no es técnico en la materia y que antes le ha pedido explicarle los cuadros por teléfono, y usted ya tiene las cuatro variables verificadas. ¿Cuál es la mejor decisión de presentación?',
   ['La frase resumen, porque el lector no es técnico en la materia y una tabla con cuatro variables distintas podría resultarle difícil de interpretar correctamente al adoptar su decisión.',
    'La tabla únicamente, porque es la presentación precisa y el informe técnico debe privilegiar siempre el rigor sobre la facilidad de lectura del destinatario.',
    'La tabla con el detalle, acompañada de una lectura en texto que explique qué muestra, de modo que el dato preciso esté disponible y su significado sea comprensible.',
@@ -276,7 +276,7 @@ P = [
 
  (0,
   'Usted detecta que un informe suyo de hace dos meses contiene un error de cálculo: un total está sumado mal y la cifra correcta cambia la magnitud del hallazgo, aunque no su sentido. El informe ya fue usado por el despacho en una decisión que está notificada. La decisión se notificó hace tres semanas y usted conserva la hoja de cálculo con la operación original. Nadie ha advertido el error y el expediente sigue su curso con normalidad.',
-  '¿Qué corresponde hacer?',
+  'La decisión se notificó hace tres semanas, usted conserva la hoja de cálculo con la operación original, nadie ha advertido el error y la cifra correcta cambia la magnitud del hallazgo. ¿Qué corresponde hacer?',
   ['Informar el error por escrito al competente de inmediato, con el cálculo correcto y la precisión de cómo afecta la magnitud del hallazgo, para que valore su incidencia.',
    'No informarlo, dado que el sentido del hallazgo no cambia y la decisión ya está notificada, de modo que una corrección solo generaría confusión en la actuación.',
    'Corregir el archivo del informe y volverlo a cargar al sistema con la cifra correcta, de modo que el expediente quede consistente con el cálculo correcto del total.',
@@ -286,7 +286,7 @@ P = [
 
  (3,
   'Es el último día del bloque funcional. Usted revisa su desempeño en los simulacros y encuentra un patrón: acierta las preguntas sobre contenido pero falla las que le piden decidir cómo redactar o qué presentar. Casi siempre elige la opción más breve, más concluyente o más rápida de entregar. Lleva un registro de los simulacros resueltos y puede ver exactamente qué opción eligió cada vez que falló.',
-  '¿Cuál es la mejor manera de corregirlo en el día que queda?',
+  'Su registro muestra que, cuando la pregunta le pide decidir cómo redactar o qué presentar, casi siempre elige la opción más breve, más concluyente o más rápida de entregar. ¿Cuál es la mejor manera de corregirlo en el día que queda?',
   ['Repasar la estructura del informe técnico y memorizar sus partes, porque conocerlas con precisión hará evidente qué debe contener cada documento que se le pida.',
    'Resolver el simulacro final y confiar en que la práctica acumulada de los diecinueve días corrija el patrón sin necesidad de un ajuste deliberado de criterio.',
    'Concentrarse en las preguntas de redacción, que son las que más falla, y dejar el repaso de los contenidos funcionales para una revisión rápida de los resúmenes.',

@@ -42,14 +42,18 @@ def preguntas(s):
         ops = [txt(o) for o in re.findall(r'<span class="letra">.</span>\s*<span>(.*?)</span>\s*</div>', b, re.S)]
         if not ops:
             ops = [txt(o) for o in re.findall(r'<div class="opcion"[^>]*>(.*?)</div>', b, re.S)]
-        Q.append({'ctx': ' '.join(ps), 'ops': ops, 'c': int(c)})
+        # Se conserva 'ctx' con todo junto, como estaba, y se añade 'ask' con
+        # el enunciado solo —el último párrafo— para poder medirlo aparte.
+        Q.append({'ctx': ' '.join(ps), 'ask': ps[-1] if len(ps) > 1 else '',
+                  'ops': ops, 'c': int(c)})
     if Q: return Q, 'html'
     m0 = re.search(r'const preguntas\s*=\s*(\[)', s)
     if m0:
         try:
             arr, _ = json.JSONDecoder().raw_decode(s[m0.start(1):])
             for q in arr:
-                Q.append({'ctx': (q.get('ctx', '') + ' ' + q.get('q', '')).strip(), 'ops': q.get('ops', []), 'c': q.get('correcta', -1)})
+                Q.append({'ctx': (q.get('ctx', '') + ' ' + q.get('q', '')).strip(),
+                          'ask': q.get('q', ''), 'ops': q.get('ops', []), 'c': q.get('correcta', -1)})
             if Q: return Q, 'json'
         except Exception:
             Q = []
@@ -61,7 +65,8 @@ def preguntas(s):
         for l in lines:
             try:
                 q = json.loads(l)
-                Q.append({'ctx': (q.get('ctx', '') + ' ' + q.get('q', '')).strip(), 'ops': q.get('ops', []), 'c': q.get('correcta', -1)})
+                Q.append({'ctx': (q.get('ctx', '') + ' ' + q.get('q', '')).strip(),
+                          'ask': q.get('q', ''), 'ops': q.get('ops', []), 'c': q.get('correcta', -1)})
             except Exception:
                 ok = False; break
         if Q and ok: return Q, 'jsonl'
@@ -70,7 +75,7 @@ def preguntas(s):
             seg = mm.group(0)
             ctx = ' '.join(x[1] for x in re.findall(r'\b(?:ctx|q)\s*:\s*(["\'`])((?:\\.|(?!\1).)*)\1', seg, re.S))
             ops = [x[1] for x in re.findall(r'(["\'`])((?:\\.|(?!\1).)*)\1', mm.group(3), re.S)]
-            Q.append({'ctx': ctx, 'ops': ops, 'c': int(mm.group(4))})
+            Q.append({'ctx': ctx, 'ask': '', 'ops': ops, 'c': int(mm.group(4))})
         if Q: return Q, 'jsarr'
     return [], None
 
@@ -140,7 +145,17 @@ NORMAS = [
     (r'suprema direcci[óo]n del (?:Procurador|Ministerio P[úu]blico)', 'El A.L. 02 de 2015 reformó el art. 281 CP: el Defensor del Pueblo ejerce sus funciones de manera autónoma y es elegido por la Cámara de Representantes de terna del Presidente; la fórmula "bajo la suprema dirección del Procurador General" ya no está vigente para la Defensoría'),
     (r'Defensor(?:ía)? del Pueblo[^.;]{0,80}(?:elegid[oa]|elige)[^.;]{0,40}Senado', 'Desde el A.L. 02 de 2015 el Defensor del Pueblo lo elige la Cámara de Representantes, no el Senado'),
 ]
-ACLARA = re.compile(r'(?i)derog|sustitu|reemplaz|compilad|anterior|antigu|ya no|hoy|dej[óo] de|antes de|antes regía|históric|recopil|durante años|giró en torno|distractor|vigente hasta|régimen previo|transici')
+# Marcadores de que la guía ACLARA la vigencia de la norma que cita, o de que
+# la cita como la CREENCIA DE UN PERSONAJE del caso para corregirla después.
+# Lo segundo hace falta porque un caso bien escrito pone el error en boca de
+# un compañero («estudia con un material que cita la Ley 734»), y la
+# aclaración vive en las opciones, fuera de la ventana de 120 caracteres.
+ACLARA = re.compile(r'(?i)derog|sustitu|reemplaz|compilad|anterior|antigu|ya no|hoy|'
+                   r'dej[óo] de|antes de|antes regía|históric|recopil|durante años|'
+                   r'giró en torno|distractor|vigente hasta|régimen previo|transici|'
+                   r'material que cita|cuadernillo|sostiene que|afirma que|cree que|'
+                   r'un compañero|le dice que|insiste en que|est[áa] estudiando|'
+                   r'estudia con|circula entre|memorizaron|ha o[íi]do')
 
 def lint_normas(s):
     plano = txt(s); out = []
@@ -216,6 +231,11 @@ def auditar_html(path, duenos, dias, es_sim=False):
         R['dist'] = ''.join('ABCD'[q['c']] if 0 <= q['c'] < 4 else '?' for q in Q)
         cortos = [i+1 for i, q in enumerate(Q) if len(q['ctx']) < 450]
         if cortos: add('ALTO', 'preguntas', f"{len(cortos)} preguntas con caso <450 car.: {cortos[:12]}")
+        # El enunciado tiene que decir desde qué papel se pregunta y qué hechos
+        # del caso son decisivos. «¿Qué debe hacer?» (16 caracteres) no es una
+        # pregunta de juicio situacional: se puede contestar sin leer el caso.
+        tele = [i+1 for i, q in enumerate(Q) if q.get('ask') and len(q['ask']) < 90]
+        if tele: add('ALTO', 'preguntas', f"{len(tele)} enunciados telegráficos (<90 car.): {tele[:12]}")
         largos = [i+1 for i, q in enumerate(Q) if len(q['ctx']) > 1000]
         if largos: add('MEDIO', 'preguntas', f"{len(largos)} casos largos (>1000 car.): {largos[:12]}")
         malos4 = [i+1 for i, q in enumerate(Q) if len(q['ops']) != 4]

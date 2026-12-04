@@ -40,17 +40,17 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (2,
   'Un compañero del equipo técnico afirma que diligenciar los formatos del sistema de gestión «es pura burocracia que quita tiempo al trabajo real» y propone que, mientras haya carga alta, se practiquen las diligencias y se diligencien los registros después, de memoria, cuando baje el volumen. Añade que lo importante es el resultado técnico y que los formatos solo sirven para las auditorías internas que hace la entidad cada año.',
-  '¿Cuál es la lectura correcta sobre el papel de los formatos y registros?',
+  'Su compañero propone practicar las diligencias y diligenciar los registros después de memoria, y sostiene que los formatos solo sirven para la auditoría anual. ¿Cuál es la lectura correcta sobre el papel de los formatos y registros?',
   ['El compañero tiene razón: los formatos son instrumentos administrativos de control interno que no aportan valor al resultado técnico y pueden diligenciarse cuando la carga de trabajo lo permita.',
    'Los formatos pueden diligenciarse después siempre que quien los llene sea la misma persona que practicó la diligencia, porque así se conserva la fidelidad de la información registrada.',
-   'Los registros dan trazabilidad y, en el trabajo probatorio, son parte de la prueba misma: diligenciarlos después y de memoria compromete su valor y la posibilidad de verificar lo actuado.',
+   'Los registros dan trazabilidad y, en el trabajo probatorio, son parte de la prueba misma: diligenciarlos después y de memoria compromete siempre su valor y la posibilidad de verificar lo actuado.',
    'Los formatos solo son obligatorios cuando la entidad está en proceso de certificación de calidad; fuera de esos períodos basta con dejar una constancia general de las actuaciones realizadas.'],
   'En un sistema de gestión el registro demuestra lo que se hizo. En el trabajo de un técnico investigador esa trazabilidad es doblemente crítica: el registro de la diligencia y de la cadena de custodia no acompaña la prueba, en buena medida la constituye.',
   'El registro tardío y de memoria no es equivalente al registro oportuno, y los formatos no dependen de que haya una certificación en curso.'),
 
  (0,
   'Durante una reunión, el jefe pregunta cómo se organiza la mejora del trabajo de la dependencia. Un integrante propone «arreglar los problemas cuando aparezcan» y otro sugiere esperar la auditoría anual para que sea ella la que diga qué cambiar. El jefe recuerda que el modelo de gestión de la entidad se apoya en un ciclo que debe aplicarse de forma permanente, y pide que alguien lo explique con un ejemplo del trabajo técnico.',
-  '¿Cuál es el ciclo y cómo se aplica?',
+  'En la mesa proponen arreglar los problemas cuando aparezcan o esperar la auditoría anual, y el jefe pide explicar con un ejemplo del trabajo técnico el ciclo en que se apoya el modelo. ¿Cuál es ese ciclo y cómo se aplica?',
   ['El ciclo PHVA: planear la diligencia y su metodología, hacerla conforme a lo planeado, verificar los resultados frente a lo esperado y actuar corrigiendo y estandarizando lo que funcionó.',
    'El ciclo de auditoría: identificar el hallazgo, comunicarlo a la dependencia, esperar la respuesta del responsable y archivar el caso cuando el plazo de la acción correctiva se cumpla.',
    'El ciclo presupuestal: programar los recursos de la vigencia, ejecutarlos conforme al plan de compras y rendir el informe de ejecución al cierre de cada período fiscal de la entidad.',
@@ -60,7 +60,7 @@ P = [
 
  (3,
   'En una capacitación, un asistente sostiene que el MIPG «es un formato que se diligencia una vez al año ante Función Pública» y que no tiene relación con el trabajo sustantivo de una dependencia técnica. Otro afirma que el MIPG reemplazó al Código General Disciplinario en materia de gestión. El facilitador le pide a usted precisar qué es el modelo y para qué sirve, porque el tema aparece entre los conocimientos comunes de la convocatoria.',
-  '¿Qué es el MIPG y qué alcance tiene?',
+  'El tema aparece entre los conocimientos comunes de la convocatoria, y en la capacitación se dice que el MIPG es un formato anual o que reemplazó al Código General Disciplinario. ¿Qué es el MIPG y qué alcance tiene?',
   ['Es un formulario anual de reporte ante el Departamento Administrativo de la Función Pública, sin incidencia en la operación diaria ni en los procedimientos internos de las dependencias.',
    'Es una norma que reemplazó al régimen disciplinario en materia de gestión, de modo que las faltas relacionadas con procedimientos internos se califican hoy conforme a sus lineamientos.',
    'Es un sistema de certificación de calidad de carácter voluntario, al que las entidades se adhieren cuando buscan acreditar sus procesos ante organismos certificadores externos.',
@@ -70,7 +70,7 @@ P = [
 
  (1,
   'El jefe pide al equipo identificar a qué dimensión del MIPG corresponde el trabajo que hace la dependencia con los documentos y la información de los expedientes. Un integrante responde que «eso no está en el MIPG porque es un asunto técnico» y otro, que corresponde a la dimensión de talento humano porque la ejecutan los servidores. El jefe recuerda que el informe de esa dependencia se usa como insumo de decisiones disciplinarias y que una información mal gestionada ya obligó a repetir una actuación el año pasado.',
-  '¿Cómo se relaciona el manejo de documentos e información con el modelo?',
+  'El informe de la dependencia se usa como insumo de decisiones disciplinarias y una información mal gestionada ya obligó a repetir una actuación el año pasado. ¿Cómo se relaciona el manejo de documentos e información con el modelo?',
   ['No se relaciona: el MIPG se ocupa de la planeación y del desempeño institucional, mientras el manejo documental se rige exclusivamente por la Ley General de Archivos y sus reglamentos.',
    'Se relaciona con la dimensión de información y comunicación, que cubre la gestión documental, los datos y la transparencia como insumos para la operación y la toma de decisiones.',
    'Se relaciona con la dimensión de talento humano, porque son los servidores quienes producen, radican y archivan los documentos en el ejercicio de sus funciones dentro de la entidad.',
@@ -80,7 +80,7 @@ P = [
 
  (2,
   'La oficina de control interno realiza una auditoría y formula un hallazgo: en varias diligencias los registros se diligenciaron de forma incompleta. Un compañero propone responder que el hallazgo «no aplica» porque las pruebas sí se practicaron bien, y otro sugiere corregir esos registros ahora y dar el asunto por terminado sin más análisis. El plazo para responder la auditoría vence en una semana y el jefe advierte que el mismo hallazgo se repitió en las dos vigencias anteriores sin que nadie analizara por qué.',
-  '¿Cuál es el tratamiento correcto del hallazgo?',
+  'El mismo hallazgo se repitió en las dos vigencias anteriores sin que nadie analizara por qué, y el plazo para responder vence en una semana. ¿Cuál es el tratamiento correcto del hallazgo?',
   ['Responder que el hallazgo no aplica, acreditando con los informes técnicos que las pruebas se practicaron correctamente, de modo que el defecto formal carece de efectos prácticos.',
    'Corregir de inmediato los registros incompletos y cerrar el hallazgo, porque una vez subsanado el defecto desaparece la causa que originó la observación de la auditoría interna.',
    'Analizar la causa, formular una acción correctiva en un plan de mejoramiento con responsable y plazo, ejecutarla y verificar su eficacia, además de corregir los registros afectados.',
@@ -90,7 +90,7 @@ P = [
 
  (0,
   'En una discusión sobre el control interno, un integrante del equipo afirma que «el control interno lo ejerce la oficina de control interno y nadie más», y otro sostiene que es responsabilidad de la Contraloría. El jefe recuerda que la Ley 87 de 1993 define quién responde por el sistema y pide una explicación clara, porque el tema suele aparecer en la prueba. La discusión surge porque la entidad recibió una observación sobre el funcionamiento de su sistema de control interno y el jefe quiere que el equipo sepa a quién corresponde cada papel.',
-  '¿Quién es responsable del control interno en una entidad?',
+  'La entidad recibió una observación sobre el funcionamiento de su sistema de control interno y en la mesa se atribuye la responsabilidad a la oficina de control interno o a la Contraloría. Conforme a la Ley 87 de 1993, ¿quién responde por el sistema?',
   ['Es responsabilidad de la entidad y, en particular, de su representante legal; cada servidor lo aplica en su trabajo y la oficina de control interno evalúa de manera independiente su funcionamiento.',
    'Es responsabilidad exclusiva de la oficina de control interno, que diseña los controles, los ejecuta y responde por su efectividad ante los órganos de control externos de la entidad.',
    'Es responsabilidad de la Contraloría General de la República, que ejerce el control interno sobre las entidades vigiladas mediante auditorías periódicas a su gestión y a sus recursos.',
@@ -100,7 +100,7 @@ P = [
 
  (3,
   'El equipo revisa el modelo de las tres líneas de defensa y surge la pregunta de dónde se ubica un técnico que practica pruebas y diligencia registros. Un integrante dice que está en la tercera línea «porque genera evidencia para las auditorías» y otro, que está por fuera del modelo porque su trabajo es misional y no de control. La pregunta surge en una capacitación sobre el modelo de control y el facilitador advierte que suele formularse en las pruebas con opciones que confunden ejecución con evaluación.',
-  '¿En qué línea de defensa se ubica y por qué?',
+  'El facilitador advierte que la pregunta suele formularse con opciones que confunden ejecución con evaluación, y en la mesa sitúan al técnico en la tercera línea o fuera del modelo. ¿En qué línea de defensa se ubica y por qué?',
   ['En la tercera línea, porque la evidencia que produce es la que utilizan las auditorías internas y externas para evaluar la gestión de la dependencia durante el período correspondiente.',
    'Por fuera del modelo, dado que las líneas de defensa se refieren a actividades de control y no a la ejecución de labores misionales como la práctica de pruebas técnicas en una diligencia.',
    'En la segunda línea, porque al diligenciar registros y verificar que la información quede completa cumple una función de supervisión sobre el trabajo de las demás dependencias.',
@@ -110,7 +110,7 @@ P = [
 
  (1,
   'Al revisar el procedimiento interno de una actuación técnica, usted detecta que el documento vigente describe un paso que ya no corresponde a la práctica real, porque la herramienta que menciona fue reemplazada hace meses. Un compañero propone seguir haciendo lo que se hace en la práctica y «no complicarse con el papel», y otro, seguir el procedimiento al pie de la letra aunque la herramienta no exista.',
-  '¿Cuál es la actuación correcta dentro del sistema de gestión?',
+  'El procedimiento vigente describe un paso con una herramienta reemplazada hace meses, y en el equipo proponen ignorar el papel o seguirlo al pie de la letra aunque la herramienta no exista. ¿Cuál es la actuación correcta dentro del sistema de gestión?',
   ['Seguir la práctica real sin actualizar el documento, porque el procedimiento escrito es una referencia orientadora y lo importante es que el resultado técnico sea correcto y oportuno.',
    'Aplicar el procedimiento en lo que sigue vigente, reportar la desactualización por el canal previsto y proponer su actualización, dejando constancia de cómo se realizó la actividad mientras tanto.',
    'Seguir el procedimiento al pie de la letra aunque la herramienta ya no exista, porque apartarse de un documento vigente constituye un incumplimiento que puede generar un hallazgo de auditoría.',
@@ -120,7 +120,7 @@ P = [
 
  (2,
   'La entidad debe reportar anualmente información sobre su desempeño institucional. Un integrante del equipo afirma que ese reporte «lo hace la oficina de planeación y no afecta a nadie más» y otro sostiene que se trata de una auditoría de la Contraloría sobre la gestión de la entidad. El jefe aclara que de esos resultados salieron los últimos planes de mejora de la dependencia, incluidos los que obligaron a ajustar los formatos de las diligencias técnicas.',
-  '¿Qué es ese reporte y qué relación tiene con el trabajo de la dependencia?',
+  'De esos resultados salieron los últimos planes de mejora de la dependencia, incluidos los que obligaron a ajustar los formatos de las diligencias técnicas. ¿Qué es ese reporte y qué relación tiene con el trabajo de la dependencia?',
   ['Es una auditoría de la Contraloría General de la República sobre la gestión institucional, cuyo resultado determina la calificación fiscal de la entidad para la vigencia evaluada.',
    'Es un informe interno de la oficina de planeación sin incidencia en las dependencias técnicas, que se utiliza únicamente para la formulación del plan de acción del año siguiente.',
    'Es el FURAG, el instrumento con el que se mide el desempeño institucional frente al MIPG; sus resultados orientan los planes de mejora y, por tanto, sí alcanzan a cada dependencia.',
@@ -130,7 +130,7 @@ P = [
 
  (0,
   'En una reunión se discute la diferencia entre un proceso, un procedimiento, un formato y un indicador. Un integrante sostiene que «son sinónimos» y otro, que el indicador es lo mismo que la meta. El jefe pide una explicación precisa porque la dependencia está documentando su trabajo técnico y necesita nombrar bien cada cosa. La dependencia está documentando su trabajo técnico para una revisión próxima y el jefe advierte que usar mal los términos genera confusión en la auditoría y en los informes.',
-  '¿Cuál es la distinción correcta?',
+  'La dependencia está documentando su trabajo técnico para una revisión próxima y usar mal los términos genera confusión en la auditoría y en los informes. ¿Cuál es la distinción correcta entre proceso, procedimiento, formato e indicador?',
   ['El proceso es el conjunto de actividades que transforma entradas en resultados; el procedimiento detalla cómo se hace; el formato recoge la evidencia; y el indicador mide el comportamiento del proceso.',
    'El proceso y el procedimiento son sinónimos, mientras el formato es el documento donde se escribe el resultado y el indicador es la meta que la dependencia se propone alcanzar en la vigencia.',
    'El procedimiento es más amplio que el proceso porque incluye varias actividades, el formato es un requisito de archivo y el indicador corresponde al resultado final obtenido en el período.',
@@ -140,7 +140,7 @@ P = [
 
  (3,
   'Al preparar una diligencia, el equipo identifica que existe el riesgo de que un elemento recaudado se dañe durante el traslado. Un integrante propone no registrar ese riesgo «para no alarmar» y otro, registrarlo pero sin definir controles, porque «si se daña, se repite la diligencia». La diligencia se realizará en otro municipio, con traslado por carretera de varias horas, y ya hubo un antecedente de elementos afectados por humedad en una actuación anterior.',
-  '¿Cómo debe tratarse ese riesgo dentro del sistema de gestión?',
+  'El traslado es por carretera de varias horas a otro municipio y ya hubo elementos afectados por humedad en una actuación anterior. ¿Cómo debe tratarse ese riesgo dentro del sistema de gestión?',
   ['No debe registrarse, porque los riesgos del sistema de gestión se refieren a la planeación institucional y no a las contingencias materiales que puedan ocurrir durante una diligencia técnica.',
    'Debe registrarse pero sin definir controles, ya que la materialización del riesgo se resuelve repitiendo la actuación y no requiere medidas preventivas adicionales por parte del equipo.',
    'Debe trasladarse a la oficina de control interno para que ella defina los controles aplicables, pues la administración de riesgos es una competencia exclusiva de la tercera línea de defensa.',
@@ -150,7 +150,7 @@ P = [
 
  (1,
   'Un compañero sostiene que el MECI «desapareció cuando salió el MIPG» y otro, que son dos sistemas paralelos que la entidad debe mantener por separado, con auditorías distintas. El jefe pide claridad porque ambos conceptos aparecen en la prueba y en los documentos internos de la entidad. La discusión aparece al revisar un documento interno que menciona los dos modelos y el jefe advierte que esa confusión suele aparecer en las preguntas sobre sistemas de gestión.',
-  '¿Cuál es la relación entre el MIPG y el MECI?',
+  'La discusión surge al revisar un documento interno que menciona los dos modelos, y esa confusión suele aparecer en las preguntas sobre sistemas de gestión. ¿Cuál es la relación entre el MIPG y el MECI?',
   ['El MECI desapareció con la expedición del MIPG, de modo que las referencias al modelo de control interno en documentos internos corresponden a una etapa ya superada de la gestión pública.',
    'El MECI se mantiene como el modelo de control interno y quedó articulado dentro del MIPG como su dimensión de control interno, de modo que no son sistemas paralelos sino integrados.',
    'Son dos sistemas paralelos e independientes que la entidad debe mantener por separado, con planes, auditorías e informes propios, según lo disponen las normas que los regulan.',
@@ -160,7 +160,7 @@ P = [
 
  (2,
   'En una auditoría interna se pregunta cómo demuestra la dependencia que una diligencia se realizó conforme al procedimiento. El responsable responde que «todos saben cómo se hace» y que el equipo tiene experiencia suficiente. El auditor insiste en que necesita algo más que la afirmación. El auditor advierte que, sin respaldo documental, la observación quedará como hallazgo y la dependencia deberá formular un plan de mejoramiento en los próximos quince días.',
-  '¿Qué es lo que la auditoría está pidiendo?',
+  'Sin respaldo documental la observación quedará como hallazgo y la dependencia deberá formular un plan de mejoramiento en quince días, y el responsable contesta que todos saben cómo se hace. ¿Qué es lo que la auditoría está pidiendo?',
   ['Un certificado de competencias del personal que participó en la diligencia, que acredite la formación técnica y la experiencia de cada integrante del equipo en el procedimiento aplicado.',
    'Una declaración escrita del jefe de la dependencia en la que conste que el procedimiento se cumplió, suficiente como respaldo documental frente a cualquier revisión posterior de la actuación.',
    'La evidencia objetiva: los registros, actas, formatos y soportes que permiten verificar, sin depender de la memoria de nadie, que la actividad se ejecutó como estaba previsto.',
@@ -170,7 +170,7 @@ P = [
 
  (0,
   'La dependencia debe formular su plan de mejoramiento tras una auditoría. Un integrante propone redactar acciones generales como «mejorar la calidad de los registros» para cumplir rápido con el formato; otro sugiere copiar las acciones del plan del año anterior, que ya fue aprobado. El plan debe presentarse esta semana y la oficina de control interno ya advirtió que no aceptará acciones que no permitan verificar después si el problema dejó de repetirse.',
-  '¿Cómo debe formularse una acción correctiva para que sirva?',
+  'La oficina de control interno ya advirtió que no aceptará acciones que no permitan verificar después si el problema dejó de repetirse, y en la mesa proponen copiar el plan del año anterior. ¿Cómo debe formularse una acción correctiva para que sirva?',
   ['Debe atacar la causa identificada y ser concreta, con responsable, plazo y forma de verificar su eficacia, de modo que pueda comprobarse si el problema dejó de repetirse.',
    'Debe redactarse de manera general para cubrir varias situaciones posibles, de modo que la dependencia conserve flexibilidad frente a los distintos hallazgos que puedan presentarse.',
    'Debe reproducir las acciones aprobadas en vigencias anteriores, porque ya fueron validadas por la oficina de control interno y su formulación no generará observaciones nuevas.',
@@ -180,7 +180,7 @@ P = [
 
  (3,
   'Al cierre de la guía, el jefe pregunta al equipo por qué un técnico investigador debería interesarse en el sistema de gestión si su trabajo es practicar pruebas. Un integrante responde que no debería, porque son mundos distintos, y otro, que solo le interesa para responder la prueba del concurso. La pregunta cierra la jornada y el jefe quiere que cada integrante pueda explicarla con un ejemplo de su propio trabajo, porque también aparece en las pruebas del concurso.',
-  '¿Cuál es la conexión real entre el sistema de gestión y el trabajo técnico?',
+  'El jefe quiere que cada integrante pueda explicarlo con un ejemplo de su propio trabajo, y en la mesa se dice que el sistema de gestión y la práctica de pruebas son mundos distintos. ¿Cuál es la conexión real entre ambos?',
   ['No hay conexión real: el sistema de gestión organiza la administración de la entidad, mientras el trabajo técnico se rige por protocolos científicos ajenos a la lógica de la gestión pública.',
    'La conexión se limita a la prueba del concurso, porque en el ejercicio diario el técnico aplica manuales especializados y no los documentos del sistema de gestión de la entidad.',
    'La conexión es solo documental: el sistema aporta los formatos en los que se registran las actuaciones, sin incidir en la forma en que se planean o se ejecutan las diligencias técnicas.',

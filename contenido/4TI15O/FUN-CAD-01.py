@@ -132,7 +132,7 @@ QUIZ_INTRO = ('Responde estas 15 preguntas de juicio situacional, tipo prueba es
 P = [
  (1,
   'Usted recolecta un disco duro en una diligencia delegada. Al terminar, advierte que la bolsa de embalaje que llevaba no cierra bien y que el sello se despegó durante el traslado al vehículo. El elemento no salió de su vista en ningún momento y lo acompaña un compañero que puede dar fe de ello. Faltan veinte minutos para llegar a la Dirección y usted puede reembalarlo allí con material adecuado. El informe debe rendirse en tres días.',
-  '¿Cuál es la actuación correcta?',
+  'El elemento no salió de su vista, su compañero puede dar fe, faltan veinte minutos para llegar a la Dirección y allí puede reembalarlo con material adecuado. ¿Cuál es la actuación correcta frente a esa novedad?',
   ['Reembalar el elemento al llegar a la Dirección y no mencionar el incidente, dado que el disco no salió de su vista y su compañero puede dar fe de que no hubo manipulación alguna.',
    'Dejar constancia escrita e inmediata del incidente —qué pasó, cuándo, quién estuvo presente, en qué estado quedó—, reembalar documentando el cambio e informarlo por el canal al competente.',
    'Devolver el disco duro a la dependencia de origen y solicitar una nueva delegación, porque un embalaje comprometido invalida de manera insubsanable la recolección ya practicada.',
@@ -142,7 +142,7 @@ P = [
 
  (3,
   'Al recibir un elemento para examinarlo, usted advierte que el rótulo tiene un número de identificación distinto al que figura en el registro de custodia que lo acompaña: uno termina en 47 y el otro en 41. El resto de los datos coincide. La dependencia dice que es «un error de digitación obvio» y que el elemento es sin duda el correcto. El examen técnico debe practicarse mañana. La discrepancia la advierte al recibir el elemento y el registro de custodia viene firmado por tres eslabones anteriores.',
-  '¿Qué corresponde hacer?',
+  'Un número termina en 47 y el otro en 41, el resto de los datos coincide, el registro viene firmado por tres eslabones anteriores y el examen es mañana. ¿Qué corresponde hacer?',
   ['Practicar el examen y consignar en el informe que existía una discrepancia menor entre el rótulo y el registro, dejando que el competente valore su incidencia al decidir el fondo.',
    'Corregir el registro de custodia para que coincida con el rótulo, que es la identificación física del elemento y prevalece sobre cualquier documento que lo acompañe.',
    'Devolver el elemento sin practicar el examen, porque una discrepancia en la identificación rompe la cadena de custodia de forma insubsanable y lo inutiliza como prueba.',
@@ -152,8 +152,8 @@ P = [
 
  (0,
   'Durante una diligencia usted debe recolectar doce documentos de distinta naturaleza y un dispositivo. El tiempo apremia porque la dependencia cierra. Un compañero propone embalar todo junto en una sola caja rotulada con un número y detallar el contenido después, en la Dirección, «porque así se gana una hora y el inventario queda igual de completo». Usted está solo con un compañero, la dependencia ya apagó las luces y el inventario todavía no se ha levantado.',
-  '¿Cuál es la actuación correcta?',
-  ['Individualizar y rotular cada elemento en el lugar, levantar el inventario allí mismo y dejar constancia de las condiciones en que se practicó la recolección.',
+  'La dependencia ya apagó las luces, el inventario no se ha levantado, usted está solo con un compañero y le proponen embalar todo junto y detallarlo después en la Dirección. ¿Cuál es la actuación correcta?',
+  ['Individualizar y rotular siempre cada elemento en el lugar, levantar el inventario allí mismo y dejar constancia de las condiciones en que se practicó la recolección.',
    'Embalar todo junto con un rótulo único y levantar el inventario detallado al llegar a la Dirección, dejando constancia de que se hizo así por el cierre de la dependencia.',
    'Recolectar solo el dispositivo, que es el elemento más relevante, y solicitar una nueva diligencia para los documentos cuando la dependencia esté disponible con más tiempo.',
    'Embalar todo junto, fotografiar el conjunto antes de cerrar la caja y usar esa fotografía como soporte del inventario que se levantará posteriormente en la Dirección.'],
@@ -162,7 +162,7 @@ P = [
 
  (2,
   'El elemento que usted recolectó debe quedar almacenado hasta que se practique el examen. El almacén de evidencia de la Dirección está lleno y el encargado propone guardarlo en un archivador de la oficina del grupo, que tiene llave y a la que acceden cuatro personas. El examen está programado para dentro de una semana y el elemento es un equipo de cómputo. El almacén de evidencia tiene lista de espera de tres días y el encargado insiste en que la solución es provisional.',
-  '¿Cuál es la actuación correcta?',
+  'El almacén de evidencia está lleno con lista de espera de tres días, el examen es dentro de una semana y el encargado propone un archivador de oficina al que acceden cuatro personas. ¿Cuál es la actuación correcta?',
   ['Aceptar la solución propuesta y anotar en el registro de custodia que el elemento quedó en el archivador de la oficina, con lo que la trazabilidad queda formalmente documentada.',
    'Llevar el equipo a su propio puesto de trabajo y custodiarlo personalmente hasta el examen, de modo que una sola persona responda por él durante toda la semana.',
    'Dejar constancia del problema de capacidad, informarlo por el canal y pedir instrucción, y no disponer por cuenta propia una ubicación que no garantiza acceso restringido ni trazabilidad.',
@@ -172,7 +172,7 @@ P = [
 
  (1,
   'Usted entrega un elemento a otro servidor para que lo traslade al laboratorio. Él tiene prisa, le dice que firma el registro de custodia «cuando vuelva» y se lleva el elemento. Usted conserva su copia del registro sin la firma de recepción. El laboratorio confirma por teléfono que el elemento llegó bien. El laboratorio queda en otra sede y usted no verá de nuevo a ese servidor hasta la próxima semana. Usted debe rendir el informe técnico el viernes y el elemento es clave para el resultado.',
-  '¿Qué debe hacer?',
+  'El servidor se llevó el elemento sin firmar la recepción, el laboratorio confirmó por teléfono que llegó bien, usted no lo verá hasta la próxima semana y el informe se rinde el viernes. ¿Qué debe hacer?',
   ['Nada adicional: la confirmación telefónica del laboratorio acredita que el elemento llegó y que el traslado se cumplió sin novedades durante el trayecto.',
    'Dejar constancia escrita de que el elemento se entregó sin la firma de recepción, identificando a quién, cuándo y en qué estado, e informarlo por el canal al competente.',
    'Firmar usted mismo la casilla de recepción indicando el nombre del servidor que se llevó el elemento, para que el registro de custodia quede completo y sin espacios en blanco.',
@@ -182,7 +182,7 @@ P = [
 
  (3,
   'En una diligencia usted toma fotografías de un elemento antes de recolectarlo. Al revisarlas en la Dirección, advierte que tres salieron desenfocadas y que no se distingue el detalle que justificaba el registro fotográfico. El elemento ya está embalado y sellado, con su rótulo, y el examen está programado para mañana. Usted conserva la tarjeta de memoria con todas las imágenes y el embalaje está sellado desde la diligencia de ayer.',
-  '¿Cuál es la actuación correcta?',
+  'Tres fotografías salieron desenfocadas y no se distingue el detalle que justificaba el registro, el elemento ya está sellado desde ayer y el examen es mañana. ¿Cuál es la actuación correcta?',
   ['Abrir el embalaje, repetir las fotografías y volver a sellar, dejando el registro fotográfico completo antes de que el examen técnico se practique al día siguiente.',
    'Usar fotografías de un elemento similar tomadas en otra diligencia, señalando en el informe que son ilustrativas del tipo de detalle que se pretendía registrar.',
    'No mencionar el problema, dado que el elemento está correctamente embalado y rotulado y el examen técnico permitirá documentar el detalle con mejor calidad que una fotografía.',
@@ -192,7 +192,7 @@ P = [
 
  (2,
   'Le entregan un teléfono móvil encendido y con la pantalla desbloqueada, hallado durante una diligencia. El despacho quiere saber si contiene unas comunicaciones concretas. Un compañero le dice que revise el contenido ahora, «aprovechando que está desbloqueado, porque si se bloquea ya no se podrá entrar». No hay autorización para examinar comunicaciones y su delegación se refiere a asegurar el dispositivo. Hay otras personas presentes en el lugar, el acta sigue abierta y el despacho espera el informe para el viernes.',
-  '¿Qué corresponde hacer?',
+  'El teléfono está encendido y desbloqueado, su delegación se refiere solo a asegurarlo, no hay autorización para examinar comunicaciones, hay otras personas presentes y el acta sigue abierta. ¿Qué corresponde hacer?',
   ['Revisar el contenido aprovechando el estado del dispositivo y documentar con precisión lo hallado, dado que la delegación de asegurar comprende verificar qué es lo que se asegura.',
    'Fotografiar las pantallas visibles sin navegar por el dispositivo, de modo que quede registro del contenido a la vista sin que ello constituya un examen de las comunicaciones.',
    'Asegurar el dispositivo conforme a lo delegado, documentando el estado en que se halló, sin examinar su contenido, e informar la situación al competente para que disponga.',
@@ -202,7 +202,7 @@ P = [
 
  (0,
   'Al levantar el inventario de los elementos recolectados, usted advierte que el número de folios de un expediente no coincide con la foliación que trae: el documento dice 212 folios y usted cuenta 209. La dependencia que lo entrega no sabe explicarlo. La diligencia está por cerrarse y hay cinco personas presentes. Es su primera diligencia en esa dependencia y nadie allí recuerda quién folió el expediente ni cuándo. El despacho espera el inventario esta misma tarde para evaluar el expediente.',
-  '¿Cuál es la actuación correcta?',
+  'El documento dice 212 folios y usted cuenta 209, nadie en la dependencia recuerda quién folió el expediente, hay cinco personas presentes y el despacho espera el inventario esta tarde. ¿Cuál es la actuación correcta?',
   ['Consignar en el acta la discrepancia exacta —lo que dice la foliación y lo que arroja el conteo—, dejar constancia de lo manifestado por la dependencia y hacerla firmar por los presentes.',
    'Refoliar el expediente con el número real de folios antes de recolectarlo, de modo que el inventario y el documento queden coherentes al momento de ingresar a custodia.',
    'Recolectar el expediente consignando el número que trae la foliación, por ser el dato oficial, y verificar el conteo con más calma en la Dirección antes de rendir el informe.',
@@ -212,7 +212,7 @@ P = [
 
  (1,
   'Usted practica el examen técnico de un elemento y debe abrir el embalaje sellado. Está solo en el laboratorio de la Dirección y el procedimiento no exige la presencia de un segundo servidor. El examen durará dos días y el elemento quedará en el laboratorio esa noche. Es la primera vez que practica un examen que se extiende más de una jornada y el laboratorio queda cerrado con llave. Nadie más del grupo está en la sede a esa hora y el procedimiento no prevé el caso.',
-  '¿Qué debe documentar?',
+  'Está solo en el laboratorio, el procedimiento no exige un segundo servidor ni prevé el examen de dos días, el elemento quedará allí esa noche y nadie más está en la sede. ¿Qué debe documentar?',
   ['Basta consignar el resultado del examen en el informe técnico, ya que la apertura del embalaje es un acto interno del procedimiento que no modifica la cadena de custodia del elemento.',
    'La apertura con fecha y hora, el estado del sello y del embalaje al abrirlo, lo que se hizo, y las condiciones en que quedó el elemento durante la noche, con el nuevo sellado.',
    'Únicamente la fecha de apertura y la de cierre del examen, porque el detalle del estado del embalaje corresponde al momento de la recolección y no al de la práctica de la prueba.',
@@ -222,7 +222,7 @@ P = [
 
  (3,
   'El competente ordena devolver a la dependencia de origen unos elementos ya examinados. Al prepararlos, usted advierte que uno de ellos presenta un deterioro que no existía al recolectarlo: una carpeta tiene la cubierta doblada. El examen no explica ese deterioro y no afecta el contenido ni el resultado consignado. La orden de devolución llegó por escrito esta mañana y usted conserva el acta de recolección con el estado inicial.',
-  '¿Cuál es la actuación correcta?',
+  'El deterioro no existía al recolectar, el examen no lo explica y no afecta el resultado, usted conserva el acta de recolección con el estado inicial y la orden de devolución llegó esta mañana. ¿Cuál es la actuación correcta?',
   ['Devolverlo sin mencionarlo, dado que el deterioro es puramente externo, no afecta el contenido y no incide en el resultado técnico que ya fue consignado en el informe.',
    'Corregir el deterioro en lo posible antes de la devolución, de modo que el elemento regrese a la dependencia en condiciones equivalentes a las de su recolección.',
    'Suspender la devolución hasta establecer quién causó el deterioro, para que la entrega no se haga sin que esa responsabilidad quede previamente determinada en el expediente.',
@@ -232,7 +232,7 @@ P = [
 
  (2,
   'La dependencia que solicitó el apoyo le pide que le entregue directamente los elementos ya examinados, sin pasar por el procedimiento de egreso de la Dirección, porque los necesita para una diligencia de mañana. Le dice que firma lo que haga falta y que así se ahorra un día. Usted tiene el informe listo y los elementos embalados y rotulados. La diligencia de la dependencia es a primera hora de mañana y el procedimiento de egreso toma un día hábil.',
-  '¿Qué corresponde hacer?',
+  'La diligencia de la dependencia es a primera hora de mañana, el procedimiento de egreso toma un día hábil y le ofrecen firmar lo que haga falta para ahorrarlo. ¿Qué corresponde hacer?',
   ['Entregarlos contra firma en ese momento y registrar el egreso en el sistema al día siguiente, de modo que la urgencia se atienda sin que la trazabilidad se pierda definitivamente.',
    'Negarse a entregarlos y no dejar registro de la solicitud, porque una petición que se aparta del procedimiento no debería quedar documentada en el expediente de la actuación.',
    'Tramitar el egreso conforme al procedimiento, informar la urgencia por el canal para que se priorice, y dejar constancia de la solicitud recibida y de cómo se atendió.',
@@ -242,9 +242,9 @@ P = [
 
  (1,
   'Durante el traslado de unos elementos, el vehículo de la Dirección sufre una avería y usted debe esperar dos horas en la vía. Los elementos permanecen en el baúl, sellados, y usted no se separa del vehículo. Al llegar, todo está en orden aparente y nadie pregunta por el retraso. Usted viajaba solo con el conductor y la avería ocurrió en una vía con tránsito, a la vista de otros vehículos. Los elementos deben entregarse hoy mismo al almacén de evidencia de la Dirección.',
-  '¿Debe documentarlo?',
+  'Los elementos permanecieron sellados en el baúl, usted no se separó del vehículo, la avería ocurrió a la vista de otros vehículos y nadie pregunta por el retraso. ¿Debe documentarlo y cómo?',
   ['No: los elementos permanecieron sellados y bajo su control durante todo el tiempo, de modo que la cadena no sufrió interrupción alguna que deba quedar registrada.',
-   'Sí: debe dejar constancia del tiempo, el lugar, la causa y las condiciones en que permanecieron los elementos, e informarlo, aunque no haya indicio de alteración alguna.',
+   'Sí: debe dejar siempre constancia del tiempo, el lugar, la causa y las condiciones en que permanecieron los elementos, e informarlo, aunque no haya indicio de alteración alguna.',
    'Solo si al llegar se advierte alguna alteración en el estado de los elementos o en los sellos, porque de lo contrario se estaría documentando un hecho sin ninguna consecuencia.',
    'Solo en su libreta de campo, para tener el dato disponible si el retraso llegara a ser cuestionado durante la contradicción de la prueba en el proceso disciplinario.'],
   'La trazabilidad documenta el recorrido completo, no solo los incidentes con consecuencias visibles. Un intervalo no explicado es, después, un espacio para la duda; un intervalo explicado es simplemente un hecho registrado.',
@@ -252,8 +252,8 @@ P = [
 
  (0,
   'Un compañero le comenta que, en su grupo, el registro de custodia se diligencia al final de la jornada «de corrido», con todos los movimientos del día, porque hacerlo en el momento de cada traspaso «retrasa mucho las diligencias». Le propone que usted haga lo mismo para no quedarse atrás con la carga de trabajo asignada. Su grupo tiene cuatro apoyos simultáneos esta semana y nadie ha observado nunca esa práctica en la dependencia.',
-  '¿Cuál es la precisión correcta?',
-  ['El registro se diligencia en el momento de cada traspaso: hacerlo después, de memoria, convierte el documento en una reconstrucción y le quita el valor que justifica su existencia.',
+  'Su grupo tiene cuatro apoyos simultáneos esta semana, nadie ha observado nunca esa práctica en la dependencia y el compañero le propone diligenciar el registro al final de la jornada. ¿Cuál es la precisión correcta?',
+  ['El registro se diligencia siempre en el momento de cada traspaso: hacerlo después, de memoria, convierte el documento en una reconstrucción y le quita el valor que justifica su existencia.',
    'Es admisible si al final de la jornada se consignan todos los movimientos con sus horas reales, ya que lo relevante es que la información quede completa y no cuándo se escribe.',
    'Es admisible cuando la carga de trabajo lo justifica, siempre que se deje constancia de que el registro se diligenció de manera diferida por razones operativas de la dependencia.',
    'Es indiferente: lo que acredita la custodia es el rótulo del elemento y no el registro, que cumple una función meramente administrativa de control interno de la dependencia.'],
@@ -262,7 +262,7 @@ P = [
 
  (3,
   'Le piden apoyar una diligencia donde se recolectarán elementos de los que usted no conoce el tratamiento técnico adecuado: son de una naturaleza que nunca ha manipulado y sabe que un manejo incorrecto puede alterarlos de modo irreversible. En el grupo nadie más está disponible y la diligencia es mañana. Es su primer mes en la Dirección y el jefe dio por sentado que usted podía asumir la diligencia sin dificultad. La dependencia ya confirmó la diligencia y no hay margen para reprogramarla esta semana.',
-  '¿Cuál es la conducta correcta?',
+  'Es su primer mes, el jefe dio por sentado que usted podía asumirla, la dependencia ya confirmó la diligencia de mañana, nadie más está disponible y un manejo incorrecto alteraría los elementos de modo irreversible. ¿Cuál es la conducta correcta?',
   ['Practicarla aplicando el procedimiento general de recolección, que es común a cualquier tipo de elemento, y consignar en el acta que era la primera vez que manipulaba ese material.',
    'Practicarla y pedir después a un compañero con experiencia que revise el estado del elemento, de modo que un eventual error de manipulación pueda detectarse antes del examen.',
    'Negarse a participar y dejar constancia de que no domina el tratamiento técnico, para que la responsabilidad por el aplazamiento recaiga en quien programó la diligencia.',
@@ -272,7 +272,7 @@ P = [
 
  (2,
   'Faltan seis días para la prueba escrita. En los simulacros de este bloque usted acierta cuando la pregunta describe un error evidente, pero falla cuando las opciones proponen soluciones que «arreglan» el problema: corregir un registro, reembalar, refoliar, completar un dato que se conoce. Su registro muestra ese patrón en cinco de los últimos ocho casos. Lleva un registro de los simulacros resueltos y puede ver exactamente qué opción eligió cada vez que falló.',
-  '¿Cuál es la mejor manera de corregirlo?',
+  'Su registro muestra ese patrón en cinco de los últimos ocho casos: falla cuando las opciones proponen arreglar el problema —corregir un registro, reembalar, refoliar, completar un dato—. ¿Cuál es la mejor manera de corregirlo?',
   ['Memorizar los pasos del procedimiento de cadena de custodia en orden, porque conocer la secuencia completa permite identificar enseguida cuál de ellos se omitió en cada caso planteado.',
    'Resolver más simulacros de este bloque hasta que la intuición mejore, dejando el repaso del procedimiento para los últimos días antes de presentar la prueba escrita.',
    'Aplicar una regla única: ante cualquier anomalía, lo que corresponde es documentarla y ponerla en conocimiento, nunca repararla por cuenta propia. La reparación silenciosa siempre es el distractor.',
