@@ -1169,9 +1169,42 @@ const feedbacks={
 14:{ok:'Correcto. El <strong>artículo 125</strong> establece el <strong>mérito</strong> como criterio de ingreso, y los factores y sus puntajes son los que la <strong>convocatoria</strong> fije: esa es la regla del juego y está publicada. Usted orienta, indica dónde consultar y radica lo que la persona quiera presentar.',no:'Afirmar un puntaje que la convocatoria no prevé crea una expectativa falsa. Negarse a orientar en el punto de atención incumple el deber de atención. Y advertirle que preguntar podría verse como un intento de trato preferente es tratar como sospechosa una pregunta legítima.'},
 };
 let respondidas=0,aciertos=0;
-preguntas.forEach((preg,idx)=>{const correcta=parseInt(preg.dataset.correct);const opciones=preg.querySelectorAll('.opcion');const fb=preg.querySelector('.feedback');opciones.forEach((op,oi)=>{op.addEventListener('click',()=>{if(op.classList.contains('bloqueada'))return;opciones.forEach(o=>o.classList.add('bloqueada'));if(oi===correcta){op.classList.add('correcta');fb.className='feedback show ok';fb.textContent=feedbacks[idx].ok;aciertos++}else{op.classList.add('incorrecta');opciones[correcta].classList.add('correcta');fb.className='feedback show no';fb.textContent=feedbacks[idx].no}respondidas++;if(respondidas===preguntas.length){document.getElementById('aciertos').textContent=aciertos;const r=document.getElementById('resultado');r.classList.add('show');document.getElementById('msg-resultado').textContent=aciertos>=9?'¡Excelente! Dominas el ordenamiento territorial a nivel de prueba.':aciertos>=9?'Buen nivel. Repasa los módulos donde fallaste para afinar los límites de la vigilancia.':'Necesitas repasar. Vuelve al Desarrollo y estudia la organización territorial, la Ley 388, la LOOT, la clasificación del suelo y los determinantes ambientales.'}})})});
+preguntas.forEach((preg,idx)=>{const correcta=parseInt(preg.dataset.correct);const opciones=preg.querySelectorAll('.opcion');const fb=preg.querySelector('.feedback');opciones.forEach((op,oi)=>{op.addEventListener('click',()=>{if(op.classList.contains('bloqueada'))return;opciones.forEach(o=>o.classList.add('bloqueada'));if(oi===correcta){op.classList.add('correcta');fb.className='feedback show ok';fb.textContent=feedbacks[idx].ok;aciertos++}else{op.classList.add('incorrecta');opciones[correcta].classList.add('correcta');fb.className='feedback show no';fb.textContent=feedbacks[idx].no}respondidas++;if(respondidas===preguntas.length){document.getElementById('aciertos').textContent=aciertos;const r=document.getElementById('resultado');r.classList.add('show');document.getElementById('msg-resultado').textContent=aciertos>=9?'¡Excelente! Dominas constitución Política aplicada a la función pública y al empleo a nivel de prueba.':aciertos>=9?'Buen nivel. Repasa los módulos donde fallaste para afinar los detalles que la prueba suele castigar.':'Necesitas repasar. Vuelve al Desarrollo y estudia de nuevo constitución Política aplicada a la función pública y al empleo.'}})})});
 function reiniciar(){respondidas=0;aciertos=0;document.getElementById('resultado').classList.remove('show');preguntas.forEach(p=>{p.querySelectorAll('.opcion').forEach(o=>{o.classList.remove('correcta','incorrecta','bloqueada')});p.querySelector('.feedback').className='feedback'})}
-document.querySelectorAll('.checkpoint').forEach(cp=>{const correcta=parseInt(cp.dataset.correcta);const fb=cp.querySelector('.cp-fb');cp.querySelectorAll('.cp-op').forEach((op,i)=>{op.addEventListener('click',()=>{if(cp.classList.contains('resuelto'))return;cp.classList.add('resuelto');cp.querySelectorAll('.cp-op').forEach(o=>o.style.pointerEvents='none');if(i===correcta){op.classList.add('ok');}else{op.classList.add('no');cp.querySelectorAll('.cp-op')[correcta].classList.add('ok');}fb.classList.add('show');});});});
+/* Puntos de control · manejador tolerante a los marcados de todas las bases.
+   Las guías se armaron desde bases distintas y conviven cinco marcados: las
+   opciones son un div.cp-op o un button.cp-opt, y la correcta
+   se señala con data-correcta en el contenedor, o con data-ok="1" o
+   data-ans="1" en la opción. El manejador anterior solo entendía
+   .cp-op + data-correcta: de 308 puntos de control de los dos cursos, 274
+   quedaban muertos (sin reaccionar) o lanzaban un TypeError al pulsar,
+   porque querySelectorAll('.cp-op')[NaN] es undefined. */
+document.querySelectorAll('.checkpoint').forEach(cp=>{
+  const ops=Array.prototype.slice.call(cp.querySelectorAll('.cp-op,.cp-opt'));
+  if(!ops.length)return;
+  const fb=cp.querySelector('.cp-fb');
+  let correcta=parseInt(cp.dataset.correcta);
+  if(isNaN(correcta))correcta=ops.findIndex(o=>o.dataset.ok==='1'||o.dataset.ans==='1');
+  if(!(correcta>=0&&correcta<ops.length))return;   // inerte antes que roto
+  ops.forEach((op,i)=>{
+    op.style.cursor='pointer';
+    op.addEventListener('click',()=>{
+      if(cp.classList.contains('resuelto'))return;
+      cp.classList.add('resuelto');
+      ops.forEach(o=>{o.style.pointerEvents='none'});
+      if(i===correcta){op.classList.add('ok')}
+      else{op.classList.add('no');ops[correcta].classList.add('ok')}
+      if(fb){
+        if(!fb.textContent.trim()){
+          const exp=op.dataset.exp||ops[correcta].dataset.exp||'';
+          fb.textContent=(i===correcta?'\u2705 ':'\u274c ')+(exp||(i===correcta
+            ?'Respuesta correcta.':'Revisa la opci\u00f3n marcada como correcta.'));
+        }
+        fb.classList.add('show');
+      }
+    });
+  });
+});
 </script>
 
 </body>
