@@ -227,6 +227,24 @@ SEC = aplicar_todas(SEC, [
     ('Resolución 243 de 2026', 'Resolución 212 de 2026'),
     ('288-2026', '257-2026'),
     ('Estatuto de Conciliación', 'marco normativo de Policía Judicial'),
+    # El módulo 9 de la base explica la ubicación en el Centro de Conciliación.
+    # Ese pasaje no se puede traducir con reemplazos sueltos: quedaba «te
+    # ubicas en el dependencias que soliciten apoyo técnico», hablando de
+    # audiencias de conciliación y del «conciliador designado», y una fila de
+    # tabla que decía «DNIE civil y comercial». Se sustituye completo por la
+    # ubicación real del empleo 4TI-15: la DNIE, proceso Disciplinario.
+    ('<h4>Ejemplo: si te ubicas en el Centro de Conciliación en materia civil y comercial</h4>',
+     '<h4>Ejemplo: si te ubicas en la Dirección Nacional de Investigaciones Especiales</h4>'),
+    ('Si te ubican en el Centro de Conciliación civil y comercial de la PGN',
+     'Si te ubican en la Dirección Nacional de Investigaciones Especiales de la PGN'),
+    ('<p>Si, en cambio, te ubicas en el Centro de Conciliación en materia civil y comercial de la PGN, tu apoyo se orientará hacia la sustanciación de solicitudes de conciliación, la organización de las audiencias, el registro de actas y constancias, y el apoyo logístico y documental al conciliador designado. Aquí también aplica la misma lógica: el conciliador —que sí tiene una función decisoria propia dentro del trámite conciliatorio, avalando o no el acuerdo al que lleguen las partes— es quien ejerce esa función; tu apoyo es de sustanciación y organización del trámite, no de definición del contenido del acuerdo entre las partes.</p>',
+     '<p>El empleo <strong>4TI-15</strong> que ofrece la convocatoria <strong>257-2026</strong> está ubicado en la <strong>Dirección Nacional de Investigaciones Especiales</strong>, dentro del proceso <strong>Disciplinario</strong>. Allí tu apoyo se orienta a la práctica de pruebas técnicas y técnico-científicas por delegación, al aseguramiento y la <strong>cadena de custodia</strong> de los elementos materiales probatorios, al levantamiento de actas e inventarios en las diligencias y a la rendición de <strong>informes técnicos</strong>. Aquí aplica exactamente la misma lógica de frontera: el <strong>servidor competente</strong> que conoce de la actuación —el que te delegó la prueba— es quien <mark>valora y decide</mark>; tu apoyo es de <strong>recolección, documentación y descripción técnica</strong>, nunca de calificación jurídica del hecho.</p>\\n      <p>Y si, por necesidades del servicio, llegaras a ser reubicado en otra dependencia, lo que cambia es el <strong>tema</strong> de los documentos que proyectas, nunca la <strong>naturaleza</strong> de tu rol: sigues siendo apoyo técnico bajo la supervisión de quien tiene la competencia decisoria. Esa es la idea que la prueba evalúa una y otra vez.</p>'),
+    ('<tr><td>Centro de Conciliación civil y comercial</td><td>Solicitudes, actas, constancias de audiencia</td><td>El conciliador designado</td></tr>',
+     '<tr><td><strong>Dirección Nacional de Investigaciones Especiales</strong> (tu ubicación)</td><td>Actas de diligencia, inventarios, registros de cadena de custodia, informes técnicos</td><td>El servidor competente que delegó la prueba</td></tr>'),
+    ('<button class="cp-opt" data-ans="0">Pasas a tener autonomía decisoria plena sobre el acuerdo conciliatorio.</button>',
+     '<button class="cp-opt" data-ans="0">Pasas a tener autonomía decisoria plena sobre la valoración del material probatorio recolectado.</button>'),
+    ('un acta de conciliación en el Centro de Conciliación',
+     'un informe técnico en la Dirección Nacional de Investigaciones Especiales'),
     ('Centro de Conciliación en materia civil y comercial', 'dependencias que soliciten apoyo técnico'),
     ('Centro de Conciliación', 'DNIE'),
     ('apoyo en sustanciación', 'apoyo técnico'),

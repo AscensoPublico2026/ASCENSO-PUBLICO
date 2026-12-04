@@ -140,7 +140,17 @@ NORMAS = [
     (r'suprema direcci[óo]n del (?:Procurador|Ministerio P[úu]blico)', 'El A.L. 02 de 2015 reformó el art. 281 CP: el Defensor del Pueblo ejerce sus funciones de manera autónoma y es elegido por la Cámara de Representantes de terna del Presidente; la fórmula "bajo la suprema dirección del Procurador General" ya no está vigente para la Defensoría'),
     (r'Defensor(?:ía)? del Pueblo[^.;]{0,80}(?:elegid[oa]|elige)[^.;]{0,40}Senado', 'Desde el A.L. 02 de 2015 el Defensor del Pueblo lo elige la Cámara de Representantes, no el Senado'),
 ]
-ACLARA = re.compile(r'(?i)derog|sustitu|reemplaz|compilad|anterior|antigu|ya no|hoy|dej[óo] de|antes de|antes regía|históric|recopil|durante años|giró en torno|distractor|vigente hasta|régimen previo|transici')
+# Marcadores de que la guía ACLARA la vigencia de la norma que cita, o de que
+# la cita como la CREENCIA DE UN PERSONAJE del caso para corregirla después.
+# Lo segundo hace falta porque un caso bien escrito pone el error en boca de
+# un compañero («estudia con un material que cita la Ley 734»), y la
+# aclaración vive en las opciones, fuera de la ventana de 120 caracteres.
+ACLARA = re.compile(r'(?i)derog|sustitu|reemplaz|compilad|anterior|antigu|ya no|hoy|'
+                   r'dej[óo] de|antes de|antes regía|históric|recopil|durante años|'
+                   r'giró en torno|distractor|vigente hasta|régimen previo|transici|'
+                   r'material que cita|cuadernillo|sostiene que|afirma que|cree que|'
+                   r'un compañero|le dice que|insiste en que|est[áa] estudiando|'
+                   r'estudia con|circula entre|memorizaron|ha o[íi]do')
 
 def lint_normas(s):
     plano = txt(s); out = []
