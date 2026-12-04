@@ -173,7 +173,7 @@ P = [
   ['Son lo mismo en efecto jurídico: ambas trasladan íntegramente la competencia del funcionario que las otorga a quien las recibe, que pasa a actuar como titular de la actuación.',
    'La comisión habilita a practicar cualquier prueba del proceso, mientras la delegación de policía judicial se limita a las pruebas que el delegado considere necesarias para el caso.',
    'La diferencia es de jerarquía: la comisión se otorga a un superior y la delegación a un subalterno, pero el alcance de lo que cada uno puede hacer es exactamente el mismo.',
-   'La comisión (art. 152) encarga a otro servidor o a una personería una prueba determinada; la delegación habilita funciones de policía judicial para pruebas técnicas. Ambas son escritas y acotadas a lo encargado.'],
+   'La comisión (art. 152) encarga a otro servidor o a una personería una prueba determinada; la delegación habilita funciones de policía judicial para pruebas técnicas. Ambas son escritas y acotadas.'],
   'Son figuras distintas con un rasgo común decisivo: las dos son derivadas, escritas y acotadas. Ni el comisionado ni el delegado amplían el objeto de lo que se les encargó, y lo que exceda queda expuesto a inexistencia.',
   'Ninguna traslada la titularidad de la actuación, ninguna habilita a practicar «lo que se considere necesario», y la distinción no es de jerarquía sino de figura y de objeto.'),
 
@@ -200,7 +200,7 @@ P = [
  (0,
   'Usted practica una prueba técnica y, al apreciar el conjunto, advierte que de los hechos documentados se desprende con bastante claridad una conclusión sobre lo que ocurrió. No es un dato que haya medido: es una inferencia que extrae de tres hechos que sí midió. Un compañero le dice que la incluya «porque los indicios son prueba y el art. 149 los admite». El informe debe rendirse en dos días y los tres hechos están medidos, fotografiados y descritos en el acta.',
   'Los tres hechos están medidos, fotografiados y descritos en el acta, pero la conclusión es una inferencia que usted no midió, y le dicen que los indicios son prueba. ¿Cómo debe tratarse ese razonamiento en el informe?',
-  ['Consignar con precisión los tres hechos indicadores que usted acreditó y abstenerse de formular la inferencia: los indicios se tienen en cuenta al apreciar las pruebas, y esa apreciación es del competente.',
+  ['Consignar con precisión los tres hechos indicadores que acreditó y abstenerse de formular la inferencia: los indicios se tienen en cuenta al apreciar las pruebas, y esa apreciación es del competente.',
    'Incluir la inferencia en el informe como conclusión indiciaria, ya que el art. 149 admite expresamente los indicios como medio de prueba dentro del proceso disciplinario.',
    'Incluir la inferencia señalando que se formula con reserva, de modo que el competente disponga del razonamiento técnico sin que la conclusión condicione formalmente su decisión.',
    'Omitir tanto la inferencia como los hechos indicadores, porque mencionar hechos que sugieren una conclusión equivale a formularla de manera implícita en el documento técnico.'],

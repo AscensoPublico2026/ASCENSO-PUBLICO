@@ -187,7 +187,7 @@ P = [
   ['Lo integran únicamente la Procuraduría y la Defensoría del Pueblo, que actúan de manera independiente y sin relación funcional entre sí, mientras las personerías pertenecen a la administración municipal.',
    'Lo integran la Procuraduría, la Defensoría y las personerías, todas como dependencias de la PGN sometidas a la línea jerárquica directa del Procurador General en sus actuaciones diarias.',
    'Lo integran la Procuraduría y la Contraloría, por ser los dos órganos de control del Estado, mientras la Defensoría y las personerías cumplen funciones de promoción de derechos sin pertenecer a él.',
-   'Lo ejercen el Procurador General, el Defensor del Pueblo, los procuradores delegados y agentes y los personeros municipales y distritales, y cada uno conserva siempre su propia estructura y su jefe.'],
+   'Lo ejercen el Procurador General, el Defensor del Pueblo, los procuradores delegados y agentes y los personeros; la Defensoría y las personerías nunca son dependencias de la PGN y conservan su propio jefe.'],
   'El artículo 118 señala que el Ministerio Público lo ejercen el Procurador General, el Defensor del Pueblo, los procuradores delegados y agentes, y los personeros municipales. Integrar el Ministerio Público no los convierte en dependencias de la PGN: la Defensoría tiene su propio Defensor, que desde el Acto Legislativo 02 de 2015 ejerce sus funciones de manera autónoma (art. 281), y las personerías pertenecen a la estructura municipal.',
   'La Defensoría sí integra el Ministerio Público, las personerías no son dependencias de la PGN y la Contraloría no hace parte del Ministerio Público.'),
 
