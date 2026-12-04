@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _brenda import base, meta
 from _lib import aplicar_todas as _ap
 from _regimen import TODAS as _REGIMEN
+from _fugas import DIAN as _FUGAS
 
 META = meta(
     codigo='FUN-GTH-4TC17B-04',
@@ -50,6 +51,7 @@ MOD_PGN = '''
 '''
 
 SEC = base('guias/FUN-GHI-03-gestion-rendimiento-evaluacion-desempeno.html', MOD_PGN)
+SEC = _ap(SEC, _FUGAS, estricto=False)   # restos de la base de la DIAN
 
 SEC = _ap(SEC, _REGIMEN, estricto=False)   # carrera especial PGN, no CNSC
 
