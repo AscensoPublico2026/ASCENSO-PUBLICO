@@ -168,6 +168,19 @@ def generar(path):
     s = re.sub(r"<span id=\"aciertos\">0</span>/\d+", f'<span id="aciertos">0</span>/{len(P)}', s)
     s = re.sub(r'respondidas===\d+', f'respondidas==={len(P)}', s)
 
+    # Mensajes de la pantalla de resultado. El molde los traía incrustados con
+    # el texto de una guía de ordenamiento territorial («Dominas el ordenamiento
+    # territorial», «estudia la Ley 388, la LOOT, los determinantes
+    # ambientales») y se mostraban al terminar el simulacro en las 48 guías de
+    # los dos cursos. Ahora hablan de la materia de ESTA guía.
+    materia = M.get('materia') or M['titulo_doc']
+    materia = materia[0].lower() + materia[1:]
+    s = s.replace('{{MSG_ALTO}}', esc(f'¡Excelente! Dominas {materia} a nivel de prueba.'))
+    s = s.replace('{{MSG_MEDIO}}', esc('Buen nivel. Repasa los módulos donde fallaste '
+                                       'para afinar los detalles que la prueba suele castigar.'))
+    s = s.replace('{{MSG_BAJO}}', esc(f'Necesitas repasar. Vuelve al Desarrollo y '
+                                      f'estudia de nuevo {materia}.'))
+
     s = castellano(s)
     assert '{{' not in s, 'quedaron marcadores sin reemplazar: ' + str(set(re.findall(r'\{\{[A-Z]+\}\}', s)))
     carpeta = 'simulacro' if M.get('es_simulacro') else 'guias'
