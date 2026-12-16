@@ -370,6 +370,42 @@ export const PLANES_PLANTILLA: Record<string, PlanPlantilla> = {
     ],
   },
 
+  // Procuraduría General de la Nación — Profesional Universitario (3PU-15), Convocatoria 104-2026.
+  // Proceso Preventivo – Disciplinario · Procuradurías Delegadas, Regionales, Distritales y
+  // Provinciales de Instrucción · 100 cargos · Juan José Álvarez Peñaranda.
+  // Son 24 guías: no caben en 21 días con una por día, así que el plan va a 23, igual que el
+  // del Técnico Investigador. El día 1 lleva el par corto de siempre.
+  "pgn-profesional-3pu15-104": {
+    id: "pgn-profesional-3pu15-104",
+    nombre: "PGN · Profesional Universitario (3PU-15) Instrucción (Conv. 104-2026) — plan completo (23 días)",
+    guias: [
+      { codigo: "INTRO-00-PGN-3PU15J", dia: 1, orden: 0 },
+      { codigo: "ENT-PGN-3PU15J-01", dia: 1, orden: 1 },
+      { codigo: "GEN-01-PGN-3PU15J", dia: 2 },
+      { codigo: "GEN-02-PGN-3PU15J", dia: 3 },
+      { codigo: "GEN-03-PGN-3PU15J", dia: 4 },
+      { codigo: "3PU15J-COM-01", dia: 5 },
+      { codigo: "3PU15J-COM-02", dia: 6 },
+      { codigo: "3PU15J-COM-03", dia: 7 },
+      { codigo: "3PU15J-COM-04", dia: 8 },
+      { codigo: "FUN-PGN-3PU15J-01", dia: 9 },
+      { codigo: "FUN-CONST-3PU15J-01", dia: 10 },
+      { codigo: "FUN-DIS-3PU15J-01", dia: 11 },
+      { codigo: "FUN-DIS-3PU15J-02", dia: 12 },
+      { codigo: "FUN-PROB-3PU15J-01", dia: 13 },
+      { codigo: "FUN-DIS-3PU15J-03", dia: 14 },
+      { codigo: "FUN-VS-3PU15J-01", dia: 15 },
+      { codigo: "FUN-PREV-3PU15J-01", dia: 16 },
+      { codigo: "FUN-JUR-3PU15J-01", dia: 17 },
+      { codigo: "FUN-CONT-3PU15J-01", dia: 18 },
+      { codigo: "FUN-OT-3PU15J-01", dia: 19 },
+      { codigo: "FUN-HAC-3PU15J-01", dia: 20 },
+      { codigo: "FUN-FP-3PU15J-01", dia: 21 },
+      { codigo: "FUN-GDOC-3PU15J-01", dia: 22 },
+      { codigo: "SIM-PGN-3PU15J-001", dia: 23 },
+    ],
+  },
+
   // Procuraduría General de la Nación — Secretario Procuraduría (4SP-13), Convocatoria 283-2026.
   // Nivel Técnico · apoyo secretarial (trámite, notificaciones, archivo) — Carolina Rueda Rodríguez.
   "pgn-secretario-4sp13": {
