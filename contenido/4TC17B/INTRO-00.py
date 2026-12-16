@@ -80,7 +80,7 @@ SEC[2] = '''
       </tbody>
     </table>
   </div>
-  <p>En el análisis de requisitos se aplican las <strong>equivalencias entre estudios y experiencia</strong> del artículo 20 del Decreto Ley 262 de 2000. Los documentos deben acreditarse en la forma que señala el artículo 9 de la resolución que convoca el concurso: si un soporte no se aporta como la resolución lo exige, simplemente no se cuenta.</p>
+  <p>En el análisis de requisitos se aplican las <strong>equivalencias entre estudios y experiencia</strong> del artículo 20 del Decreto Ley 263 de 2000, que es el que fija los requisitos de los empleos de la entidad. Los documentos deben acreditarse en la forma que señala el artículo 9 de la resolución que convoca el concurso: si un soporte no se aporta como la resolución lo exige, simplemente no se cuenta.</p>
 
   <h3><span class="h3-chip">3</span> Las tres pruebas y cuánto pesa cada una</h3>
   <p>Esta es la información que más define tu estrategia, y conviene memorizarla con los números exactos <strong>de esta convocatoria</strong>, porque no son los mismos de otras convocatorias de la misma entidad.</p>

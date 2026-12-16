@@ -40,6 +40,14 @@ OTROS_CARGOS = [
     'Gestor III', 'Analista I', 'Analista II', 'Analista IV', 'Facilitador II',
 ]
 OTRAS_ENTIDADES = ['DIAN', 'Dirección de Impuestos y Aduanas']
+# Nombrar otra entidad es legítimo cuando la guía trata precisamente de la
+# vigilancia sobre ella: la guía de hacienda de las Delegadas para la Economía
+# cita a la DIAN entre las entidades cuya gestión fiscal se vigila, y reproduce
+# la falta gravísima que habla del régimen aduanero y cambiario. La excepción
+# se declara por archivo y por entidad, nunca en bloque.
+ENTIDADES_PERMITIDAS = {
+    r'hacienda-presupuesto-contabilidad': ['DIAN', 'Dirección de Impuestos y Aduanas'],
+}
 # requisitos que delatan otro cargo
 REQ_AJENOS = [
     'educación básica secundaria', 'bachiller', 'título profesional universitario',
@@ -79,7 +87,12 @@ def auditar(plan_id, ficha, hallazgos):
 
         # 1. dinero
         if salario:
-            for m in set(re.findall(r'\$\s?([0-9]{1,3}(?:[.,][0-9]{3})+)', txt)):
+            for mm in re.finditer(r'\$\s?([0-9]{1,3}(?:[.,][0-9]{3})+)', txt):
+                m = mm.group(1)
+                # «$8.000 millones» es el valor de un contrato en un caso, no
+                # un sueldo: la asignación básica nunca lleva escala detrás.
+                if re.match(r'\s*(?:mil\s+)?(?:millones|billones)', txt[mm.end():mm.end() + 20]):
+                    continue
                 if m.replace(',', '.') != salario:
                     hallazgos.append(('CRITICO', plan_id, nombre,
                         f'cifra de dinero ${m} — la asignación básica del cargo es ${salario}'))
@@ -110,6 +123,9 @@ def auditar(plan_id, ficha, hallazgos):
             if n:
                 hallazgos.append(('CRITICO', plan_id, nombre, f'menciona el cargo ajeno «{c}» ({n} vez/veces)'))
         for e in OTRAS_ENTIDADES:
+            if any(re.search(pa, nombre, re.I) and e in ents
+                   for pa, ents in ENTIDADES_PERMITIDAS.items()):
+                continue
             n = len(re.findall(r'\b' + re.escape(e) + r'\b', txt))
             if n:
                 hallazgos.append(('ALTO', plan_id, nombre, f'menciona la entidad ajena «{e}» ({n} vez/veces)'))
@@ -144,7 +160,11 @@ def auditar(plan_id, ficha, hallazgos):
                     'Conciliación', 'Gestión Documental', 'Financiero', 'Contractual',
                     'Jurídico', 'Tecnologías de la Información']
         if proc:
-            otros = [p for p in PROCESOS if p.lower() != proc.lower()]
+            # El proceso de la ficha puede ser compuesto («Preventivo – Disciplinario»):
+            # nombrar uno de sus componentes no es nombrar un proceso ajeno.
+            partes = {x.strip().lower() for x in re.split(r'[–\-/,]| y ', proc) if x.strip()}
+            partes.add(proc.lower())
+            otros = [p for p in PROCESOS if p.lower() not in partes]
             # Mencionar otro proceso de la entidad es contenido legítimo: la
             # guía explica la casa donde el aspirante va a trabajar. Solo es un
             # error cuando ATRIBUYE ese otro proceso al empleo del aspirante,

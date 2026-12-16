@@ -66,6 +66,19 @@ CONTRASTE = re.compile(
 # excepciones se declaran por archivo y por término, nunca en bloque: una
 # excepción amplia volvería inútil la auditoría.
 EXCEPCIONES = {
+    # La guía de hacienda de las Delegadas para la Economía cita literalmente
+    # la falta gravísima de «realizar actos tendientes a la evasión de impuestos
+    # o a la violación del régimen aduanero o cambiario», y nombra a la DIAN
+    # entre las entidades cuya gestión fiscal se vigila.
+    # La guía de Fuerza Pública trata el control de armas, municiones y
+    # explosivos: la incautación y el decomiso son sus figuras propias.
+    r'fuerza-publica': [r'decomis\w*', r'incautaci[óo]n\w*'],
+    r'hacienda-presupuesto-contabilidad': [
+        r'Estatuto Tributario', r'r[ée]gimen (?:aduanero|cambiario|tributario)',
+        r'\baduaner?[oa]s?\b', r'\baduanas?\b',
+        r'tributari[oa]s?', r'\bDIAN\b',
+        r'Direcci[óo]n de Impuestos y Aduanas', r'contribuyentes?',
+    ],
     r'compensacion-nomina|nomina-seguridad-social': [
         r'Estatuto Tributario', r'retenci[óo]n en la fuente', r'declaraci[óo]n de renta',
         r'\bUGPP\b', r'contribuyentes?',

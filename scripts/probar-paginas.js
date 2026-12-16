@@ -31,13 +31,19 @@ const AJENO = /ordenamiento territorial|Ley 388|LOOT|determinantes ambientales|c
       document.querySelectorAll('.section').forEach(s => s.classList.add('visible'));
 
       // --- puntos de control ---
+      // Dos familias de guías conviven: unas marcan el punto resuelto con la
+      // clase «resuelto» del molde y otras con dataset.done y las clases
+      // cp-ok / cp-no de su propio script. Exigir solo la primera daba por
+      // muertos 20 puntos que funcionaban.
       const cps = [...document.querySelectorAll('.checkpoint')];
       let cpInertes = 0, cpSinFb = 0;
       cps.forEach(cp => {
         const ops = [...cp.querySelectorAll('.cp-op,.cp-opt')];
         if (!ops.length) { cpInertes++; return; }
         ops[0].click();
-        if (!cp.classList.contains('resuelto')) { cpInertes++; return; }
+        const resuelto = cp.classList.contains('resuelto') || !!cp.dataset.done ||
+          ops.some(o => /\b(ok|no|cp-ok|cp-no|cp-lock)\b/.test(o.className));
+        if (!resuelto) { cpInertes++; return; }
         const fb = cp.querySelector('.cp-fb');
         if (!fb || fb.textContent.trim().length < 3) cpSinFb++;
       });
@@ -53,12 +59,23 @@ const AJENO = /ordenamiento territorial|Ley 388|LOOT|determinantes ambientales|c
       });
 
       // --- pantalla de resultado ---
-      const msgEl = document.getElementById('msg-resultado');
+      // El molde la pinta sola al responder la última; las guías de la otra
+      // familia esperan a que se pulse «Calcular» y escriben en #scoreMsg.
+      const btn = document.getElementById('btnCalcular');
+      if (btn) btn.click();
+      // Tres familias, tres identificadores para el mismo mensaje.
+      const msgEl = document.querySelector('#msg-resultado, #scoreMsg, #score-msg, #resultado [id*="msg"]');
       const msg = msgEl ? msgEl.textContent.trim() : '';
-      return { nCp: cps.length, cpInertes, cpSinFb, n: Q.length, sinFb, msg };
+      const cuerpo = (document.body.innerText || '');
+      return { nCp: cps.length, cpInertes, cpSinFb, n: Q.length, sinFb, msg, cuerpo };
     });
 
-    const ajeno = AJENO.test(r.msg);
+    // Un término solo delata otra guía si no es la materia de esta: en la
+    // guía de ordenamiento territorial, «Ley 388» y «LOOT» son su propio tema.
+    // Un término solo delata otra guía si la propia guía no lo trata: en la de
+    // ordenamiento territorial, «Ley 388» y «LOOT» son su materia.
+    const m = r.msg.match(AJENO);
+    const ajeno = !!m && !(r.cuerpo || '').toLowerCase().includes(m[0].toLowerCase());
     const ok = !errs.length && r.sinFb === 0 && r.cpInertes === 0 && r.cpSinFb === 0 &&
                (r.n === 0 || (r.msg.length > 0 && !ajeno));
     if (!ok) malos++;

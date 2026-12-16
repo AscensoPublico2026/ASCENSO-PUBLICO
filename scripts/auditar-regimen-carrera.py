@@ -73,8 +73,10 @@ CONTRASTE = re.compile(
     r'|la mayor[ií]a de las entidades|otras entidades|propia entidad'
     r'|propia Procuradur[ií]a|Oficina de Selecci[oó]n|Comisi[oó]n de Carrera'
     r'|creer|supone|cree|dice|dijo|afirma|insiste|sospecha|asegur'
+    r'|escribe|reclamar[áa]|supuesto|otro aspirante|le responde|confusi[óo]n|rumor'
     r'|una opci[oó]n diga|parece|trampa|error \d|es incorrect|es falso|es falsa'
     r'|a diferencia|salvo|excepci[oó]n|except[uú]a|¿|\?'
+    r'|independiente|aut[óo]noma|aut[óo]nomo|al margen de|ajen[oa] a'
     r'|art\.?\s*130|art[íi]culo 130', re.I)
 
 
