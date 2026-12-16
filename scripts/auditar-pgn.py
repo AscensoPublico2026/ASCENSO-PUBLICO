@@ -194,7 +194,7 @@ def auditar_html(path, duenos, dias, es_sim=False):
     if tipo == 'guia':
         if R['palabras'] < 10000: add('ALTO' if R['palabras'] >= 7000 else 'CRITICO', 'contenido', f"Desarrollo con {R['palabras']} palabras (mín. 10.000)")
         k = {'tablas': dev.count('<table'), 'practica': dev.count('class="practica"') + dev.count('class="caso"'),
-             'acordeon': len(re.findall(r'<details', dev)), 'ojo': dev.count('class="ojo"'), 'flujo': dev.count('class="flujo"'),
+             'acordeon': len(re.findall(r'<details', dev)), 'ojo': len(re.findall(r'class="(?:[a-z-]+ )*ojo(?: [a-z-]+)*"', dev)), 'flujo': dev.count('class="flujo"'),
              'checkpoint': s.count('class="checkpoint"'), 'mark': dev.count('<mark>'),
              'modulos': len(re.findall(r'<h[34][ >]', dev))}
         R['interactividad'] = k
@@ -241,10 +241,24 @@ def auditar_html(path, duenos, dias, es_sim=False):
         # El enunciado tiene que decir desde qué papel se pregunta y qué hechos
         # del caso son decisivos. «¿Qué debe hacer?» (16 caracteres) no es una
         # pregunta de juicio situacional: se puede contestar sin leer el caso.
-        tele = [i+1 for i, q in enumerate(Q) if q.get('ask') and len(q['ask']) < 90]
-        if tele: add('ALTO', 'preguntas', f"{len(tele)} enunciados telegráficos (<90 car.): {tele[:12]}")
-        largos = [i+1 for i, q in enumerate(Q) if len(q['ctx']) > 1000]
-        if largos: add('MEDIO', 'preguntas', f"{len(largos)} casos largos (>1000 car.): {largos[:12]}")
+        # Pero una pregunta corta después de un caso extenso NO es telegráfica:
+        # «¿Es correcta esa interpretación?» tras 600 caracteres de situación es
+        # exactamente como pregunta la prueba. Lo que delata una pregunta pobre
+        # es que ni el caso ni la pregunta den en qué pensar, así que se exigen
+        # las dos cosas; medir solo la pregunta señalaba 157 preguntas buenas y
+        # escondía las pocas que de verdad no plantean nada.
+        tele = [i+1 for i, q in enumerate(Q)
+                if q.get('ask') and len(q['ask']) < 90
+                and len(q['ctx']) - len(q['ask']) < 420]
+        if tele: add('ALTO', 'preguntas',
+                     f"{len(tele)} preguntas sin nada que pensar "
+                     f"(enunciado <90 car. y caso <420 car.): {tele[:12]}")
+        # El umbral es 1400 y no 1000: el cliente pidió expresamente casos
+        # largos que obliguen a pensar, y un caso de mil caracteres son unas
+        # ciento setenta palabras, que es el tamaño normal de un juicio
+        # situacional. Lo que hay que señalar es el caso inflado, no el rico.
+        largos = [i+1 for i, q in enumerate(Q) if len(q['ctx']) > 1400]
+        if largos: add('MEDIO', 'preguntas', f"{len(largos)} casos inflados (>1400 car.): {largos[:12]}")
         malos4 = [i+1 for i, q in enumerate(Q) if len(q['ops']) != 4]
         if malos4: add('CRITICO', 'preguntas', f"preguntas sin 4 opciones: {malos4[:12]}")
         oc = [i+1 for i, q in enumerate(Q) if q['ops'] and min(len(o) for o in q['ops']) < 120]
