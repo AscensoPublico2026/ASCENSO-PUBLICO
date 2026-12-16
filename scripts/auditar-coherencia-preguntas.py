@@ -38,15 +38,68 @@ def limpio(x):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', H.unescape(x))).strip()
 
 
+def arreglo_preguntas(html):
+    """El arreglo de «const preguntas=[…]», o [] si la guía no lo lleva.
+
+    Los corchetes se cuentan a mano porque el archivo tiene más JavaScript
+    después: buscar el último «]» del archivo rompía la lectura y dejaba la
+    guía sin auditar.
+    """
+    m0 = re.search(r'const preguntas\s*=\s*(\[)', html)
+    if not m0:
+        return []
+    ini = m0.start(1)
+    prof = 0
+    cad = esc = False
+    for k in range(ini, len(html)):
+        ch = html[k]
+        if esc:
+            esc = False
+        elif ch == '\\':
+            esc = True
+        elif ch == '"':
+            cad = not cad
+        elif not cad:
+            if ch == '[':
+                prof += 1
+            elif ch == ']':
+                prof -= 1
+                if prof == 0:
+                    try:
+                        return json.loads(re.sub(r',(\s*[\]}])', r'\1', html[ini:k + 1]))
+                    except Exception:
+                        return []
+    return []
+
+
 def preguntas(html):
     """[(n, correcta, enunciado, [opciones])] del mini-simulacro de la guía."""
     out = []
-    for i, m in enumerate(re.finditer(
-            r'<div class="pregunta" data-correct="(\d+)">(.*?)\n  </div>', html, re.S), 1):
-        c = int(m.group(1)); cuerpo = m.group(2)
+    # El cierre del bloque NO se busca por sangría: hay guías del repositorio
+    # escritas con otra indentación y, con un patrón atado a «\n  </div>», el
+    # bloque de la P1 se tragaba el archivo entero. El resultado era una guía
+    # con «32 opciones» en la P1 y, de paso, ninguna de sus preguntas revisada.
+    # Cada bloque va desde su apertura hasta su retroalimentación, o hasta el
+    # comienzo de la pregunta siguiente si esa guía no la lleva dentro.
+    inicios = [(m.start(), m.end(), int(m.group(1))) for m in
+               re.finditer(r'<div class="pregunta" data-correcta?="(\d+)">', html)]
+    for i, (ini, tras, c) in enumerate(inicios, 1):
+        tope = inicios[i][0] if i < len(inicios) else len(html)
+        fb = html.find('<div class="feedback', tras)
+        fin = fb if 0 <= fb < tope else tope
+        cuerpo = html[tras:fin]
         txts = re.findall(r'<p class="q-texto">(.*?)</p>', cuerpo, re.S)
-        ops = re.findall(r'<div class="opcion" data-idx="\d+"><span class="letra">[A-D]</span><span>(.*?)</span></div>', cuerpo, re.S)
+        ops = re.findall(r'<span class="letra">[A-D]</span>\s*<span>(.*?)</span>\s*</div>',
+                         cuerpo, re.S)
         out.append((i, c, limpio(' '.join(txts)), [limpio(o) for o in ops]))
+    if out:
+        return out
+    # Algunas guías llevan las preguntas en «const preguntas=[…]». Sin esta
+    # rama quedaban fuera de la auditoría sin que nada lo advirtiera.
+    arr = arreglo_preguntas(html)
+    for i, q in enumerate(arr, 1):
+        enun = limpio((q.get('ctx', '') + ' ' + q.get('q', '')).strip())
+        out.append((i, q.get('correcta', -1), enun, [limpio(o) for o in q.get('ops', [])]))
     return out
 
 
@@ -58,6 +111,26 @@ def feedbacks(html):
     d = {}
     for mm in re.finditer(r'(\d+):\{ok:\'((?:\\.|[^\'])*)\',no:\'((?:\\.|[^\'])*)\'\}', m.group(1)):
         d[int(mm.group(1)) + 1] = (mm.group(2).replace("\\'", "'"), mm.group(3).replace("\\'", "'"))
+    return d
+
+
+def feedbacks_inline(P, html):
+    """Retroalimentación de las guías que la llevan por opción, en «expl».
+
+    En ese formato no existe «const feedbacks»: cada pregunta trae una
+    explicación por opción. Sin leerla, el auditor daba por «sin
+    retroalimentación» preguntas que sí la tienen.
+    """
+    if not P:
+        return {}
+    arr = arreglo_preguntas(html)
+    d = {}
+    for i, q in enumerate(arr, 1):
+        ex = q.get('expl') or []
+        c = q.get('correcta', -1)
+        if not ex or not 0 <= c < len(ex):
+            continue
+        d[i] = (ex[c], ' '.join(x for j, x in enumerate(ex) if j != c))
     return d
 
 
@@ -129,10 +202,12 @@ def ordinal_citado(txt):
 
 
 def main():
+    leidas = 0
     planes = [a for a in sys.argv[1:] if not a.startswith('--')]
     cat = json.load(open(BIB, encoding='utf-8'))['guias']
     hall = []
     enunciados_plan = collections.defaultdict(list)
+    opciones_plan = collections.defaultdict(list)
 
     for plan in planes:
         guias = [g for g in cat if g.get('plan') == plan and g.get('archivo')]
@@ -141,9 +216,11 @@ def main():
             if not os.path.exists(g['archivo']):
                 continue
             s = open(g['archivo'], encoding='utf-8').read()
-            P = preguntas(s); F = feedbacks(s)
+            P = preguntas(s); F = feedbacks(s) or feedbacks_inline(P, s)
+            leidas += len(P)
 
             vistas = {}
+            vistas_ops = {}
             opciones_guia = {}
             for n, c, enun, ops in P:
                 if not 0 <= c <= 3:
@@ -167,11 +244,26 @@ def main():
                         hall.append(('CRITICO', nombre, f'P{n}: la retroalimentación de error empieza afirmando'))
                     if len(limpio(ok)) < 40:
                         hall.append(('MEDIO', nombre, f'P{n}: retroalimentación de acierto muy corta'))
-                clave = enun[:120].lower()
+                # La clave NO son los primeros caracteres: todos los casos de
+                # estas guías arrancan con el mismo preámbulo institucional
+                # («El Profesional Universitario 3PU-15, en una Procuraduría
+                # Delegada, Regional, Distrital o Provincial de Instrucción…»),
+                # y con una clave corta el auditor denunciaba como repetidas
+                # preguntas cuyos casos y opciones no se parecen en nada. Se
+                # compara el enunciado completo y, aparte, el juego de
+                # opciones, que es lo que de verdad delata una pregunta clonada.
+                clave = re.sub(r'\W+', ' ', enun.lower()).strip()
                 if clave in vistas:
                     hall.append(('ALTO', nombre, f'P{n}: enunciado repetido de la P{vistas[clave]}'))
                 vistas[clave] = n
                 enunciados_plan[clave].append(f'{nombre}#P{n}')
+                if len(ops) == 4:
+                    firma = ' | '.join(sorted(o[:70].lower() for o in ops))
+                    if firma in vistas_ops:
+                        hall.append(('ALTO', nombre,
+                                     f'P{n}: mismas opciones que la P{vistas_ops[firma]}'))
+                    vistas_ops[firma] = n
+                    opciones_plan[firma].append(f'{nombre}#P{n}')
                 for o in ops:
                     k = o[:90].lower()
                     if k in opciones_guia and opciones_guia[k] != n:
@@ -209,9 +301,16 @@ def main():
         for clave, donde in enunciados_plan.items():
             if len(donde) > 1 and len(set(d.split('#')[0] for d in donde)) > 1:
                 hall.append(('ALTO', plan, 'enunciado repetido en ' + ', '.join(donde)))
+        for firma, donde in opciones_plan.items():
+            if len(donde) > 1 and len(set(d.split('#')[0] for d in donde)) > 1:
+                hall.append(('ALTO', plan, 'mismas opciones en ' + ', '.join(donde)))
 
     sev = collections.Counter(h[0] for h in hall)
-    print(f'CRITICO {sev["CRITICO"]} · ALTO {sev["ALTO"]} · MEDIO {sev["MEDIO"]}')
+    print(f'Preguntas revisadas: {leidas} · CRITICO {sev["CRITICO"]} · '
+          f'ALTO {sev["ALTO"]} · MEDIO {sev["MEDIO"]}')
+    if leidas == 0:
+        raise SystemExit('ERROR: no se leyó ninguna pregunta. Un auditor que no '
+                         'puede leer no puede informar que todo está bien.')
     for s_ in ('CRITICO', 'ALTO', 'MEDIO'):
         for h in [x for x in hall if x[0] == s_]:
             print(f'  [{h[0]}] {h[1]}: {h[2]}')
