@@ -98,7 +98,7 @@ CONTRASTE = re.compile(
 # el proceso es exclusivamente el disciplinario»), y aplicarles el guardia
 # dejó pasar justo el pasaje más grave de todo el curso.
 SIN_GUARDIA = {
-    r'exclusivamente disciplinari',
+    r'exclusivamente (?:el |lo )?disciplinari|[úu]nicamente (?:el |lo )?disciplinari',
     r'tod[oa]s (?:ell[oa]s )?en Bogot[áa]',
     r'c[óo]d(?:igo)?\.?\s*202\b|subproceso de fiscalizaci[óo]n y liquidaci[óo]n',
     r'D[íi]a\s+\d{1,2}\s+de\s+21\b',
@@ -159,7 +159,7 @@ def reglas_del_plan(plan, guias):
     if ficha:
         proceso = str(ficha.get('proceso', ''))
         if 'Preventiv' in proceso and 'Disciplinari' in proceso:
-            reglas.append((r'exclusivamente disciplinari', 'CRITICO',
+            reglas.append((r'exclusivamente (?:el |lo )?disciplinari|[úu]nicamente (?:el |lo )?disciplinari', 'CRITICO',
                            f'El proceso de este cargo es «{proceso}», no solo disciplinario.'))
         n = ficha.get('numero_cargos')
         if n:
